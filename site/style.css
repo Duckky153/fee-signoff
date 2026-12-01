@@ -66,7 +66,7 @@ a:hover { text-decoration: underline; }
 .conv .err { color: var(--amberink); }
 .conv pre { overflow-wrap: anywhere; white-space: pre-wrap; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; margin: 6px 0 0; color: var(--muted); }
 .tested table { border-collapse: collapse; width: 100%; margin: 6px 0 4px; }
-.tested table tr:first-child { background: var(--ink); }
+.tested table:first-of-type tr:first-child { background: var(--ink); }   /* only the table with a header row */
 .tested th { background: var(--ink); color: var(--page); font-weight: 450; text-align: left; padding: 6px 10px; font-size: 13px; }
 .tested td { border-bottom: 1px solid var(--line); padding: 6px 10px; }
 .tested .cap { color: var(--deep); font-weight: 550; font-size: 13px; letter-spacing: .04em; margin-top: 16px; }
