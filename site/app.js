@@ -64,7 +64,7 @@
       var base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
       st.textContent = '@font-face{font-family:Aspekta;font-weight:450;src:url(' + base + 'fonts/Aspekta-450.woff2) format("woff2")}' +
         '@font-face{font-family:Aspekta;font-weight:550;src:url(' + base + 'fonts/Aspekta-550.woff2) format("woff2")}' +
-        'thead tr{background:#08120C} tr[data-row]:focus-visible{outline:2px solid #386C5C;outline-offset:-2px} tr[data-row]{cursor:pointer} tr[data-row]:hover td{background:#F8FCFC} tr.pg-open td{background:#F4F4F5}' +
+        'thead tr{background:#08120C} th+th{box-shadow:-1px 0 0 0 #08120C} tr[data-row]:focus-visible{outline:2px solid #386C5C;outline-offset:-2px} tr[data-row]{cursor:pointer} tr[data-row]:hover td{background:#F8FCFC} tr.pg-open td{background:#F4F4F5}' +
         ' tr.pg-detail td{background:#FDFDFC;font-size:13px;color:#08120C;padding:10px 12px} .pg-k{color:#505A55} mark{background:#82FA9A}';
       doc.head.appendChild(st);
       var toggle = function (tr) {
