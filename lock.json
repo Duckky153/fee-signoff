@@ -123,6 +123,33 @@
    "what": "export --check builds in memory and compares without writing; each cited clause's words start on their own line.",
    "why": "Final review: a check that rewrites before it compares can pass on a second try.",
    "moves_a_number": false
+  },
+  {
+   "file": "harness/export.py",
+   "before": "5490fdff7b1873201f76f2971d9e1181a20bd3a6482ee9d1446c8a06e27bd44e",
+   "after": "d8cb6039a32755a34c6b43e134edb2454c19944adcd3e2079861529c6f60b08e",
+   "when": "2026-12-01T00:53:27",
+   "what": "The How it was tested sheet's no-AI line carries the README's reason (each term's key words sit in one sentence).",
+   "why": "The film review: the page gave the result without the reason the README gives.",
+   "moves_a_number": false
+  },
+  {
+   "file": "harness/export.py",
+   "before": "d8cb6039a32755a34c6b43e134edb2454c19944adcd3e2079861529c6f60b08e",
+   "after": "1d027370c70e6cd53ab30793f150f22fab206c5258b16d2d4624ba089c4decf9",
+   "when": "2026-12-01T00:53:44",
+   "what": "The sheet's two sentences are joined with their full stop.",
+   "why": "The first version of the change above ran them together.",
+   "moves_a_number": false
+  },
+  {
+   "file": "private list (hash only)",
+   "before": "de627f4a2d5dba16424d6ef439cbfebf405a54afbb14d6de5f43cb8f0f49b046",
+   "after": "e6d9e2a9d6f31e387073b941c67d1f2ece3e989eab07c1ab456cb4f1e344a0cc",
+   "when": "2026-12-01T00:54:38",
+   "what": "The page script may hold a full-width CSS value, as the style sheet already may.",
+   "why": "The film review fix sets a full-width value in the page script.",
+   "moves_a_number": false
   }
  ]
 }

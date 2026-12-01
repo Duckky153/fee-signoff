@@ -204,7 +204,12 @@ def build(standin=False, record=None, base=None, write=True):
         views['second'].update({'line': sec.get('line'), 'miss_line': sec.get('miss_line'), 'caption': sec.get('caption')})
     procedure = (ROOT / 'PROCEDURE.md').read_text() if (ROOT / 'PROCEDURE.md').exists() else ''
     keep = ('outcome', 'intro', 'result_line', 'check_label', 'check_rows', 'sheet', 'second')
-    page = {'standin': standin, 'summary': {k: summary.get(k) for k in keep}, 'views': views, 'procedure': procedure}
+    short = {k: summary.get(k) for k in keep}
+    no_ai = (summary.get('readme') or {}).get('no_ai', '')
+    if short.get('sheet') and no_ai.startswith(short['sheet']['line']) and no_ai != short['sheet']['line']:
+        # The sheet's line carries the README's reason too, so the page and the README say the same.
+        short['sheet'] = dict(short['sheet'], line='. '.join(no_ai.split('. ')[:2]).rstrip('.') + '.')
+    page = {'standin': standin, 'summary': short, 'views': views, 'procedure': procedure}
     if write:
         (data / 'page.json').write_text(json.dumps(page, indent=1, ensure_ascii=False) + '\n')
     return page

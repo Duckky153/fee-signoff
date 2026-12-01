@@ -10,8 +10,9 @@ None of these moves a number, so none opened the second test fund. Each change t
 4. `harness/export.py`: `export --check` builds in memory and compares without writing (a final AI review showed a check that rewrites before it compares can pass on a second try); each cited clause's words start on their own line.
 5. The private word list gained allowances by file: the posting's title in the README, machine fields in transcripts, and the model names in the summary file. Only its fingerprint is in `lock.json`.
 6. Tests (not locked): `tests/publish_scan.py` leaves published transcripts as recorded, checks the sample funds another way and honours the allow-list for prose words; `tests/test_names.py` skips the missing-term copy (the same fund with one sentence removed); `tests/test_order_words.py` and `tests/test_readme_numbers.py` were added.
-7. The page (not locked): Claude's reply keeps its line breaks; a long tool result wraps on a phone; each cited clause's words start on their own line in an open row; the practice view's headline names the practice fund; and the link-preview image `site/og.png` was added.
-8. `harness/lock.py` (not itself locked): `verify` accepts a logged change's new fingerprint, skips the private list in a public copy, and gained the `log` command used for the entries above.
+7. After the film review: `harness/export.py` puts the README's reason beside the no-AI line on the How it was tested sheet; the page (not locked) keeps every fee column in place when a row opens, and closes the light seams between the dark header cells at fractional zoom.
+8. The page (not locked): Claude's reply keeps its line breaks; a long tool result wraps on a phone; each cited clause's words start on their own line in an open row; the practice view's headline names the practice fund; and the link-preview image `site/og.png` was added.
+9. `harness/lock.py` (not itself locked): `verify` accepts a logged change's new fingerprint, skips the private list in a public copy, and gained the `log` command used for the entries above.
 
 **Known limits, found after the run and not changed:**
 - `timeline.json` cut each run's start time to the whole second, so its seconds read about one second short (12.5 against about 13.3 for the first right file). The minute is unaffected.

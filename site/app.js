@@ -64,7 +64,7 @@
       var base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
       st.textContent = '@font-face{font-family:Aspekta;font-weight:450;src:url(' + base + 'fonts/Aspekta-450.woff2) format("woff2")}' +
         '@font-face{font-family:Aspekta;font-weight:550;src:url(' + base + 'fonts/Aspekta-550.woff2) format("woff2")}' +
-        'tr[data-row]:focus-visible{outline:2px solid #386C5C;outline-offset:-2px} tr[data-row]{cursor:pointer} tr[data-row]:hover td{background:#F8FCFC} tr.pg-open td{background:#F4F4F5}' +
+        'thead tr{background:#08120C} tr[data-row]:focus-visible{outline:2px solid #386C5C;outline-offset:-2px} tr[data-row]{cursor:pointer} tr[data-row]:hover td{background:#F8FCFC} tr.pg-open td{background:#F4F4F5}' +
         ' tr.pg-detail td{background:#FDFDFC;font-size:13px;color:#08120C;padding:10px 12px} .pg-k{color:#505A55} mark{background:#82FA9A}';
       doc.head.appendChild(st);
       var toggle = function (tr) {
@@ -98,7 +98,8 @@
         lines.push('<span class="pg-k">Booked</span> ' + (r.booked_entry ? 'entry ' + esc(r.booked_entry) + ', ' + usd(r.booked) : 'no entry, counted as $0.00'));
         var d = doc.createElement('tr');
         d.className = 'pg-detail';
-        d.innerHTML = '<td colspan="9">' + lines.join('<br>') + '</td>';
+        // The detail spans the row's own columns and never widens them (width 0, then the cell's full width).
+        d.innerHTML = '<td colspan="' + tr.children.length + '"><div style="width:0;min-width:100%">' + lines.join('<br>') + '</div></td>';
         tr.parentNode.insertBefore(d, tr.nextSibling);
       }
     }
