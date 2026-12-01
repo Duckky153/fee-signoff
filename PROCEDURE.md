@@ -19,9 +19,9 @@ The skill reads the agreement and the books, and it cannot change them. Code wor
 1. In Claude, ask: "Can I sign off this quarter's management fee for the statements?"
 2. Read the file in out/: each fee with its clause, the total against the books, and what changed from last quarter.
 3. The first time, and after any later close or side letter, check the terms in section 3 of the file against the agreement.
-4. Every line ties: read the note in outbox/, change it if you want, and send it yourself.
-5. A line does not tie: send the question in outbox/ to the fund's accountants. When they reply or rebook, ask again.
-6. The skill stopped to ask about the agreement: the question is in outbox/. Settle it with the fund's accountants before you ask again.
+4. If every line ties, read the note in outbox/, change it if you want, and send it yourself.
+5. If a line does not tie, send the question in outbox/ to the fund's accountants. When they reply or rebook, ask again.
+6. If the skill stops to ask about the agreement, its question is in outbox/. Settle it with the fund's accountants before you ask again.
 7. Keep the file and the sent note with the quarter's records.
 
 ## What it does not check

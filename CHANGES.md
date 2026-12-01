@@ -13,6 +13,22 @@ None of these moves a number, so none opened the second test fund. Each change t
 7. After the film review: `harness/export.py` puts the README's reason beside the no-AI line on the How it was tested sheet; the page (not locked) keeps every fee column in place when a row opens, and closes the light seams between the dark header cells at fractional zoom (limited to the sheet's table with a header row, after the first version also darkened the other table's first row; each header cell now also covers the hairline to its left, which painting the row alone did not).
 8. The page (not locked): Claude's reply keeps its line breaks; a long tool result wraps on a phone; each cited clause's words start on their own line in an open row; the practice view's headline names the practice fund; and the link-preview image `site/og.png` was added.
 9. `harness/lock.py` (not itself locked): `verify` accepts a logged change's new fingerprint, skips the private list in a public copy, and gained the `log` command used for the entries above.
+10. After a fresh AI reader's readability review:
+    - `harness/summary_sentences.json` has a plainer intro and result line, with the minutes moved to a second sentence. It also rewords the separate check, the final close quarter's line and caption, and the How it was tested labels. The README and form sentences are unchanged.
+    - `runs/fresh-1/summary.json` was rebuilt from them with no other change.
+    - `harness/export.py` writes the run's steps in plain words.
+    - `PROCEDURE.md` (not locked): steps 4 to 6 are now full sentences.
+    - The page (not locked) shows:
+      - larger text, with the result first;
+      - a line saying why there is one fee fewer than partners;
+      - a caption and a key above the file;
+      - the separate check above the run, with the link to the final close quarter under it;
+      - on the final close quarter, the way back on the line under the headline, and whether the skill's file flags the planted line;
+      - only the reply's first line;
+      - the file before the drafted question;
+      - in the file, at display only: 14px text, a quiet commitments row, a strong tint on the line that does not tie, and a narrow clause column.
+
+    No number changed.
 
 **Known limits, found after the run and not changed:**
 - `timeline.json` cut each run's start time to the whole second, so its seconds read about one second short (12.5 against about 13.3 for the first right file). The minute is unaffected.

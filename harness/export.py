@@ -96,11 +96,11 @@ def steps(conv, result):
     n_partners = len(json.loads(inv['full'])['partners']) if inv else 0
     docs = ' and side letter' if any('side-letter' in c['full'] for c in gets) else ''
     fee_partners = sum(1 for r in result['rows'] if r['kind'] == 'fee') if result else 0
-    out = [{'server': 'Books', 'text': f'read the agreement{docs.replace(" and side letter", ", side letter")}'},
-           {'server': 'Books', 'text': f'read the books: {n_partners} partners'}]
+    out = [{'server': 'Books', 'text': f'Read the agreement{docs.replace(" and side letter", " and the side letter")}'},
+           {'server': 'Books', 'text': f'Read the books: {n_partners} partners'}]
     if result:
-        out += [{'server': 'Calculator', 'text': f'worked out {fee_partners} fees'},
-                {'server': 'Calculator', 'text': 'saved the file and the note'}]
+        out += [{'server': 'Calculator', 'text': f'Code, not the AI, worked out {fee_partners} fees'},
+                {'server': 'Calculator', 'text': 'Saved the file and the note'}]
     return out
 
 

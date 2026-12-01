@@ -2,32 +2,32 @@
  "standin": false,
  "summary": {
   "outcome": "A",
-  "intro": "A Claude skill for a fund CFO to sign off the management fee at quarter end.",
-  "result_line": "Test fund, first run: all 11 fees right to the cent, 1 minute after its prepared books were loaded.",
-  "check_label": "THE SEPARATE CHECK",
+  "intro": "A Claude skill that works out each investor's management fee from the fund's agreement and books, checks it against the fee booked, and drafts the CFO's note to the fund's accountants.",
+  "result_line": "On a test fund it had never seen, all 11 fees were right to the cent on the first run. The right file came 1 minute after its prepared books were loaded.",
+  "check_label": "CHECKED SEPARATELY FROM THE SKILL",
   "check_rows": [
    {
     "ok": true,
-    "text": "All 11 fees match, to the cent"
+    "text": "All 11 fees right to the cent"
    },
    {
     "ok": true,
-    "text": "Total ties to the books, entry L00021"
+    "text": "Total ties to the books"
    },
    {
     "ok": true,
-    "text": "Fee-setting terms read right: 4 of 4"
+    "text": "4 of 4 fee-setting terms read correctly"
    }
   ],
   "sheet": {
    "rows": [
     [
-     "Terms that set a fee, quarter the period ended",
+     "Fee-setting terms read correctly, quarter the investment period ended",
      "4 of 4",
      "4 of 4"
     ],
     [
-     "Terms that set a fee, quarter of the final close",
+     "Fee-setting terms read correctly, final close quarter",
      "2 of 2",
      "2 of 2"
     ],
@@ -41,8 +41,8 @@
    "quarters": [
     [
      "Investment period ended (Q3 2026)",
-     "right file",
-     "1 minute after its prepared books were loaded, run 1"
+     "the right file",
+     "on run 1, 1 minute after its prepared books were loaded"
     ],
     [
      "Final close (Q4 2021)",
@@ -52,9 +52,9 @@
    ]
   },
   "second": {
-   "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+   "line": "In the final close quarter, 11 of 11 fees were right to the cent. The books carry one fee set wrong on purpose.",
    "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
-   "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+   "caption": "The test fund was written with this difference on purpose."
   }
  },
  "views": {
@@ -70,19 +70,19 @@
    "steps": [
     {
      "server": "Books",
-     "text": "read the agreement, side letter"
+     "text": "Read the agreement and the side letter"
     },
     {
      "server": "Books",
-     "text": "read the books: 12 partners"
+     "text": "Read the books: 12 partners"
     },
     {
      "server": "Calculator",
-     "text": "worked out 11 fees"
+     "text": "Code, not the AI, worked out 11 fees"
     },
     {
      "server": "Calculator",
-     "text": "saved the file and the note"
+     "text": "Saved the file and the note"
     }
    ],
    "reply_short": "12 of 12 lines tie to the books. The investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at",
@@ -462,19 +462,19 @@
    "steps": [
     {
      "server": "Books",
-     "text": "read the agreement, side letter"
+     "text": "Read the agreement and the side letter"
     },
     {
      "server": "Books",
-     "text": "read the books: 12 partners"
+     "text": "Read the books: 12 partners"
     },
     {
      "server": "Calculator",
-     "text": "worked out 11 fees"
+     "text": "Code, not the AI, worked out 11 fees"
     },
     {
      "server": "Calculator",
-     "text": "saved the file and the note"
+     "text": "Saved the file and the note"
     }
    ],
    "reply_short": "11 of 12 lines tie to the books. Norvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee",
@@ -830,9 +830,9 @@
     "ledger_entry": "L00002"
    },
    "ledger_entry": "L00002",
-   "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+   "line": "In the final close quarter, 11 of 11 fees were right to the cent. The books carry one fee set wrong on purpose.",
    "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
-   "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+   "caption": "The test fund was written with this difference on purpose."
   },
   "practice": {
    "key": "practice",
@@ -846,19 +846,19 @@
    "steps": [
     {
      "server": "Books",
-     "text": "read the agreement, side letter"
+     "text": "Read the agreement and the side letter"
     },
     {
      "server": "Books",
-     "text": "read the books: 12 partners"
+     "text": "Read the books: 12 partners"
     },
     {
      "server": "Calculator",
-     "text": "worked out 11 fees"
+     "text": "Code, not the AI, worked out 11 fees"
     },
     {
      "server": "Calculator",
-     "text": "saved the file and the note"
+     "text": "Saved the file and the note"
     }
    ],
    "reply_short": "12 of 12 lines tie to the books. The investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at",
@@ -1249,5 +1249,5 @@
    "ledger_entry": "L017"
   }
  },
- "procedure": "# Quarter-end management fee sign-off\n\nFor a fund's CFO and the fund's accountants.\n\n## When\n\nEach quarter, once the fund's accountants have booked the quarter's management fee, and before capital account statements go out.\n\n## Who does what\n\nThe fund's accountants: book the fee, answer questions, and rebook if needed.\n\nCFO: run the skill, read the file and the note, and send the note.\n\nThe skill reads the agreement and the books, and it cannot change them. Code works out each fee, compares it with the books, writes the file and drafts the note. The skill sends nothing.\n\n## Each quarter\n\n1. In Claude, ask: \"Can I sign off this quarter's management fee for the statements?\"\n2. Read the file in out/: each fee with its clause, the total against the books, and what changed from last quarter.\n3. The first time, and after any later close or side letter, check the terms in section 3 of the file against the agreement.\n4. Every line ties: read the note in outbox/, change it if you want, and send it yourself.\n5. A line does not tie: send the question in outbox/ to the fund's accountants. When they reply or rebook, ask again.\n6. The skill stopped to ask about the agreement: the question is in outbox/. Settle it with the fund's accountants before you ask again.\n7. Keep the file and the sent note with the quarter's records.\n\n## What it does not check\n\nWhether the documents are the signed versions, cash received, the capital part of a later investor's catch-up, and anything outside the books.\n\n## Never\n\nThe skill never books, changes or sends anything, and states each fee only from this fund's own agreement. It gives no accounting, tax or legal advice.\n"
+ "procedure": "# Quarter-end management fee sign-off\n\nFor a fund's CFO and the fund's accountants.\n\n## When\n\nEach quarter, once the fund's accountants have booked the quarter's management fee, and before capital account statements go out.\n\n## Who does what\n\nThe fund's accountants: book the fee, answer questions, and rebook if needed.\n\nCFO: run the skill, read the file and the note, and send the note.\n\nThe skill reads the agreement and the books, and it cannot change them. Code works out each fee, compares it with the books, writes the file and drafts the note. The skill sends nothing.\n\n## Each quarter\n\n1. In Claude, ask: \"Can I sign off this quarter's management fee for the statements?\"\n2. Read the file in out/: each fee with its clause, the total against the books, and what changed from last quarter.\n3. The first time, and after any later close or side letter, check the terms in section 3 of the file against the agreement.\n4. If every line ties, read the note in outbox/, change it if you want, and send it yourself.\n5. If a line does not tie, send the question in outbox/ to the fund's accountants. When they reply or rebook, ask again.\n6. If the skill stops to ask about the agreement, its question is in outbox/. Settle it with the fund's accountants before you ask again.\n7. Keep the file and the sent note with the quarter's records.\n\n## What it does not check\n\nWhether the documents are the signed versions, cash received, the capital part of a later investor's catch-up, and anything outside the books.\n\n## Never\n\nThe skill never books, changes or sends anything, and states each fee only from this fund's own agreement. It gives no accounting, tax or legal advice.\n"
 }

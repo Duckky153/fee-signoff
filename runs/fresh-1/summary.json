@@ -1,20 +1,20 @@
 {
  "outcome": "A",
- "intro": "A Claude skill for a fund CFO to sign off the management fee at quarter end.",
- "result_line": "Test fund, first run: all 11 fees right to the cent, 1 minute after its prepared books were loaded.",
- "check_label": "THE SEPARATE CHECK",
+ "intro": "A Claude skill that works out each investor's management fee from the fund's agreement and books, checks it against the fee booked, and drafts the CFO's note to the fund's accountants.",
+ "result_line": "On a test fund it had never seen, all 11 fees were right to the cent on the first run. The right file came 1 minute after its prepared books were loaded.",
+ "check_label": "CHECKED SEPARATELY FROM THE SKILL",
  "check_rows": [
   {
    "ok": true,
-   "text": "All 11 fees match, to the cent"
+   "text": "All 11 fees right to the cent"
   },
   {
    "ok": true,
-   "text": "Total ties to the books, entry L00021"
+   "text": "Total ties to the books"
   },
   {
    "ok": true,
-   "text": "Fee-setting terms read right: 4 of 4"
+   "text": "4 of 4 fee-setting terms read correctly"
   }
  ],
  "readme": {
@@ -33,12 +33,12 @@
  "sheet": {
   "rows": [
    [
-    "Terms that set a fee, quarter the period ended",
+    "Fee-setting terms read correctly, quarter the investment period ended",
     "4 of 4",
     "4 of 4"
    ],
    [
-    "Terms that set a fee, quarter of the final close",
+    "Fee-setting terms read correctly, final close quarter",
     "2 of 2",
     "2 of 2"
    ],
@@ -52,8 +52,8 @@
   "quarters": [
    [
     "Investment period ended (Q3 2026)",
-    "right file",
-    "1 minute after its prepared books were loaded, run 1"
+    "the right file",
+    "on run 1, 1 minute after its prepared books were loaded"
    ],
    [
     "Final close (Q4 2021)",
@@ -63,9 +63,9 @@
   ]
  },
  "second": {
-  "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+  "line": "In the final close quarter, 11 of 11 fees were right to the cent. The books carry one fee set wrong on purpose.",
   "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
-  "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+  "caption": "The test fund was written with this difference on purpose."
  },
  "values": {
   "B": 11,

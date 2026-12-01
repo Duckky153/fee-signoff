@@ -1,8 +1,8 @@
 {
   "note": "Every sentence the page, the README and the form say about a result (plan section 11). Blanks are filled only from check.json and timeline.json by harness/summaries.py.",
-  "intro": "A Claude skill for a fund CFO to sign off the management fee at quarter end.",
+  "intro": "A Claude skill that works out each investor's management fee from the fund's agreement and books, checks it against the fee booked, and drafts the CFO's note to the fund's accountants.",
   "result": {
-    "A": "Test fund, first run[restart]: all [B] fees right to the cent, [N] minutes after its prepared books were loaded.",
+    "A": "On a test fund it had never seen, all [B] fees were right to the cent on the first run[restart]. The right file came [N] minutes after its prepared books were loaded.",
     "B": "Test fund[restart]: run 1 got all [B] fees right to the cent but not which lines tie to the books; run [K], unchanged, got both.",
     "C": "Test fund[restart]: run 1 got [A1] of [B] fees right to the cent; run [K], unchanged, got all [B] ([N] minutes after its prepared books were loaded).",
     "E": "Test fund[restart]: none of [R] runs gave a file with every fee right to the cent; run 1 got [A1] of [B], the best [A] of [B].",
@@ -12,18 +12,18 @@
   },
   "restart_first": " after one restart",
   "restart_other": ", after one restart",
-  "check_label": "THE SEPARATE CHECK",
+  "check_label": "CHECKED SEPARATELY FROM THE SKILL",
   "check_rows": {
-    "fees_all": "All [B] fees match, to the cent",
-    "fees_some": "[A] of [B] fees match, to the cent",
-    "books_ties": "Total ties to the books, entry [id]",
+    "fees_all": "All [B] fees right to the cent",
+    "fees_some": "[A] of [B] fees right to the cent",
+    "books_ties": "Total ties to the books",
     "books_one": "One booked fee does not tie",
     "books_differs": "Tie marks differ from the separate check",
-    "terms": "Fee-setting terms read right: [k] of [k]",
-    "terms_some": "Fee-setting terms read right: [k1] of [k]"
+    "terms": "[k] of [k] fee-setting terms read correctly",
+    "terms_some": "[k1] of [k] fee-setting terms read correctly"
   },
-  "second_page_line": "Final close quarter: [A] of [B] fees right to the cent; one booked fee does not tie.",
-  "second_caption": "This booked fee was made to differ on purpose when the sample fund was written.",
+  "second_page_line": "In the final close quarter, [A] of [B] fees were right to the cent. The books carry one fee set wrong on purpose.",
+  "second_caption": "The test fund was written with this difference on purpose.",
   "second_line": "Does not tie to the books: [investor]. Booked $[b], the agreement's terms give $[a], difference $[d].",
   "readme": {
     "fresh_A": "The test fund was written from fixed rules and sealed before the skill was built. Its sha256 was recorded at sealing. The builder's rule was not to open it before its run.",
@@ -74,20 +74,20 @@
     "E": "On a made-up fund it had never seen, its best run got [A] of [B] fees right to the cent."
   },
   "sheet": {
-    "title": "A FUND IT HAD NEVER SEEN",
+    "title": "THE TEST FUND, WHICH IT HAD NEVER SEEN",
     "col_ai": "The AI reading",
     "col_rules": "Pattern rules, no AI",
-    "row_terms_main": "Terms that set a fee, quarter the period ended",
-    "row_terms_second": "Terms that set a fee, quarter of the final close",
+    "row_terms_main": "Fee-setting terms read correctly, quarter the investment period ended",
+    "row_terms_second": "Fee-setting terms read correctly, final close quarter",
     "row_fees": "Fees right to the cent, both quarters",
     "quarters_title": "THE TWO QUARTERS",
     "row_main": "Investment period ended ([quarter])",
     "row_second": "Final close ([quarter])",
-    "cell_right": "right file",
+    "cell_right": "the right file",
     "cell_not_right": "no right file",
     "cell_shown": "showed the line that does not tie",
     "cell_not_shown": "did not show it",
-    "cell_minutes": "[N] minutes after its prepared books were loaded, run [K]",
-    "footer": "Method and every miss: README"
+    "cell_minutes": "on run [K], [N] minutes after its prepared books were loaded",
+    "footer": "Full method and every miss (README)"
   }
 }

@@ -150,6 +150,24 @@
    "what": "The page script may hold a full-width CSS value, as the style sheet already may.",
    "why": "The film review fix sets a full-width value in the page script.",
    "moves_a_number": false
+  },
+  {
+   "file": "harness/summary_sentences.json",
+   "before": "0fcd6f04b5396a6cb4dc43414202b3b9cc38599c5c65bb25a8c5c9288690beb1",
+   "after": "2ff061b16589e0a71cd6908fd6063da609b15cb6e0c0f6eae6971395cd4cc4b3",
+   "when": "2026-12-01T14:36:54",
+   "what": "the page's sentences: a plainer intro and result line (the minutes in a second sentence), the separate check's label and rows, the final close quarter's line and caption, and the How it was tested labels; README and form sentences unchanged",
+   "why": "readability review 2026-12-01 by a fresh reader; no number moves",
+   "moves_a_number": false
+  },
+  {
+   "file": "harness/export.py",
+   "before": "1d027370c70e6cd53ab30793f150f22fab206c5258b16d2d4624ba089c4decf9",
+   "after": "cfd074b85d0211127c37071ae517e7ba2827acd8bdf61a38e25215170927da27",
+   "when": "2026-12-01T14:36:54",
+   "what": "the run steps in plain words: Read the agreement and the side letter; Read the books; Code, not the AI, worked out the fees; Saved the file and the note",
+   "why": "readability review 2026-12-01 by a fresh reader; no number moves",
+   "moves_a_number": false
   }
  ]
 }

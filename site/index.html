@@ -23,6 +23,7 @@
 <main id="main" class="wrap">
   <p class="intro" id="intro"></p>
   <p class="result" id="result"></p>
+  <p class="resultsub" id="resultsub"></p>
   <div class="viewhead" id="viewhead" hidden></div>
   <div class="grid">
     <section class="tile" aria-label="The run">
@@ -31,19 +32,21 @@
           <div class="card-small" id="qsmall"></div>
           <div class="card-q" id="question"></div>
         </div>
+        <div class="checks" id="checks"></div>
+        <p class="seeq" id="seeq" hidden><a href="#second-quarter">See the quarter with a fee that does not tie</a></p>
         <ol class="steps" id="steps"></ol>
         <p class="reply" id="reply"></p>
-        <div class="checks" id="checks"></div>
       </div>
       <p class="links" id="links"></p>
     </section>
     <section class="file" aria-label="The sign-off file">
+      <div class="filecap" id="filecap"></div>
       <div class="nofile" id="nofile" hidden></div>
       <div class="note first" id="notefirst" hidden></div>
       <iframe id="file" title="The sign-off file from this run" scrolling="no"></iframe>
       <a class="openfile" id="openfile" href="#" target="_blank" rel="noopener">Open the file</a>
       <div class="note" id="note" hidden>
-        <div class="note-label">The note, as saved in outbox/</div>
+        <div class="note-label" id="notelabel"></div>
         <pre id="notetext"></pre>
       </div>
     </section>
