@@ -1,0 +1,177 @@
+{
+  "note": "Every sentence the calculator writes into the sign-off file and the note. Blanks in [brackets] are filled from result.json or, for a question on the terms, from the tool's inputs. The model writes none of these. Each sentence is at most 25 words before its blanks are filled.",
+  "file": {
+    "label": "FEE SIGN-OFF",
+    "title": "[fund] · Management fee, [quarter_words]",
+    "italic": "Quarter ended [quarter_end] · read from the fund's books as of [as_of]",
+    "band_fees": "1. Fees for the quarter",
+    "band_short": "2. In short",
+    "band_terms": "3. Terms read from the documents",
+    "band_notes": "4. Notes",
+    "mint_in": "Commitments paying the fee: [commitments]",
+    "mint_after": "Held cost at [measured]: [held]",
+    "columns": [
+      "Investor",
+      "Base",
+      "Rate",
+      "Days",
+      "Fee",
+      "Booked",
+      "Clause"
+    ],
+    "gp_row_base": "no fee",
+    "total": "Total",
+    "short_ties_label": "Ties",
+    "short_not_label": "Does not tie",
+    "short_change_label": "Change",
+    "short_next_label": "Next",
+    "ties": "All [n] lines tie to the books. Total $[total], entry [ledger_entry].",
+    "not_tie_one": "Of [n] lines, [j] does not tie to the books. [investor]: booked $[booked], the terms give $[computed].",
+    "not_tie_more": "Of [n] lines, [j] do not tie to the books; each is in the table and the note.",
+    "not_tie_item": "[investor]: booked $[booked], the terms give $[computed].",
+    "total_change": "Total change from last quarter: [change].",
+    "unexplained": "Part of the change is not explained by the causes named.",
+    "next_signoff": "The drafted sign-off note is in outbox/.",
+    "next_question": "The drafted question for the fund's accountants is in outbox/.",
+    "note_rounding": "Fees are rounded once to the cent, half up ([rounding_clause]).",
+    "note_books": "Books as of [as_of]: commitments, closings, positions at cost, booked fees.",
+    "note_docs": "Documents read: [documents].",
+    "fee_setting_mark": "fee-setting",
+    "causes_list": "Causes: [causes].",
+    "later_label": "catch-up, [first_quarter] to [last_quarter]"
+  },
+  "causes": {
+    "1": {
+      "name": "the first full quarter",
+      "sentence": "Last quarter was the first quarter, a part quarter counted by days; this is the first full quarter."
+    },
+    "2": {
+      "name": "a new investor's catch-up",
+      "sentence": "[investor] joined at the [nth] close on [date] and is charged the fee back to the first close ([clause])."
+    },
+    "3": {
+      "name": "a new investor's first regular fee",
+      "sentence": "[investor] joined last quarter; this is its first regular fee."
+    },
+    "4": {
+      "name": "the investment period ended",
+      "sentence": "The investment period ended on [date]: [d1] days at [r1]% on commitments, [d2] days at [r2]% on held cost ([clauses])."
+    },
+    "5": {
+      "name": "the first quarter after the investment period",
+      "sentence": "This is the first full quarter after the investment period: [r2]% a year on each investor's share of held cost ([clause])."
+    },
+    "6": {
+      "name": "held cost moved",
+      "sentence": "The cost of investments held moved from $[a] to $[b] ([events])."
+    },
+    "7": {
+      "name": "nothing changed",
+      "sentence": "Nothing in the fee changed from last quarter."
+    }
+  },
+  "terms_plain": {
+    "first_close_date": [
+      "First closing date",
+      "[value]"
+    ],
+    "fee_start": [
+      "Date the fee starts",
+      "The first closing date"
+    ],
+    "investment_period": [
+      "Length of the investment period",
+      "[years] years from the first close, ending the day before the anniversary"
+    ],
+    "rate_in_period": [
+      "Yearly rate during the investment period",
+      "[value]%"
+    ],
+    "base_in_period": [
+      "Fee base during the investment period",
+      "Each investor's commitment"
+    ],
+    "rate_after_period": [
+      "Yearly rate after the investment period",
+      "[value]%"
+    ],
+    "base_after_period": [
+      "Fee base after the investment period",
+      "Each investor's share of held cost"
+    ],
+    "held_cost_share": [
+      "Each partner's share of held cost",
+      "Its commitment over all commitments, the GP partner's included"
+    ],
+    "held_cost_measured": [
+      "Date held cost is measured",
+      "The end of the quarter before"
+    ],
+    "held_cost_moves": [
+      "What changes held cost",
+      "Only sales, write-offs and purchases, at cost"
+    ],
+    "full_quarter": [
+      "Fee for a full quarter",
+      "One quarter of the yearly fee"
+    ],
+    "part_quarter": [
+      "Fee for a part quarter",
+      "Days covered over days in the quarter, first and last day counted"
+    ],
+    "billing": [
+      "When the fee is charged",
+      "In advance, on the first day of each quarter"
+    ],
+    "rounding": [
+      "Rounding",
+      "Worked out exactly, then rounded once to the cent, half a cent up"
+    ],
+    "fee_free": [
+      "Partners who pay no fee",
+      "[names]"
+    ],
+    "side_letters": [
+      "Side-letter rate cut",
+      "[name]: [cut] percentage point off each rate"
+    ],
+    "later_close": [
+      "Catch-up for later investors",
+      "Fees back to the first close, no interest"
+    ]
+  },
+  "note_kinds": {
+    "head": [
+      "Draft for review. Not sent.",
+      "To: The fund's accountants",
+      "From: CFO",
+      "Books as of: [as_of] · Refers to: [file]"
+    ],
+    "signoff_subject": "Subject: [quarter_words] management fee: approved for the statements",
+    "question_subject": "Subject: [quarter_words] management fee: one question before the statements",
+    "questions_subject": "Subject: [quarter_words] management fee: [j] questions before the statements",
+    "checked": "I checked the [quarter_words] management fee for each investor against the agreement and the books.",
+    "total_line": "The total worked out is $[total]; [tie] of [n] lines tie to the books.",
+    "signoff_close": "Every line ties to the books. Approved for the statements.",
+    "question_line": "For [investor], the fee worked out is $[computed] and the books show $[booked] (entry [entry]), a difference of $[difference].",
+    "terms_regular": "The terms used: base $[base], [rate]% a year, [days] of [days_in_quarter] days ([clauses]).",
+    "terms_split": "The terms used: [d1] days at [r1]% on $[base], then [d2] days at [r2]% on its $[share] share of held cost ([clauses]).",
+    "terms_gp": "The agreement charges [gp] no fee ([clause]).",
+    "ask_how": "How was this quarter's entry worked out?",
+    "sign": "CFO",
+    "terms_late": "The catch-up uses [rate]% a year on $[base], back to the first close ([clauses]):",
+    "late_quarter": "[quarter]: $[amount]",
+    "late_part": "[quarter]: $[amount], [d] of [D] days"
+  },
+  "terms_questions": {
+    "subject": "Subject: [quarter_words] management fee: a question on the agreement",
+    "not_stated": "[sections] [does] not state the [plain]. Can you confirm it for this fund?",
+    "not_stated_none": "The agreement does not state the [plain]. Can you confirm it for this fund?",
+    "clauses_disagree": "Sections [c1] and [c2] state the [plain] differently. Which one applies?",
+    "not_an_allowed_value": "[sections] [states] the [plain] in a form I need to confirm. How is it worked out for this fund?",
+    "partner_not_in_books": "[sections] [names] a partner the books do not list. Which partner does it cover?",
+    "left_to_judgment": "[sections] [leaves] the [plain] to be decided. What has been decided for this fund?",
+    "quote_refused_twice": "I could not confirm the [plain] from the words of [sections]. Can you confirm it for this fund?",
+    "close": "I will check the [quarter_words] fee once this is settled."
+  }
+}

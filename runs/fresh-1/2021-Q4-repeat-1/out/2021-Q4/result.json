@@ -1,0 +1,428 @@
+{
+ "fund_id": "fresh-1",
+ "fund_name": "Orvoley Ventures Fund I, L.P.",
+ "quarter": "2021-Q4",
+ "as_of": "2021-12-31",
+ "rows": [
+  {
+   "partner_id": "P01",
+   "name": "Orvoley GP, LLC",
+   "kind": "gp",
+   "line": "none",
+   "pieces": [],
+   "fee": "0.00",
+   "booked": "0.00",
+   "booked_entry": null,
+   "ties": true,
+   "clause": "8.15",
+   "commitment": "1250000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P02",
+   "name": "Yarvimont Fund of Funds II, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.10",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "26250.00",
+     "clauses": [
+      "8.4",
+      "side letter 1, clause 1"
+     ]
+    }
+   ],
+   "fee": "26250.00",
+   "booked": "26250.00",
+   "booked_entry": "F00011",
+   "ties": true,
+   "clause": "8.4, SL 1",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": true
+  },
+  {
+   "partner_id": "P03",
+   "name": "Kelvancroft Endowment Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00012",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P04",
+   "name": "Varnesby Holdings, LLC",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00013",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P05",
+   "name": "Holvasgarth Charitable Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00014",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P06",
+   "name": "Fennavale Partners Fund of Funds, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00015",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P07",
+   "name": "Sorvasgarth Family Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00016",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P08",
+   "name": "Clovesby Family Office, LLC",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00017",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P09",
+   "name": "Meridisthorn Foundation",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00018",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P10",
+   "name": "Sorvowyn Fund of Funds II, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00019",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P11",
+   "name": "Raskewick Endowment Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "fee": "28125.00",
+   "booked": "28125.00",
+   "booked_entry": "F00020",
+   "ties": true,
+   "clause": "8.4",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P12",
+   "name": "Norvellow Holdings, LLC",
+   "kind": "fee",
+   "line": "catch_up",
+   "pieces": [
+    {
+     "quarter": "2021-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2021-08-17",
+     "last_day": "2021-09-30",
+     "quarter_fee": "13756.79",
+     "clauses": [
+      "8.4",
+      "8.12",
+      "8.16"
+     ]
+    },
+    {
+     "quarter": "2021-Q4",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 92,
+     "days_in_quarter": 92,
+     "first_day": "2021-10-01",
+     "last_day": "2021-12-31",
+     "quarter_fee": "28125.00",
+     "clauses": [
+      "8.4",
+      "8.16"
+     ]
+    }
+   ],
+   "fee": "41881.79",
+   "booked": "38824.73",
+   "booked_entry": "F00021",
+   "ties": false,
+   "clause": "8.16",
+   "commitment": "5000000.00",
+   "close_number": 2,
+   "close_date": "2021-11-15",
+   "side_letter": false
+  }
+ ],
+ "total": {
+  "fee": "321256.79",
+  "booked": "318199.73",
+  "ledger_entry": "L00002"
+ },
+ "tie_count": {
+  "tie": 11,
+  "lines": 12
+ },
+ "last_quarter": {
+  "quarter": "2021-Q3",
+  "total": "136650.78"
+ },
+ "total_change": "184606.01",
+ "causes": [
+  1,
+  2
+ ],
+ "shown_cause": 2,
+ "unexplained_change": false,
+ "period_end": "2026-08-16",
+ "held_cost_measured": "2021-09-30",
+ "held_cost": "500000.00",
+ "commitments_paying": "55000000.00",
+ "note_kind": "question_for_accountants",
+ "fee_setting_terms": [
+  "rate_in_period",
+  "side_letters"
+ ],
+ "change_held": {
+  "from": "0.00",
+  "to": "500000.00",
+  "events": "purchase of Lorranbeck Energy, Inc. on Sep 16, 2021"
+ },
+ "change_sentence": "Norvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee back to the first close (8.16).",
+ "result_id": "8a8bd60bac36",
+ "files": {
+  "html": "out/2021-Q4/signoff.html",
+  "csv": "out/2021-Q4/signoff.csv",
+  "terms": "out/2021-Q4/terms.json"
+ },
+ "note": {
+  "kind": "question_for_accountants",
+  "path": "outbox/2021-Q4-question.md"
+ }
+}

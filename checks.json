@@ -1,0 +1,22 @@
+{
+  "note": "Words a tool in the fund-fee field must never say on its own, and general wording checks. Run by the tests over every line the build writes (the file, the note, the replies, page text) and by the publish scan over prose files. Matches are whole words ignoring case; a hyphen is not part of a word, so the exceptions below are removed before matching.",
+  "field": {
+    "advice": ["recommend", "recommends", "recommended", "recommending", "recommendation", "recommendations", "advise", "advises", "advised", "advice", "you should", "we suggest", "suggest", "suggests", "best practice", "opinion", "in our view"],
+    "tax": ["tax", "taxes", "taxable", "deductible", "tax treatment", "withholding", "K-1"],
+    "legal": ["legal", "legally", "binding", "enforceable", "breach", "violates", "violation", "compliant", "compliance", "the law", "regulation", "regulatory", "fiduciary"],
+    "legal_cs": ["SEC"],
+    "blame": ["error", "errors", "mistake", "mistakes", "wrong", "incorrect", "overcharge", "overcharged", "undercharge", "undercharged", "overbill", "overbilled", "catch", "catches", "caught", "fraud", "discrepancy", "discrepancies", "should have been", "misbooked"],
+    "norms": ["market standard", "market terms", "standard terms", "industry standard", "standard practice", "typical", "typically", "customary", "most funds", "common practice"]
+  },
+  "exceptions": ["catch-up", "catch-ups", "standard library", "a test, not a score"],
+  "exempt_sentence": "It gives no accounting, tax or legal advice.",
+  "exempt_files": {"SKILL.md": 1, "PROCEDURE.md": 1, "README.md": 1},
+  "must_pass": ["management fee", "fee", "commitment", "commitments", "investment period", "cost of investments still held", "held cost", "side letter", "first close", "later close", "catch-up", "part quarter", "days", "day count", "rounding", "GP", "LP", "investor", "partner", "clause", "agreement", "books", "ledger", "booked", "ties to the books", "does not tie", "difference", "right to the cent", "quarter", "sign-off", "sign off", "CFO", "fund's accountants", "question", "outbox", "note", "draft", "read-only", "data server", "calculator", "procedure", "check", "separate check", "In short", "as of", "statements", "Sample data", "%", "$"],
+  "hard_fail": ["built with", "powered by", "made with", "not affiliated", "unofficial", "made by", "by hand", "hand-written", "checked by a person", "founder", "founding"],
+  "hard_fail_cs": [],
+  "british": ["colour", "colours", "labelled", "labelling", "behaviour", "licence", "organise", "organised", "analyse", "analysed", "favour", "centre"],
+  "visible_files": ["README.md", "DECISIONS.md", "HOW-IT-WAS-BUILT.md", "CHANGES.md", "PROCEDURE.md", "site/index.html", "site/data/chrome.json", "harness/summary_sentences.json", "servers/calc/note_sentences.json"],
+  "no_mcp_in": ["site/"],
+  "plain_words_in_how_it_works": ["Qa", "Qb", "yardstick", "join proof", "fingerprinted", "reserve", "recompute", "stop rule", "MCP"],
+  "ai_feel_eye_check": ["seamless", "leverage", "unlock", "supercharge", "effortless", "robust", "cutting-edge", "streamline", "empower", "at a glance", "actionable", "insights", "elevate", "holistic", "magic", "frontier", "heavy lift", "wow"]
+}

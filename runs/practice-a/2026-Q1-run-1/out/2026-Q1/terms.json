@@ -1,0 +1,152 @@
+{
+ "first_close_date": {
+  "value": "2022-02-15",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.1(a)"
+  },
+  "quote": "\"First Closing Date\" means February 15, 2022."
+ },
+ "fee_start": {
+  "value": "first_close",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.1(c)"
+  },
+  "quote": "\"Fee Quarter\" means a calendar quarter; the first runs from the First Closing Date to that quarter's end."
+ },
+ "investment_period": {
+  "value": {
+   "years_after_first_close": 4
+  },
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.1(b)"
+  },
+  "quote": "\"Investment Period\" means the First Closing Date through the day before its fourth anniversary."
+ },
+ "rate_in_period": {
+  "value": "2.00",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.2"
+  },
+  "quote": "Each Fee Partner's yearly fee is 2.00% of its Commitment."
+ },
+ "base_in_period": {
+  "value": "commitment",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.2"
+  },
+  "quote": "Each Fee Partner's yearly fee is 2.00% of its Commitment."
+ },
+ "rate_after_period": {
+  "value": "1.50",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.3"
+  },
+  "quote": "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost."
+ },
+ "base_after_period": {
+  "value": "share_of_held_cost",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.3"
+  },
+  "quote": "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost."
+ },
+ "held_cost_share": {
+  "value": "commitment_over_all_commitments_gp_included",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.3"
+  },
+  "quote": "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+ },
+ "held_cost_measured": {
+  "value": "end_of_previous_quarter",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.3"
+  },
+  "quote": "Held Cost is measured at the end of the previous Fee Quarter."
+ },
+ "held_cost_moves": {
+  "value": "sales_writeoffs_purchases_only",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.1(e)"
+  },
+  "quote": "Only a sale, a write-off or a purchase changes it: a sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost."
+ },
+ "full_quarter": {
+  "value": "one_quarter_of_yearly",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.5(a)"
+  },
+  "quote": "A full Fee Quarter's fee is one quarter of the yearly fee."
+ },
+ "part_quarter": {
+  "value": "days_over_days_in_quarter_both_ends_counted",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.5(b)"
+  },
+  "quote": "A part of a Fee Quarter pays the full-quarter fee times the days in that part, divided by the days in that calendar quarter, counting the first and last day."
+ },
+ "billing": {
+  "value": "quarterly_in_advance_first_day",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.5(c)"
+  },
+  "quote": "Each Fee Quarter's fee is charged in advance on its first day (the first, on the First Closing Date) and drawn by capital call within each Fee Partner's Commitment."
+ },
+ "rounding": {
+  "value": "exact_then_half_up_to_cent_once_per_partner_quarter",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.5(d)"
+  },
+  "quote": "Each Fee Partner's fee for a Fee Quarter is worked out exactly, then rounded once to the nearest cent, half a cent up."
+ },
+ "fee_free": {
+  "value": [
+   "P01"
+  ],
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.4"
+  },
+  "quote": "The GP Partner pays no fee under this Section."
+ },
+ "side_letters": {
+  "value": [
+   {
+    "partner_id": "P11",
+    "cut_points": "0.25",
+    "applies": "both_periods_and_catch_up"
+   }
+  ],
+  "source": {
+   "doc_id": "side-letter-1",
+   "clause": "1"
+  },
+  "quote": "For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it."
+ },
+ "later_close": {
+  "value": {
+   "pays_back_to": "first_close",
+   "through": "admission_quarter",
+   "interest": "none"
+  },
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.6"
+  },
+  "quote": "A Fee Partner admitted after the First Closing Date pays, on its admission day and without interest, the fees it would have paid for every Fee Quarter from the First Closing Date through the Fee Quarter of its admission, as if admitted on the First Closing Date (the \"catch-up\")."
+ }
+}

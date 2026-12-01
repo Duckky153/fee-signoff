@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fee Sign-off</title>
+<meta name="description" content="A Claude skill for a fund CFO to sign off the management fee at quarter end, shown on a recorded run.">
+<meta property="og:title" content="Fee Sign-off">
+<meta property="og:description" content="A Claude skill for a fund CFO to sign off the management fee at quarter end.">
+<meta property="og:image" content="https://duckky153.github.io/fee-signoff/og.png">
+<meta property="og:url" content="https://duckky153.github.io/fee-signoff/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the run</a>
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><span class="name">Fee Sign-off</span><span class="sample">SAMPLE DATA</span></div>
+    <nav><a href="#procedure">Procedure</a><a href="#tested">How it was tested</a><a href="https://github.com/Duckky153/fee-signoff">Code</a></nav>
+  </div>
+</header>
+<div class="standin" id="standin" hidden></div>
+<main id="main" class="wrap">
+  <p class="intro" id="intro"></p>
+  <p class="result" id="result"></p>
+  <div class="viewhead" id="viewhead" hidden></div>
+  <div class="grid">
+    <section class="tile" aria-label="The run">
+      <div class="panel">
+        <div class="card">
+          <div class="card-small" id="qsmall"></div>
+          <div class="card-q" id="question"></div>
+        </div>
+        <ol class="steps" id="steps"></ol>
+        <p class="reply" id="reply"></p>
+        <div class="checks" id="checks"></div>
+      </div>
+      <p class="links" id="links"></p>
+    </section>
+    <section class="file" aria-label="The sign-off file">
+      <div class="nofile" id="nofile" hidden></div>
+      <div class="note first" id="notefirst" hidden></div>
+      <iframe id="file" title="The sign-off file from this run" scrolling="no"></iframe>
+      <a class="openfile" id="openfile" href="#" target="_blank" rel="noopener">Open the file</a>
+      <div class="note" id="note" hidden>
+        <div class="note-label">The note, as saved in outbox/</div>
+        <pre id="notetext"></pre>
+      </div>
+    </section>
+  </div>
+</main>
+<div class="sheet-overlay" id="overlay" hidden>
+  <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+    <button class="close" id="close" aria-label="Close">Close</button>
+    <h2 id="overlay-title"></h2>
+    <div id="overlay-body"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

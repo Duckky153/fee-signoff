@@ -1,0 +1,20 @@
+{
+ "main": {
+  "folder": "fresh-1/2026-Q3-run-1",
+  "fund": "fresh-1",
+  "label": "Test fund, run 1",
+  "fund_dir": "funds/fresh-1"
+ },
+ "second": {
+  "folder": "fresh-1/2021-Q4-run-1",
+  "fund": "fresh-1",
+  "label": "Test fund, the final close quarter",
+  "fund_dir": "funds/fresh-1"
+ },
+ "practice": {
+  "folder": "practice-a/2026-Q1-run-1",
+  "fund": "practice-a",
+  "label": "Practice fund (the skill was built on it)",
+  "base": "runs"
+ }
+}

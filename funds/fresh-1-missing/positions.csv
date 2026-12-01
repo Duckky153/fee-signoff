@@ -1,0 +1,17 @@
+# Sample data: a made-up fund.
+event_id,position_id,company,date,kind,cost_change,value_change
+E001,V01,"Lorranbeck Energy, Inc.",2021-09-16,buy,500000.00,
+E002,V02,"Daskavale Data, Inc.",2021-11-02,buy,525000.00,
+E003,V03,"Wendorly Payments, Inc.",2021-12-19,buy,550000.00,
+E004,V04,"Veskellow Materials, Inc.",2022-02-04,buy,575000.00,
+E005,V05,"Kelvewick Robotics, Inc.",2022-03-23,buy,600000.00,
+E006,V06,"Brevastead Health, Inc.",2022-05-09,buy,625000.00,
+E007,V07,"Quenanbeck Labs, Inc.",2022-06-25,buy,650000.00,
+E008,V08,"Ravelinford Software, Inc.",2022-08-11,buy,675000.00,
+E011,V01,"Lorranbeck Energy, Inc.",2022-09-21,buy,250000.00,
+E009,V09,"Selvanbeck Bio, Inc.",2022-09-27,buy,700000.00,
+E010,V10,"Caskancroft Logistics, Inc.",2022-11-13,buy,725000.00,
+E015,V05,"Kelvewick Robotics, Inc.",2025-06-05,write_down,0.00,-125000.00
+E014,V04,"Veskellow Materials, Inc.",2026-01-18,partial_sale,-100000.00,
+E012,V02,"Daskavale Data, Inc.",2026-04-20,sale,-300000.00,
+E013,V03,"Wendorly Payments, Inc.",2026-05-11,write_off,-550000.00,

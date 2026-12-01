@@ -1,0 +1,20 @@
+{
+ "run_id": "run-0023",
+ "fund": "fresh-1",
+ "quarter": "2021-Q4",
+ "as_of": "2021-12-31",
+ "step": "scored",
+ "seconds": 17.2,
+ "requests": 4,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 14741,
+  "cache_read_input_tokens": 48029,
+  "output_tokens": 2229
+ },
+ "list_price_usd": 0.08607290000000001,
+ "outcome": "ok",
+ "books_unchanged": true,
+ "command_version": "2.1.322",
+ "model": "claude-sonnet-5-5"
+}

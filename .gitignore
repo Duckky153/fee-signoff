@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cache/
+local/
+/out/
+/outbox/
+.DS_Store

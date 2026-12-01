@@ -1,0 +1,30 @@
+{
+ "mcpServers": {
+  "books": {
+   "command": "python3",
+   "args": [
+    "-I",
+    "servers/books/server.py"
+   ],
+   "env": {
+    "FUND_DIR": "funds/fresh-1",
+    "AS_OF": "2026-09-30",
+    "CALL_LOG": "logs/books.jsonl"
+   }
+  },
+  "calc": {
+   "command": "python3",
+   "args": [
+    "-I",
+    "servers/calc/server.py"
+   ],
+   "env": {
+    "FUND_DIR": "funds/fresh-1",
+    "AS_OF": "2026-09-30",
+    "OUT_DIR": "out",
+    "OUTBOX_DIR": "outbox",
+    "CALL_LOG": "logs/calc.jsonl"
+   }
+  }
+ }
+}

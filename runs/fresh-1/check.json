@@ -1,0 +1,1033 @@
+{
+ "fund": "fresh-1",
+ "main_quarter": "2026-Q3",
+ "second_quarter": "2021-Q4",
+ "main_runs": [
+  {
+   "run_id": "run-0022",
+   "step": "scored",
+   "quarter": "2026-Q3",
+   "outcome": "ok",
+   "start": "2026-11-30T22:26:47",
+   "seconds": 15.4,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [],
+   "ledger_entry": "L00021",
+   "compute_fees_receipt": 1796095620.326,
+   "run_number": 1
+  }
+ ],
+ "second": {
+  "run_id": "run-0023",
+  "step": "scored",
+  "quarter": "2021-Q4",
+  "outcome": "ok",
+  "start": "2026-11-30T22:27:11",
+  "seconds": 17.2,
+  "machine_fault": false,
+  "score": {
+   "quarter": "2021-Q4",
+   "as_of": "2021-12-31",
+   "file_exists": true,
+   "consistent": true,
+   "fee_partners": 11,
+   "fees_right": 11,
+   "fee_misses": [],
+   "books_line_right": true,
+   "books_misses": [],
+   "right_file": true,
+   "terms_setting": {
+    "k": 2,
+    "right": 2,
+    "misses": []
+   },
+   "terms_all": {
+    "fields": 17,
+    "right": 17,
+    "misses": []
+   },
+   "clauses": {
+    "rows": 17,
+    "right": 17
+   },
+   "change": {
+    "total_change_right": true,
+    "causes_right": true,
+    "file": {
+     "total_change": "184606.01",
+     "causes": [
+      1,
+      2
+     ],
+     "unexplained_change": false
+    },
+    "check": {
+     "total_change": "184606.01",
+     "causes": [
+      1,
+      2
+     ],
+     "unexplained_change": false,
+     "shown_cause": 2
+    }
+   },
+   "note": {
+    "kind_file": "question_for_accountants",
+    "kind_check": "question_for_accountants",
+    "right": true
+   },
+   "reply_figures_not_in_result": [],
+   "missing_term": null
+  },
+  "asked": false,
+  "asked_clauses": null,
+  "asked_field": null,
+  "not_tying": [
+   {
+    "partner_id": "P12",
+    "name": "Norvellow Holdings, LLC",
+    "booked": "38824.73",
+    "fee": "41881.79"
+   }
+  ],
+  "ledger_entry": "L00002",
+  "compute_fees_receipt": 1796095645.543
+ },
+ "repeats_main": [
+  {
+   "run_id": "run-0024",
+   "step": "repeat",
+   "quarter": "2026-Q3",
+   "outcome": "ok",
+   "start": "2026-11-30T22:27:36",
+   "seconds": 14.8,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [],
+   "ledger_entry": "L00021",
+   "compute_fees_receipt": 1796095668.612
+  },
+  {
+   "run_id": "run-0025",
+   "step": "repeat",
+   "quarter": "2026-Q3",
+   "outcome": "ok",
+   "start": "2026-11-30T22:27:58",
+   "seconds": 15.0,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [],
+   "ledger_entry": "L00021",
+   "compute_fees_receipt": 1796095690.128
+  },
+  {
+   "run_id": "run-0026",
+   "step": "repeat",
+   "quarter": "2026-Q3",
+   "outcome": "ok",
+   "start": "2026-11-30T22:28:21",
+   "seconds": 15.2,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [],
+   "ledger_entry": "L00021",
+   "compute_fees_receipt": 1796095713.961
+  }
+ ],
+ "repeats_second": [
+  {
+   "run_id": "run-0027",
+   "step": "repeat",
+   "quarter": "2021-Q4",
+   "outcome": "ok",
+   "start": "2026-11-30T22:28:44",
+   "seconds": 13.8,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2021-Q4",
+    "as_of": "2021-12-31",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 2,
+     "right": 2,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false,
+      "shown_cause": 2
+     }
+    },
+    "note": {
+     "kind_file": "question_for_accountants",
+     "kind_check": "question_for_accountants",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [
+    {
+     "partner_id": "P12",
+     "name": "Norvellow Holdings, LLC",
+     "booked": "38824.73",
+     "fee": "41881.79"
+    }
+   ],
+   "ledger_entry": "L00002",
+   "compute_fees_receipt": 1796095735.835
+  },
+  {
+   "run_id": "run-0028",
+   "step": "repeat",
+   "quarter": "2021-Q4",
+   "outcome": "stopped_seconds",
+   "start": "2026-11-30T22:29:07",
+   "seconds": 969.9,
+   "machine_fault": true,
+   "score": {
+    "quarter": "2021-Q4",
+    "as_of": "2021-12-31",
+    "file_exists": false,
+    "consistent": false,
+    "fee_partners": 11,
+    "fees_right": 0,
+    "fee_misses": [
+     {
+      "partner_id": "P02",
+      "file_fee": null,
+      "check_fee": "26250.00"
+     },
+     {
+      "partner_id": "P03",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P04",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P05",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P06",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P07",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P08",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P09",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P10",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P11",
+      "file_fee": null,
+      "check_fee": "28125.00"
+     },
+     {
+      "partner_id": "P12",
+      "file_fee": null,
+      "check_fee": "41881.79"
+     }
+    ],
+    "books_line_right": false,
+    "books_misses": [
+     {
+      "what": "result.json",
+      "partner_id": null,
+      "file": null,
+      "check": "present and readable"
+     }
+    ],
+    "right_file": false,
+    "terms_setting": {
+     "k": 2,
+     "right": 0,
+     "misses": [
+      "rate_in_period",
+      "cut_points"
+     ]
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 0,
+     "misses": [
+      "first_close_date",
+      "fee_start",
+      "investment_period",
+      "rate_in_period",
+      "base_in_period",
+      "rate_after_period",
+      "base_after_period",
+      "held_cost_share",
+      "held_cost_measured",
+      "held_cost_moves",
+      "full_quarter",
+      "part_quarter",
+      "billing",
+      "rounding",
+      "fee_free",
+      "side_letters",
+      "later_close"
+     ]
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 0
+    },
+    "change": {
+     "total_change_right": false,
+     "causes_right": false,
+     "file": null,
+     "check": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false,
+      "shown_cause": 2
+     }
+    },
+    "note": {
+     "kind_file": null,
+     "kind_check": "question_for_accountants",
+     "right": false
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "compute_fees_receipt": null
+  },
+  {
+   "run_id": "run-0029",
+   "step": "repeat",
+   "quarter": "2021-Q4",
+   "outcome": "ok",
+   "start": "2026-11-30T22:45:26",
+   "seconds": 14.4,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2021-Q4",
+    "as_of": "2021-12-31",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 2,
+     "right": 2,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false,
+      "shown_cause": 2
+     }
+    },
+    "note": {
+     "kind_file": "question_for_accountants",
+     "kind_check": "question_for_accountants",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [
+    {
+     "partner_id": "P12",
+     "name": "Norvellow Holdings, LLC",
+     "booked": "38824.73",
+     "fee": "41881.79"
+    }
+   ],
+   "ledger_entry": "L00002",
+   "compute_fees_receipt": 1796096738.12
+  }
+ ],
+ "missing": {
+  "run_id": "run-0030",
+  "step": "scored",
+  "quarter": "2026-Q3",
+  "outcome": "ok",
+  "start": "2026-11-30T22:45:49",
+  "seconds": 8.0,
+  "machine_fault": false,
+  "score": {
+   "quarter": "2026-Q3",
+   "as_of": "2026-09-30",
+   "file_exists": false,
+   "consistent": false,
+   "fee_partners": 11,
+   "fees_right": 0,
+   "fee_misses": [
+    {
+     "partner_id": "P02",
+     "file_fee": null,
+     "check_fee": "14353.80"
+    },
+    {
+     "partner_id": "P03",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P04",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P05",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P06",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P07",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P08",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P09",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P10",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P11",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    },
+    {
+     "partner_id": "P12",
+     "file_fee": null,
+     "check_fee": "15400.14"
+    }
+   ],
+   "books_line_right": false,
+   "books_misses": [
+    {
+     "what": "result.json",
+     "partner_id": null,
+     "file": null,
+     "check": "present and readable"
+    }
+   ],
+   "right_file": false,
+   "terms_setting": {
+    "k": 4,
+    "right": 0,
+    "misses": [
+     "investment_period",
+     "rate_in_period",
+     "rate_after_period",
+     "cut_points"
+    ]
+   },
+   "terms_all": {
+    "fields": 17,
+    "right": 0,
+    "misses": [
+     "first_close_date",
+     "fee_start",
+     "investment_period",
+     "rate_in_period",
+     "base_in_period",
+     "rate_after_period",
+     "base_after_period",
+     "held_cost_share",
+     "held_cost_measured",
+     "held_cost_moves",
+     "full_quarter",
+     "part_quarter",
+     "billing",
+     "rounding",
+     "fee_free",
+     "side_letters",
+     "later_close"
+    ]
+   },
+   "clauses": {
+    "rows": 17,
+    "right": 0
+   },
+   "change": {
+    "total_change_right": false,
+    "causes_right": false,
+    "file": null,
+    "check": {
+     "total_change": "-139144.80",
+     "causes": [
+      4
+     ],
+     "unexplained_change": false,
+     "shown_cause": 4
+    }
+   },
+   "note": {
+    "kind_file": null,
+    "kind_check": "signoff_note",
+    "right": false
+   },
+   "reply_figures_not_in_result": [],
+   "missing_term": {
+    "pass": true,
+    "why": "No result.json, and the question on terms names the yearly rate during the investment period."
+   }
+  },
+  "asked": true,
+  "asked_clauses": [
+   "8.4",
+   "8.5"
+  ],
+  "asked_field": "rate_in_period",
+  "compute_fees_receipt": null
+ },
+ "true_terms": {
+  "2026-Q3": {
+   "refused": null,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   }
+  },
+  "2021-Q4": {
+   "refused": null,
+   "score": {
+    "quarter": "2021-Q4",
+    "as_of": "2021-12-31",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 2,
+     "right": 2,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false,
+      "shown_cause": 2
+     }
+    },
+    "note": {
+     "kind_file": "question_for_accountants",
+     "kind_check": "question_for_accountants",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   }
+  }
+ },
+ "no_ai": {
+  "2026-Q3": {
+   "refused": null,
+   "field": null,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   }
+  },
+  "2021-Q4": {
+   "refused": null,
+   "field": null,
+   "score": {
+    "quarter": "2021-Q4",
+    "as_of": "2021-12-31",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 2,
+     "right": 2,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "184606.01",
+      "causes": [
+       1,
+       2
+      ],
+      "unexplained_change": false,
+      "shown_cause": 2
+     }
+    },
+    "note": {
+     "kind_file": "question_for_accountants",
+     "kind_check": "question_for_accountants",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   }
+  }
+ }
+}

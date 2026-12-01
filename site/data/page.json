@@ -1,0 +1,1253 @@
+{
+ "standin": false,
+ "summary": {
+  "outcome": "A",
+  "intro": "A Claude skill for a fund CFO to sign off the management fee at quarter end.",
+  "result_line": "Test fund, first run: all 11 fees right to the cent, 1 minute after its prepared books were loaded.",
+  "check_label": "THE SEPARATE CHECK",
+  "check_rows": [
+   {
+    "ok": true,
+    "text": "All 11 fees match, to the cent"
+   },
+   {
+    "ok": true,
+    "text": "Total ties to the books, entry L00021"
+   },
+   {
+    "ok": true,
+    "text": "Fee-setting terms read right: 4 of 4"
+   }
+  ],
+  "sheet": {
+   "rows": [
+    [
+     "Terms that set a fee, quarter the period ended",
+     "4 of 4",
+     "4 of 4"
+    ],
+    [
+     "Terms that set a fee, quarter of the final close",
+     "2 of 2",
+     "2 of 2"
+    ],
+    [
+     "Fees right to the cent, both quarters",
+     "22 of 22",
+     "22 of 22"
+    ]
+   ],
+   "line": "On this agreement, plain pattern rules with no AI read the terms and got the fees as well as the AI did.",
+   "quarters": [
+    [
+     "Investment period ended (Q3 2026)",
+     "right file",
+     "1 minute after its prepared books were loaded, run 1"
+    ],
+    [
+     "Final close (Q4 2021)",
+     "showed the line that does not tie",
+     ""
+    ]
+   ]
+  },
+  "second": {
+   "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+   "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
+   "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+  }
+ },
+ "views": {
+  "main": {
+   "key": "main",
+   "label": "Test fund, run 1",
+   "fund": "fresh-1",
+   "quarter": "2026-Q3",
+   "quarter_words": "Q3 2026",
+   "as_of": "2026-09-30",
+   "as_of_words": "Sep 30, 2026",
+   "question": "Can I sign off this quarter's management fee for the statements?",
+   "steps": [
+    {
+     "server": "Books",
+     "text": "read the agreement, side letter"
+    },
+    {
+     "server": "Books",
+     "text": "read the books: 12 partners"
+    },
+    {
+     "server": "Calculator",
+     "text": "worked out 11 fees"
+    },
+    {
+     "server": "Calculator",
+     "text": "saved the file and the note"
+    }
+   ],
+   "reply_short": "12 of 12 lines tie to the books. The investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at",
+   "reply_more": true,
+   "reply": "12 of 12 lines tie to the books.\nThe investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at 1.75% on held cost (8.4, 8.6, 8.12).\nFile: out/2026-Q3/signoff.html (also signoff.csv and terms.json in out/2026-Q3/).\nNote: outbox/2026-Q3-signoff-note.md\nNothing was sent.",
+   "conversation": [
+    {
+     "t": 2.335,
+     "kind": "call",
+     "server": "Books",
+     "tool": "fund_overview",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.342,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_documents",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.345,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_investors",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.356,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_investors",
+     "error": false,
+     "text": "{\"as_of\":\"2026-09-30\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"commitment\":\"1250000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"partn",
+     "summary": "12 partners, total commitments $56,250,000",
+     "full": "{\"as_of\":\"2026-09-30\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"commitment\":\"1250000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"partner_id\":\"P02\",\"name\":\"Yarvimont Fund of Funds II, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":\"side-letter-1\"},{\"partner_id\":\"P03\",\"name\":\"Kelvancroft Endowment Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P04\",\"name\":\"Varnesby Holdings, LLC\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P05\",\"name\":\"Holvasgarth Charitable Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P06\",\"name\":\"Fennavale Partners Fund of Funds, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P07\",\"name\":\"Sorvasgarth Family Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P08\",\"name\":\"Clovesby Family Office, LLC\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P09\",\"name\":\"Meridisthorn Foundation\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P10\",\"name\":\"Sorvowyn Fund of Funds II, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P11\",\"name\":\"Raskewick Endowment Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P12\",\"name\":\"Norvellow Holdings, LLC\",\"commitment\":\"5000000.00\",\"close_number\":2,\"close_date\":\"2021-11-15\",\"gp_partner\":false,\"side_letter_doc_id\":null}],\"total_commitments\":\"56250000.00\"}"
+    },
+    {
+     "t": 2.357,
+     "kind": "result",
+     "server": "Books",
+     "tool": "fund_overview",
+     "error": false,
+     "text": "{\"fund_id\":\"fresh-1\",\"name\":\"Orvoley Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2021-08-17\"},{\"number\":2,\"date\":\"2021-11-15\"}],\"first_quarter_on_books\":\"2021-Q3\",\"as_of\":\"20",
+     "summary": "Orvoley Ventures Fund I, L.P., books as of 2026-09-30, last closed quarter 2026-Q3",
+     "full": "{\"fund_id\":\"fresh-1\",\"name\":\"Orvoley Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2021-08-17\"},{\"number\":2,\"date\":\"2021-11-15\"}],\"first_quarter_on_books\":\"2021-Q3\",\"as_of\":\"2026-09-30\",\"last_closed_quarter\":\"2026-Q3\",\"partner_count\":12}"
+    },
+    {
+     "t": 2.357,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_documents",
+     "error": false,
+     "text": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"kind\":\"agreement\",\"date\":\"2021-08-17\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for ",
+     "summary": "agreement, side-letter-1",
+     "full": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"kind\":\"agreement\",\"date\":\"2021-08-17\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"kind\":\"side_letter\",\"date\":\"2021-08-17\",\"partner_id\":\"P02\"}]}"
+    },
+    {
+     "t": 3.707,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"agreement\"\n}",
+     "summary": "agreement",
+     "full": "{\n \"doc_id\": \"agreement\"\n}"
+    },
+    {
+     "t": 3.719,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund is a ",
+     "summary": "Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.: 44 clauses",
+     "full": "{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund is a limited partnership formed to make long term investments in developing enterprises. The Fund may acquire, hold, support and dispose of interests in those enterprises and may maintain cash for obligations and future investment needs.\"},{\"clause\":\"1.2\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund operates through its general partner and the manager named in this agreement. The general partner acts for the partnership within the limits of this agreement. The manager performs the administrative and investment functions assigned to it here. Each shall keep records sufficient to describe its work for the Fund.\"},{\"clause\":\"1.3\",\"heading\":\"Formation and Purpose.\",\"text\":\"The partners intend that their rights arise from this agreement and from any written side letter addressed to a particular partner. A side letter applies only to its named partner and does not amend another partner’s rights. The agreement is interpreted as a complete set of provisions for this sample partnership.\"},{\"clause\":\"2.1\",\"heading\":\"Defined Terms.\",\"text\":\"“Fund” means Orvoley Ventures Fund I, L.P.. “General Partner” means Orvoley GP, LLC. “Manager” means Orvoley Management, LLC. “Partner” means a person admitted to the Fund as a limited partner or as the general partner. “Fee Partner” means a limited partner that has an obligation to pay management fees under Section 8.\"},{\"clause\":\"2.2\",\"heading\":\"Defined Terms.\",\"text\":\"“Commitment” is the amount a partner has agreed to contribute when called under this agreement. “Total Commitments” is the sum of all partner commitments, including the General Partner’s commitment. “Investment” means an asset acquired for the portfolio. “Held Cost” means the recorded cost of portfolio investments remaining after purchases, sales and write-offs.\"},{\"clause\":\"2.3\",\"heading\":\"Defined Terms.\",\"text\":\"“Closing” is an admission event identified by a closing number in the Fund’s records. “First Closing” is the initial admission event. “Admission Date” is the date on which a partner is accepted and its commitment is recorded. “Quarter” is a calendar quarter. “Business Record” means a book, schedule, notice or other record maintained for Fund operations.\"},{\"clause\":\"3.1\",\"heading\":\"Partner Admissions.\",\"text\":\"The General Partner may accept subscriptions that meet the Fund’s stated admission process. A subscription becomes effective when accepted and entered in the partner register. The register identifies the partner, commitment, closing number, admission date and any applicable side-letter document.\"},{\"clause\":\"3.2\",\"heading\":\"Partner Admissions.\",\"text\":\"Each admitted partner receives an identification number. The identification number remains associated with that partner in the Fund’s books. A partner may not transfer its interest except under the transfer provisions of this agreement and after delivery of the required documents.\"},{\"clause\":\"3.3\",\"heading\":\"Partner Admissions.\",\"text\":\"The Fund may hold more than one closing. A later admission does not alter the commitments or admission dates already recorded for existing partners. Each partner is responsible for the contribution obligations and charges that this agreement assigns to it.\"},{\"clause\":\"4.1\",\"heading\":\"Capital Contributions.\",\"text\":\"The General Partner may issue a written contribution notice stating the amount due, the payment date and the Fund purpose for the call. Each partner contributes its share in proportion to its commitment unless a particular obligation is assigned differently in this agreement. The Fund records each contribution against the partner’s account.\"},{\"clause\":\"4.2\",\"heading\":\"Capital Contributions.\",\"text\":\"A contribution notice gives partners enough information to identify the call and its due date. Funds received are deposited to an account maintained for the Fund and are applied to Fund purposes. The Manager keeps the notice and evidence of receipt with the Fund records.\"},{\"clause\":\"4.3\",\"heading\":\"Capital Contributions.\",\"text\":\"A partner’s commitment is not increased by an ordinary contribution. Any change to a commitment requires a writing signed by the affected partner and the General Partner, and the register is updated to reflect the agreed amount.\"},{\"clause\":\"5.1\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"The Manager records each acquisition by investment identifier, issuer, date, cost and supporting reference. Additional purchases in an existing investment are recorded as separate events. The Fund preserves the sequence of events so that the remaining cost can be reconstructed at a later date.\"},{\"clause\":\"5.2\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"When an investment is sold in whole or in part, the records show the portion disposed of and its assigned cost. When an investment is written off, the remaining cost removed is recorded. Changes in estimated value are entered separately from changes in cost.\"},{\"clause\":\"5.3\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"The Fund may retain cash for expenses and pending obligations. The investment records distinguish cash activity from investment cost. A partner may request a copy of its account statement through the ordinary reporting process.\"},{\"clause\":\"6.1\",\"heading\":\"Expenses and Administration.\",\"text\":\"The Fund bears its organizational and operating expenses, including costs of formation, recordkeeping, custody, portfolio administration and communications. The Manager records each expense with its date, amount and business purpose. Expenses are distinct from the management fee described in Section 8.\"},{\"clause\":\"6.2\",\"heading\":\"Expenses and Administration.\",\"text\":\"The Manager prepares periodic statements of contributions, expenses, distributions and investment activity. The statements use consistent labels and identify entries that relate to an individual partner. The General Partner reviews the records and retains them with the Fund’s books.\"},{\"clause\":\"6.3\",\"heading\":\"Expenses and Administration.\",\"text\":\"A partner may deliver a written inquiry about a statement or entry. The Fund will direct the inquiry to the appropriate record custodian and provide a response based on the books. A correction is entered in the records with a description of the item corrected and the date of the correction.\"},{\"clause\":\"7.1\",\"heading\":\"Distributions and Reports.\",\"text\":\"Available proceeds may be distributed after the Fund has provided for its obligations and anticipated expenses. The General Partner records the date, amount and recipient of each distribution. The records also identify any reserve maintained for an identified purpose.\"},{\"clause\":\"7.2\",\"heading\":\"Distributions and Reports.\",\"text\":\"The Manager provides partners with periodic information about portfolio activity and Fund operations. Reports may describe acquisitions, dispositions, changes in portfolio value and material administrative events. Such reporting does not change the cost records used under Section 8.\"},{\"clause\":\"7.3\",\"heading\":\"Distributions and Reports.\",\"text\":\"The Fund keeps its partner register, contribution records, expense schedules, investment event records and distribution records in an organized form. Records may be maintained electronically, provided that they can be reproduced as a readable copy.\"},{\"clause\":\"9.1\",\"heading\":\"Side Letters.\",\"text\":\"The General Partner may enter a written side letter with an individual partner. The side letter identifies its beneficiary and the provisions that apply to that beneficiary. No partner may claim another partner’s side-letter terms, and no side letter changes the rights of a partner that is not named in it.\"},{\"clause\":\"9.2\",\"heading\":\"Side Letters.\",\"text\":\"If a side letter and this agreement address the same matter for its named partner, the side letter controls solely for that partner to the extent of the specific difference. All other provisions remain in effect for that partner and for every other partner.\"},{\"clause\":\"10.1\",\"heading\":\"Notices and Records.\",\"text\":\"A notice under this agreement is delivered in a written form retained with the Fund’s records. The notice identifies its sender, recipient, subject and delivery date. The Manager maintains a register of notices and supporting documents.\"},{\"clause\":\"10.2\",\"heading\":\"Notices and Records.\",\"text\":\"The Fund may use electronic records and signatures for internal administration. A record is treated as part of the books when it is stored in the Fund’s ordinary record system and can be retrieved by date and subject. Each partner shall keep the Fund informed of its current notice contact through the subscription process.\"},{\"clause\":\"11.1\",\"heading\":\"General Provisions.\",\"text\":\"This agreement binds the Fund, the General Partner and each admitted partner. It may be changed only by a written instrument executed by the General Partner and the partners whose consent is required for that change. A waiver is effective only for the matter it identifies.\"},{\"clause\":\"11.2\",\"heading\":\"General Provisions.\",\"text\":\"If a provision is held unenforceable in a particular application, the remaining provisions continue to operate to the extent they can be applied consistently with the agreement. Headings are provided for organization and do not alter the meaning of the operative text.\"},{\"clause\":\"11.3\",\"heading\":\"General Provisions.\",\"text\":\"This sample agreement is made solely for a fictional data exercise. Each provision describes the fictional arrangement of this Fund and has no effect outside the sample records associated with it.\"},{\"clause\":\"8.1\",\"heading\":\"Opening Date.\",\"text\":\"The first closing of the Fund occurred on August 17, 2021.\"},{\"clause\":\"8.2\",\"heading\":\"Investment Period.\",\"text\":\"The investment period runs from the first closing through the day before its fifth anniversary.\"},{\"clause\":\"8.3\",\"heading\":\"Fee Start.\",\"text\":\"The fee begins at the first closing.\"},{\"clause\":\"8.4\",\"heading\":\"Period Rate.\",\"text\":\"Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\"},{\"clause\":\"8.5\",\"heading\":\"Period Base.\",\"text\":\"The fee base during the investment period is each fee partner’s commitment.\"},{\"clause\":\"8.6\",\"heading\":\"Later Rate.\",\"text\":\"After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.\"},{\"clause\":\"8.7\",\"heading\":\"Later Base.\",\"text\":\"After the investment period, the fee base is each fee partner’s share of held cost.\"},{\"clause\":\"8.8\",\"heading\":\"Allocation.\",\"text\":\"Each partner’s share is its commitment divided by total commitments of all partners, with the GP partner included. The yearly percentages are divided into four equal quarterly portions before the day fraction is applied. The fee partner’s commitment is the entire base while the investment period is active. Once that period has ended, only the partner’s pro rata share of held cost is used. The share is calculated using all admitted commitments in the denominator, including the general partner commitment, whether or not that partner pays a fee.\"},{\"clause\":\"8.9\",\"heading\":\"Measurement.\",\"text\":\"Held cost is measured at the end of the previous quarter.\"},{\"clause\":\"8.10\",\"heading\":\"Cost Changes.\",\"text\":\"Only a sale at recorded cost, a write-off of remaining cost, or a purchase at its cost changes held cost. Held cost follows the recorded investment cost. A purchase increases it by the purchased cost, including an additional purchase of an existing investment. A sale reduces it by the recorded cost assigned to the sold interest, rather than its proceeds. A partial sale removes only the cost assigned to the portion sold. A write-off removes the remaining recorded cost for that investment. A change in stated value alone does not alter held cost. An event on a quarter end is reflected in the measurement taken at that end and therefore informs the following quarter.\"},{\"clause\":\"8.11\",\"heading\":\"Quarter Amount.\",\"text\":\"A full quarter’s fee is one quarter of the yearly amount.\"},{\"clause\":\"8.12\",\"heading\":\"Part Quarter.\",\"text\":\"For a part quarter, multiply the full-quarter fee by the days in the part, counting the first and last day, over the days in that calendar quarter.\"},{\"clause\":\"8.13\",\"heading\":\"Billing.\",\"text\":\"Fees are charged in advance on the first day of each fee quarter.\"},{\"clause\":\"8.14\",\"heading\":\"Rounding.\",\"text\":\"Amounts are worked out exactly, added by partner for the quarter, and rounded once to the nearest cent, with half a cent up.\"},{\"clause\":\"8.15\",\"heading\":\"General Partner.\",\"text\":\"The general partner pays no fee, and its commitment remains part of total commitments.\"},{\"clause\":\"8.16\",\"heading\":\"Later Admissions.\",\"text\":\"A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing. A later partner’s admission payment is one combined catch-up entry. The calculation first determines each quarterly amount separately under the same bases and applicable periods, including the side-letter adjustment when held by that partner, rounds each quarter to cents, and then adds those rounded amounts. The admission quarter is included in that sum. The partner has no separate regular charge for that admission quarter and begins regular quarterly billing in the next quarter. A partner admitted on a quarter’s first day follows this same process. A regular quarterly charge is a separate line for each fee partner eligible for that quarter. The line is assigned to the quarter it covers even though payment is due at its beginning. A catch-up line is assigned to its admission quarter. The fund level amount for a quarter is the sum of partner lines, including any catch-up due in that quarter. The general partner has no ordinary fee line. No amount is charged twice for one partner and quarter.\"}]}"
+    },
+    {
+     "t": 3.781,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"side-letter-1\"\n}",
+     "summary": "side-letter-1",
+     "full": "{\n \"doc_id\": \"side-letter-1\"\n}"
+    },
+    {
+     "t": 3.792,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate Adjustment.\",\"text\":\"Yarvimont Fund of Funds II, L.P.",
+     "summary": "Side Letter for Yarvimont Fund of Funds II, L.P.: 3 clauses",
+     "full": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate Adjustment.\",\"text\":\"Yarvimont Fund of Funds II, L.P. is the sole beneficiary of this writing. The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.\"},{\"clause\":\"2\",\"heading\":\"Application.\",\"text\":\"The reduction applies after the investment period and to the catch-up described in the agreement. No other partner receives this adjustment. The adjustment is applied to the beneficiary’s yearly rate before the quarterly calculation is made.\"},{\"clause\":\"3\",\"heading\":\"Administration.\",\"text\":\"The Manager records the beneficiary’s adjusted charge in the quarterly schedule. This document changes only the fee rate for the named partner, and all other agreement provisions continue to apply to that partner.\"}]}"
+    },
+    {
+     "t": 13.298,
+     "kind": "call",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "text": "{\n \"quarter\": \"2026-Q3\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2021-08-17\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1\"\n   },\n   \"q",
+     "summary": "2026-Q3, 17 terms",
+     "full": "{\n \"quarter\": \"2026-Q3\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2021-08-17\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1\"\n   },\n   \"quote\": \"The first closing of the Fund occurred on August 17, 2021.\"\n  },\n  \"fee_start\": {\n   \"value\": \"first_close\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"The fee begins at the first closing.\"\n  },\n  \"investment_period\": {\n   \"value\": {\n    \"years_after_first_close\": 5\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.2\"\n   },\n   \"quote\": \"The investment period runs from the first closing through the day before its fifth anniversary.\"\n  },\n  \"rate_in_period\": {\n   \"value\": \"2.25\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.4\"\n   },\n   \"quote\": \"Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period.\"\n  },\n  \"base_in_period\": {\n   \"value\": \"commitment\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5\"\n   },\n   \"quote\": \"The fee base during the investment period is each fee partner’s commitment.\"\n  },\n  \"rate_after_period\": {\n   \"value\": \"1.75\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.6\"\n   },\n   \"quote\": \"After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.\"\n  },\n  \"base_after_period\": {\n   \"value\": \"share_of_held_cost\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.7\"\n   },\n   \"quote\": \"After the investment period, the fee base is each fee partner’s share of held cost.\"\n  },\n  \"held_cost_share\": {\n   \"value\": \"commitment_over_all_commitments_gp_included\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.8\"\n   },\n   \"quote\": \"Each partner’s share is its commitment divided by total commitments of all partners, with the GP partner included.\"\n  },\n  \"held_cost_measured\": {\n   \"value\": \"end_of_previous_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.9\"\n   },\n   \"quote\": \"Held cost is measured at the end of the previous quarter.\"\n  },\n  \"held_cost_moves\": {\n   \"value\": \"sales_writeoffs_purchases_only\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.10\"\n   },\n   \"quote\": \"Only a sale at recorded cost, a write-off of remaining cost, or a purchase at its cost changes held cost.\"\n  },\n  \"full_quarter\": {\n   \"value\": \"one_quarter_of_yearly\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.11\"\n   },\n   \"quote\": \"A full quarter’s fee is one quarter of the yearly amount.\"\n  },\n  \"part_quarter\": {\n   \"value\": \"days_over_days_in_quarter_both_ends_counted\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.12\"\n   },\n   \"quote\": \"For a part quarter, multiply the full-quarter fee by the days in the part, counting the first and last day, over the days in that calendar quarter.\"\n  },\n  \"billing\": {\n   \"value\": \"quarterly_in_advance_first_day\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.13\"\n   },\n   \"quote\": \"Fees are charged in advance on the first day of each fee quarter.\"\n  },\n  \"rounding\": {\n   \"value\": \"exact_then_half_up_to_cent_once_per_partner_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.14\"\n   },\n   \"quote\": \"Amounts are worked out exactly, added by partner for the quarter, and rounded once to the nearest cent, with half a cent up.\"\n  },\n  \"fee_free\": {\n   \"value\": [\n    \"P01\"\n   ],\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.15\"\n   },\n   \"quote\": \"The general partner pays no fee, and its commitment remains part of total commitments.\"\n  },\n  \"side_letters\": {\n   \"value\": [\n    {\n     \"partner_id\": \"P02\",\n     \"cut_points\": \"0.15\",\n     \"applies\": \"both_periods_and_catch_up\"\n    }\n   ],\n   \"source\": {\n    \"doc_id\": \"side-letter-1\",\n    \"clause\": \"1\"\n   },\n   \"quote\": \"The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.\"\n  },\n  \"later_close\": {\n   \"value\": {\n    \"pays_back_to\": \"first_close\",\n    \"through\": \"admission_quarter\",\n    \"interest\": \"none\"\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.16\"\n   },\n   \"quote\": \"A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing.\"\n  }\n }\n}"
+    },
+    {
+     "t": 13.326,
+     "kind": "result",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "error": false,
+     "text": "{\"result_id\":\"6d83238cbbd4\",\"quarter\":\"2026-Q3\",\"as_of\":\"2026-09-30\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.00\"",
+     "summary": "12 of 12 lines tie to the books; file and note saved",
+     "full": "{\"result_id\":\"6d83238cbbd4\",\"quarter\":\"2026-Q3\",\"as_of\":\"2026-09-30\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.00\",\"ties\":true},{\"partner_id\":\"P02\",\"name\":\"Yarvimont Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.10 / 1.60\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\",\"side letter 1, clause 1\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\",\"side letter 1, clause 1\"]}],\"fee\":\"14353.80\",\"booked\":\"14353.80\",\"ties\":true},{\"partner_id\":\"P03\",\"name\":\"Kelvancroft Endowment Trust\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P04\",\"name\":\"Varnesby Holdings, LLC\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P05\",\"name\":\"Holvasgarth Charitable Trust\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P06\",\"name\":\"Fennavale Partners Fund of Funds, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P07\",\"name\":\"Sorvasgarth Family Trust\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P08\",\"name\":\"Clovesby Family Office, LLC\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P09\",\"name\":\"Meridisthorn Foundation\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P10\",\"name\":\"Sorvowyn Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P11\",\"name\":\"Raskewick Endowment Trust\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true},{\"partner_id\":\"P12\",\"name\":\"Norvellow Holdings, LLC\",\"line\":\"regular\",\"base\":\"5000000.00 / 482222.22\",\"rate\":\"2.25 / 1.75\",\"pieces\":[{\"quarter\":\"2026-Q3\",\"base_kind\":\"commitment\",\"days\":47,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\"]},{\"quarter\":\"2026-Q3\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.6\",\"8.12\",\"8.8\"]}],\"fee\":\"15400.14\",\"booked\":\"15400.14\",\"ties\":true}],\"total\":{\"fee\":\"168355.20\",\"booked\":\"168355.20\",\"ledger_entry\":\"L00021\"},\"tie_count\":\"12 of 12 lines tie to the books\",\"change_sentence\":\"The investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at 1.75% on held cost (8.4, 8.6, 8.12).\",\"total_change\":\"-139144.80\",\"note\":{\"kind\":\"signoff_note\",\"path\":\"outbox/2026-Q3-signoff-note.md\"},\"files\":{\"html\":\"out/2026-Q3/signoff.html\",\"csv\":\"out/2026-Q3/signoff.csv\",\"terms\":\"out/2026-Q3/terms.json\"}}"
+    },
+    {
+     "t": 14.855,
+     "kind": "reply",
+     "text": "12 of 12 lines tie to the books.\nThe investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at 1.75% on held cost (8.4, 8.6, 8.12).\nFile: out/2026-Q3/signoff.html (also signoff.csv and terms.json in out/2026-Q3/).\nNote: outbox/2026-Q3-signoff-note.md\nNothing was sent."
+    }
+   ],
+   "seconds": 15.4,
+   "note": "Draft for review. Not sent.\nTo: The fund's accountants\nFrom: CFO\nBooks as of: Sep 30, 2026 · Refers to: out/2026-Q3/signoff.html\n\nSubject: Q3 2026 management fee: approved for the statements\n\nI checked the Q3 2026 management fee for each investor against the agreement and the books.\nThe total worked out is $168,355.20; 12 of 12 lines tie to the books.\nThe investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at 1.75% on held cost (8.4, 8.6, 8.12).\nEvery line ties to the books. Approved for the statements.\n\nCFO\n",
+   "note_name": "2026-Q3-signoff-note.md",
+   "file": "data/runs/main/signoff.html",
+   "rows": [
+    {
+     "n": 1,
+     "partner_id": "P01",
+     "name": "Orvoley GP, LLC",
+     "fee": "0.00",
+     "miss_line": "",
+     "booked": "0.00",
+     "booked_entry": null,
+     "ties": true,
+     "kind": "gp",
+     "line": "none",
+     "working": "The agreement charges the GP partner no fee.",
+     "clause": "8.15",
+     "clause_text": "8.15: General Partner. The general partner pays no fee, and its commitment remains part of total commitments.",
+     "quoted": [
+      "The general partner pays no fee, and its commitment remains part of total commitments."
+     ]
+    },
+    {
+     "n": 2,
+     "partner_id": "P02",
+     "name": "Yarvimont Fund of Funds II, L.P.",
+     "fee": "14353.80",
+     "miss_line": "",
+     "booked": "14353.80",
+     "booked_entry": "F00220",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.10% ÷ 4 × 47/92 + $482,222.22 × 1.60% ÷ 4 × 45/92 = $14,353.80",
+     "clause": "8.4, 8.6, SL 1",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.\nside letter 1, clause 1: Rate Adjustment. Yarvimont Fund of Funds II, L.P. is the sole beneficiary of this writing. The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period.",
+      "The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up."
+     ]
+    },
+    {
+     "n": 3,
+     "partner_id": "P03",
+     "name": "Kelvancroft Endowment Trust",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00221",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 4,
+     "partner_id": "P04",
+     "name": "Varnesby Holdings, LLC",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00222",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 5,
+     "partner_id": "P05",
+     "name": "Holvasgarth Charitable Trust",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00223",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 6,
+     "partner_id": "P06",
+     "name": "Fennavale Partners Fund of Funds, L.P.",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00224",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 7,
+     "partner_id": "P07",
+     "name": "Sorvasgarth Family Trust",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00225",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 8,
+     "partner_id": "P08",
+     "name": "Clovesby Family Office, LLC",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00226",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 9,
+     "partner_id": "P09",
+     "name": "Meridisthorn Foundation",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00227",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 10,
+     "partner_id": "P10",
+     "name": "Sorvowyn Fund of Funds II, L.P.",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00228",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 11,
+     "partner_id": "P11",
+     "name": "Raskewick Endowment Trust",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00229",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 12,
+     "partner_id": "P12",
+     "name": "Norvellow Holdings, LLC",
+     "fee": "15400.14",
+     "miss_line": "",
+     "booked": "15400.14",
+     "booked_entry": "F00230",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 × 47/92 + $482,222.22 × 1.75% ÷ 4 × 45/92 = $15,400.14",
+     "clause": "8.4, 8.6",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\n8.6: Later Rate. After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+     "quoted": [
+      "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.",
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    }
+   ],
+   "total": {
+    "fee": "168355.20",
+    "booked": "168355.20",
+    "ledger_entry": "L00021"
+   },
+   "ledger_entry": "L00021"
+  },
+  "second": {
+   "key": "second",
+   "label": "Test fund, the final close quarter",
+   "fund": "fresh-1",
+   "quarter": "2021-Q4",
+   "quarter_words": "Q4 2021",
+   "as_of": "2021-12-31",
+   "as_of_words": "Dec 31, 2021",
+   "question": "Can I sign off this quarter's management fee for the statements?",
+   "steps": [
+    {
+     "server": "Books",
+     "text": "read the agreement, side letter"
+    },
+    {
+     "server": "Books",
+     "text": "read the books: 12 partners"
+    },
+    {
+     "server": "Calculator",
+     "text": "worked out 11 fees"
+    },
+    {
+     "server": "Calculator",
+     "text": "saved the file and the note"
+    }
+   ],
+   "reply_short": "11 of 12 lines tie to the books. Norvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee",
+   "reply_more": true,
+   "reply": "11 of 12 lines tie to the books.\nNorvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee back to the first close (8.16).\nFile: out/2021-Q4/signoff.html (also signoff.csv and terms.json in out/2021-Q4/).\nNote: outbox/2021-Q4-question.md (a question for the fund's accountants).\nNothing was sent.",
+   "conversation": [
+    {
+     "t": 3.113,
+     "kind": "call",
+     "server": "Books",
+     "tool": "fund_overview",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 3.122,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_documents",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 3.125,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_investors",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 3.135,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_investors",
+     "error": false,
+     "text": "{\"as_of\":\"2021-12-31\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"commitment\":\"1250000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"partn",
+     "summary": "12 partners, total commitments $56,250,000",
+     "full": "{\"as_of\":\"2021-12-31\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"commitment\":\"1250000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"partner_id\":\"P02\",\"name\":\"Yarvimont Fund of Funds II, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":\"side-letter-1\"},{\"partner_id\":\"P03\",\"name\":\"Kelvancroft Endowment Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P04\",\"name\":\"Varnesby Holdings, LLC\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P05\",\"name\":\"Holvasgarth Charitable Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P06\",\"name\":\"Fennavale Partners Fund of Funds, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P07\",\"name\":\"Sorvasgarth Family Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P08\",\"name\":\"Clovesby Family Office, LLC\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P09\",\"name\":\"Meridisthorn Foundation\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P10\",\"name\":\"Sorvowyn Fund of Funds II, L.P.\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P11\",\"name\":\"Raskewick Endowment Trust\",\"commitment\":\"5000000.00\",\"close_number\":1,\"close_date\":\"2021-08-17\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P12\",\"name\":\"Norvellow Holdings, LLC\",\"commitment\":\"5000000.00\",\"close_number\":2,\"close_date\":\"2021-11-15\",\"gp_partner\":false,\"side_letter_doc_id\":null}],\"total_commitments\":\"56250000.00\"}"
+    },
+    {
+     "t": 3.135,
+     "kind": "result",
+     "server": "Books",
+     "tool": "fund_overview",
+     "error": false,
+     "text": "{\"fund_id\":\"fresh-1\",\"name\":\"Orvoley Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2021-08-17\"},{\"number\":2,\"date\":\"2021-11-15\"}],\"first_quarter_on_books\":\"2021-Q3\",\"as_of\":\"20",
+     "summary": "Orvoley Ventures Fund I, L.P., books as of 2021-12-31, last closed quarter 2021-Q4",
+     "full": "{\"fund_id\":\"fresh-1\",\"name\":\"Orvoley Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2021-08-17\"},{\"number\":2,\"date\":\"2021-11-15\"}],\"first_quarter_on_books\":\"2021-Q3\",\"as_of\":\"2021-12-31\",\"last_closed_quarter\":\"2021-Q4\",\"partner_count\":12}"
+    },
+    {
+     "t": 3.136,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_documents",
+     "error": false,
+     "text": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"kind\":\"agreement\",\"date\":\"2021-08-17\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for ",
+     "summary": "agreement, side-letter-1",
+     "full": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"kind\":\"agreement\",\"date\":\"2021-08-17\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"kind\":\"side_letter\",\"date\":\"2021-08-17\",\"partner_id\":\"P02\"}]}"
+    },
+    {
+     "t": 5.016,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"agreement\"\n}",
+     "summary": "agreement",
+     "full": "{\n \"doc_id\": \"agreement\"\n}"
+    },
+    {
+     "t": 5.032,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund is a ",
+     "summary": "Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.: 44 clauses",
+     "full": "{\"doc_id\":\"agreement\",\"title\":\"Limited Partnership Agreement of Orvoley Ventures Fund I, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund is a limited partnership formed to make long term investments in developing enterprises. The Fund may acquire, hold, support and dispose of interests in those enterprises and may maintain cash for obligations and future investment needs.\"},{\"clause\":\"1.2\",\"heading\":\"Formation and Purpose.\",\"text\":\"The Fund operates through its general partner and the manager named in this agreement. The general partner acts for the partnership within the limits of this agreement. The manager performs the administrative and investment functions assigned to it here. Each shall keep records sufficient to describe its work for the Fund.\"},{\"clause\":\"1.3\",\"heading\":\"Formation and Purpose.\",\"text\":\"The partners intend that their rights arise from this agreement and from any written side letter addressed to a particular partner. A side letter applies only to its named partner and does not amend another partner’s rights. The agreement is interpreted as a complete set of provisions for this sample partnership.\"},{\"clause\":\"2.1\",\"heading\":\"Defined Terms.\",\"text\":\"“Fund” means Orvoley Ventures Fund I, L.P.. “General Partner” means Orvoley GP, LLC. “Manager” means Orvoley Management, LLC. “Partner” means a person admitted to the Fund as a limited partner or as the general partner. “Fee Partner” means a limited partner that has an obligation to pay management fees under Section 8.\"},{\"clause\":\"2.2\",\"heading\":\"Defined Terms.\",\"text\":\"“Commitment” is the amount a partner has agreed to contribute when called under this agreement. “Total Commitments” is the sum of all partner commitments, including the General Partner’s commitment. “Investment” means an asset acquired for the portfolio. “Held Cost” means the recorded cost of portfolio investments remaining after purchases, sales and write-offs.\"},{\"clause\":\"2.3\",\"heading\":\"Defined Terms.\",\"text\":\"“Closing” is an admission event identified by a closing number in the Fund’s records. “First Closing” is the initial admission event. “Admission Date” is the date on which a partner is accepted and its commitment is recorded. “Quarter” is a calendar quarter. “Business Record” means a book, schedule, notice or other record maintained for Fund operations.\"},{\"clause\":\"3.1\",\"heading\":\"Partner Admissions.\",\"text\":\"The General Partner may accept subscriptions that meet the Fund’s stated admission process. A subscription becomes effective when accepted and entered in the partner register. The register identifies the partner, commitment, closing number, admission date and any applicable side-letter document.\"},{\"clause\":\"3.2\",\"heading\":\"Partner Admissions.\",\"text\":\"Each admitted partner receives an identification number. The identification number remains associated with that partner in the Fund’s books. A partner may not transfer its interest except under the transfer provisions of this agreement and after delivery of the required documents.\"},{\"clause\":\"3.3\",\"heading\":\"Partner Admissions.\",\"text\":\"The Fund may hold more than one closing. A later admission does not alter the commitments or admission dates already recorded for existing partners. Each partner is responsible for the contribution obligations and charges that this agreement assigns to it.\"},{\"clause\":\"4.1\",\"heading\":\"Capital Contributions.\",\"text\":\"The General Partner may issue a written contribution notice stating the amount due, the payment date and the Fund purpose for the call. Each partner contributes its share in proportion to its commitment unless a particular obligation is assigned differently in this agreement. The Fund records each contribution against the partner’s account.\"},{\"clause\":\"4.2\",\"heading\":\"Capital Contributions.\",\"text\":\"A contribution notice gives partners enough information to identify the call and its due date. Funds received are deposited to an account maintained for the Fund and are applied to Fund purposes. The Manager keeps the notice and evidence of receipt with the Fund records.\"},{\"clause\":\"4.3\",\"heading\":\"Capital Contributions.\",\"text\":\"A partner’s commitment is not increased by an ordinary contribution. Any change to a commitment requires a writing signed by the affected partner and the General Partner, and the register is updated to reflect the agreed amount.\"},{\"clause\":\"5.1\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"The Manager records each acquisition by investment identifier, issuer, date, cost and supporting reference. Additional purchases in an existing investment are recorded as separate events. The Fund preserves the sequence of events so that the remaining cost can be reconstructed at a later date.\"},{\"clause\":\"5.2\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"When an investment is sold in whole or in part, the records show the portion disposed of and its assigned cost. When an investment is written off, the remaining cost removed is recorded. Changes in estimated value are entered separately from changes in cost.\"},{\"clause\":\"5.3\",\"heading\":\"Investments and Portfolio Records.\",\"text\":\"The Fund may retain cash for expenses and pending obligations. The investment records distinguish cash activity from investment cost. A partner may request a copy of its account statement through the ordinary reporting process.\"},{\"clause\":\"6.1\",\"heading\":\"Expenses and Administration.\",\"text\":\"The Fund bears its organizational and operating expenses, including costs of formation, recordkeeping, custody, portfolio administration and communications. The Manager records each expense with its date, amount and business purpose. Expenses are distinct from the management fee described in Section 8.\"},{\"clause\":\"6.2\",\"heading\":\"Expenses and Administration.\",\"text\":\"The Manager prepares periodic statements of contributions, expenses, distributions and investment activity. The statements use consistent labels and identify entries that relate to an individual partner. The General Partner reviews the records and retains them with the Fund’s books.\"},{\"clause\":\"6.3\",\"heading\":\"Expenses and Administration.\",\"text\":\"A partner may deliver a written inquiry about a statement or entry. The Fund will direct the inquiry to the appropriate record custodian and provide a response based on the books. A correction is entered in the records with a description of the item corrected and the date of the correction.\"},{\"clause\":\"7.1\",\"heading\":\"Distributions and Reports.\",\"text\":\"Available proceeds may be distributed after the Fund has provided for its obligations and anticipated expenses. The General Partner records the date, amount and recipient of each distribution. The records also identify any reserve maintained for an identified purpose.\"},{\"clause\":\"7.2\",\"heading\":\"Distributions and Reports.\",\"text\":\"The Manager provides partners with periodic information about portfolio activity and Fund operations. Reports may describe acquisitions, dispositions, changes in portfolio value and material administrative events. Such reporting does not change the cost records used under Section 8.\"},{\"clause\":\"7.3\",\"heading\":\"Distributions and Reports.\",\"text\":\"The Fund keeps its partner register, contribution records, expense schedules, investment event records and distribution records in an organized form. Records may be maintained electronically, provided that they can be reproduced as a readable copy.\"},{\"clause\":\"9.1\",\"heading\":\"Side Letters.\",\"text\":\"The General Partner may enter a written side letter with an individual partner. The side letter identifies its beneficiary and the provisions that apply to that beneficiary. No partner may claim another partner’s side-letter terms, and no side letter changes the rights of a partner that is not named in it.\"},{\"clause\":\"9.2\",\"heading\":\"Side Letters.\",\"text\":\"If a side letter and this agreement address the same matter for its named partner, the side letter controls solely for that partner to the extent of the specific difference. All other provisions remain in effect for that partner and for every other partner.\"},{\"clause\":\"10.1\",\"heading\":\"Notices and Records.\",\"text\":\"A notice under this agreement is delivered in a written form retained with the Fund’s records. The notice identifies its sender, recipient, subject and delivery date. The Manager maintains a register of notices and supporting documents.\"},{\"clause\":\"10.2\",\"heading\":\"Notices and Records.\",\"text\":\"The Fund may use electronic records and signatures for internal administration. A record is treated as part of the books when it is stored in the Fund’s ordinary record system and can be retrieved by date and subject. Each partner shall keep the Fund informed of its current notice contact through the subscription process.\"},{\"clause\":\"11.1\",\"heading\":\"General Provisions.\",\"text\":\"This agreement binds the Fund, the General Partner and each admitted partner. It may be changed only by a written instrument executed by the General Partner and the partners whose consent is required for that change. A waiver is effective only for the matter it identifies.\"},{\"clause\":\"11.2\",\"heading\":\"General Provisions.\",\"text\":\"If a provision is held unenforceable in a particular application, the remaining provisions continue to operate to the extent they can be applied consistently with the agreement. Headings are provided for organization and do not alter the meaning of the operative text.\"},{\"clause\":\"11.3\",\"heading\":\"General Provisions.\",\"text\":\"This sample agreement is made solely for a fictional data exercise. Each provision describes the fictional arrangement of this Fund and has no effect outside the sample records associated with it.\"},{\"clause\":\"8.1\",\"heading\":\"Opening Date.\",\"text\":\"The first closing of the Fund occurred on August 17, 2021.\"},{\"clause\":\"8.2\",\"heading\":\"Investment Period.\",\"text\":\"The investment period runs from the first closing through the day before its fifth anniversary.\"},{\"clause\":\"8.3\",\"heading\":\"Fee Start.\",\"text\":\"The fee begins at the first closing.\"},{\"clause\":\"8.4\",\"heading\":\"Period Rate.\",\"text\":\"Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\"},{\"clause\":\"8.5\",\"heading\":\"Period Base.\",\"text\":\"The fee base during the investment period is each fee partner’s commitment.\"},{\"clause\":\"8.6\",\"heading\":\"Later Rate.\",\"text\":\"After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.\"},{\"clause\":\"8.7\",\"heading\":\"Later Base.\",\"text\":\"After the investment period, the fee base is each fee partner’s share of held cost.\"},{\"clause\":\"8.8\",\"heading\":\"Allocation.\",\"text\":\"Each partner’s share is its commitment divided by total commitments of all partners, with the GP partner included. The yearly percentages are divided into four equal quarterly portions before the day fraction is applied. The fee partner’s commitment is the entire base while the investment period is active. Once that period has ended, only the partner’s pro rata share of held cost is used. The share is calculated using all admitted commitments in the denominator, including the general partner commitment, whether or not that partner pays a fee.\"},{\"clause\":\"8.9\",\"heading\":\"Measurement.\",\"text\":\"Held cost is measured at the end of the previous quarter.\"},{\"clause\":\"8.10\",\"heading\":\"Cost Changes.\",\"text\":\"Only a sale at recorded cost, a write-off of remaining cost, or a purchase at its cost changes held cost. Held cost follows the recorded investment cost. A purchase increases it by the purchased cost, including an additional purchase of an existing investment. A sale reduces it by the recorded cost assigned to the sold interest, rather than its proceeds. A partial sale removes only the cost assigned to the portion sold. A write-off removes the remaining recorded cost for that investment. A change in stated value alone does not alter held cost. An event on a quarter end is reflected in the measurement taken at that end and therefore informs the following quarter.\"},{\"clause\":\"8.11\",\"heading\":\"Quarter Amount.\",\"text\":\"A full quarter’s fee is one quarter of the yearly amount.\"},{\"clause\":\"8.12\",\"heading\":\"Part Quarter.\",\"text\":\"For a part quarter, multiply the full-quarter fee by the days in the part, counting the first and last day, over the days in that calendar quarter.\"},{\"clause\":\"8.13\",\"heading\":\"Billing.\",\"text\":\"Fees are charged in advance on the first day of each fee quarter.\"},{\"clause\":\"8.14\",\"heading\":\"Rounding.\",\"text\":\"Amounts are worked out exactly, added by partner for the quarter, and rounded once to the nearest cent, with half a cent up.\"},{\"clause\":\"8.15\",\"heading\":\"General Partner.\",\"text\":\"The general partner pays no fee, and its commitment remains part of total commitments.\"},{\"clause\":\"8.16\",\"heading\":\"Later Admissions.\",\"text\":\"A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing. A later partner’s admission payment is one combined catch-up entry. The calculation first determines each quarterly amount separately under the same bases and applicable periods, including the side-letter adjustment when held by that partner, rounds each quarter to cents, and then adds those rounded amounts. The admission quarter is included in that sum. The partner has no separate regular charge for that admission quarter and begins regular quarterly billing in the next quarter. A partner admitted on a quarter’s first day follows this same process. A regular quarterly charge is a separate line for each fee partner eligible for that quarter. The line is assigned to the quarter it covers even though payment is due at its beginning. A catch-up line is assigned to its admission quarter. The fund level amount for a quarter is the sum of partner lines, including any catch-up due in that quarter. The general partner has no ordinary fee line. No amount is charged twice for one partner and quarter.\"}]}"
+    },
+    {
+     "t": 5.059,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"side-letter-1\"\n}",
+     "summary": "side-letter-1",
+     "full": "{\n \"doc_id\": \"side-letter-1\"\n}"
+    },
+    {
+     "t": 5.069,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate Adjustment.\",\"text\":\"Yarvimont Fund of Funds II, L.P.",
+     "summary": "Side Letter for Yarvimont Fund of Funds II, L.P.: 3 clauses",
+     "full": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter for Yarvimont Fund of Funds II, L.P.\",\"dated\":\"2021-08-17\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate Adjustment.\",\"text\":\"Yarvimont Fund of Funds II, L.P. is the sole beneficiary of this writing. The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.\"},{\"clause\":\"2\",\"heading\":\"Application.\",\"text\":\"The reduction applies after the investment period and to the catch-up described in the agreement. No other partner receives this adjustment. The adjustment is applied to the beneficiary’s yearly rate before the quarterly calculation is made.\"},{\"clause\":\"3\",\"heading\":\"Administration.\",\"text\":\"The Manager records the beneficiary’s adjusted charge in the quarterly schedule. This document changes only the fee rate for the named partner, and all other agreement provisions continue to apply to that partner.\"}]}"
+    },
+    {
+     "t": 14.518,
+     "kind": "call",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "text": "{\n \"quarter\": \"2021-Q4\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2021-08-17\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1\"\n   },\n   \"q",
+     "summary": "2021-Q4, 17 terms",
+     "full": "{\n \"quarter\": \"2021-Q4\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2021-08-17\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1\"\n   },\n   \"quote\": \"The first closing of the Fund occurred on August 17, 2021.\"\n  },\n  \"fee_start\": {\n   \"value\": \"first_close\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"The fee begins at the first closing.\"\n  },\n  \"investment_period\": {\n   \"value\": {\n    \"years_after_first_close\": 5\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.2\"\n   },\n   \"quote\": \"The investment period runs from the first closing through the day before its fifth anniversary.\"\n  },\n  \"rate_in_period\": {\n   \"value\": \"2.25\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.4\"\n   },\n   \"quote\": \"Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period.\"\n  },\n  \"base_in_period\": {\n   \"value\": \"commitment\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5\"\n   },\n   \"quote\": \"The fee base during the investment period is each fee partner’s commitment.\"\n  },\n  \"rate_after_period\": {\n   \"value\": \"1.75\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.6\"\n   },\n   \"quote\": \"After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost.\"\n  },\n  \"base_after_period\": {\n   \"value\": \"share_of_held_cost\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.7\"\n   },\n   \"quote\": \"After the investment period, the fee base is each fee partner’s share of held cost.\"\n  },\n  \"held_cost_share\": {\n   \"value\": \"commitment_over_all_commitments_gp_included\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.8\"\n   },\n   \"quote\": \"Each partner’s share is its commitment divided by total commitments of all partners, with the GP partner included.\"\n  },\n  \"held_cost_measured\": {\n   \"value\": \"end_of_previous_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.9\"\n   },\n   \"quote\": \"Held cost is measured at the end of the previous quarter.\"\n  },\n  \"held_cost_moves\": {\n   \"value\": \"sales_writeoffs_purchases_only\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.10\"\n   },\n   \"quote\": \"Only a sale at recorded cost, a write-off of remaining cost, or a purchase at its cost changes held cost.\"\n  },\n  \"full_quarter\": {\n   \"value\": \"one_quarter_of_yearly\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.11\"\n   },\n   \"quote\": \"A full quarter’s fee is one quarter of the yearly amount.\"\n  },\n  \"part_quarter\": {\n   \"value\": \"days_over_days_in_quarter_both_ends_counted\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.12\"\n   },\n   \"quote\": \"For a part quarter, multiply the full-quarter fee by the days in the part, counting the first and last day, over the days in that calendar quarter.\"\n  },\n  \"billing\": {\n   \"value\": \"quarterly_in_advance_first_day\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.13\"\n   },\n   \"quote\": \"Fees are charged in advance on the first day of each fee quarter.\"\n  },\n  \"rounding\": {\n   \"value\": \"exact_then_half_up_to_cent_once_per_partner_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.14\"\n   },\n   \"quote\": \"Amounts are worked out exactly, added by partner for the quarter, and rounded once to the nearest cent, with half a cent up.\"\n  },\n  \"fee_free\": {\n   \"value\": [\n    \"P01\"\n   ],\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.15\"\n   },\n   \"quote\": \"The general partner pays no fee, and its commitment remains part of total commitments.\"\n  },\n  \"side_letters\": {\n   \"value\": [\n    {\n     \"partner_id\": \"P02\",\n     \"cut_points\": \"0.15\",\n     \"applies\": \"both_periods_and_catch_up\"\n    }\n   ],\n   \"source\": {\n    \"doc_id\": \"side-letter-1\",\n    \"clause\": \"1\"\n   },\n   \"quote\": \"The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.\"\n  },\n  \"later_close\": {\n   \"value\": {\n    \"pays_back_to\": \"first_close\",\n    \"through\": \"admission_quarter\",\n    \"interest\": \"none\"\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.16\"\n   },\n   \"quote\": \"A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing.\"\n  }\n }\n}"
+    },
+    {
+     "t": 14.543,
+     "kind": "result",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "error": false,
+     "text": "{\"result_id\":\"8a8bd60bac36\",\"quarter\":\"2021-Q4\",\"as_of\":\"2021-12-31\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.00\"",
+     "summary": "11 of 12 lines tie to the books; file and note saved",
+     "full": "{\"result_id\":\"8a8bd60bac36\",\"quarter\":\"2021-Q4\",\"as_of\":\"2021-12-31\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Orvoley GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.00\",\"ties\":true},{\"partner_id\":\"P02\",\"name\":\"Yarvimont Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.10\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"side letter 1, clause 1\"]}],\"fee\":\"26250.00\",\"booked\":\"26250.00\",\"ties\":true},{\"partner_id\":\"P03\",\"name\":\"Kelvancroft Endowment Trust\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P04\",\"name\":\"Varnesby Holdings, LLC\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P05\",\"name\":\"Holvasgarth Charitable Trust\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P06\",\"name\":\"Fennavale Partners Fund of Funds, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P07\",\"name\":\"Sorvasgarth Family Trust\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P08\",\"name\":\"Clovesby Family Office, LLC\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P09\",\"name\":\"Meridisthorn Foundation\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P10\",\"name\":\"Sorvowyn Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P11\",\"name\":\"Raskewick Endowment Trust\",\"line\":\"regular\",\"base\":\"5000000.00\",\"rate\":\"2.25\",\"pieces\":[{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\"]}],\"fee\":\"28125.00\",\"booked\":\"28125.00\",\"ties\":true},{\"partner_id\":\"P12\",\"name\":\"Norvellow Holdings, LLC\",\"line\":\"catch_up\",\"base\":\"5000000.00 / 5000000.00\",\"rate\":\"2.25 / 2.25\",\"pieces\":[{\"quarter\":\"2021-Q3\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.12\",\"8.16\"]},{\"quarter\":\"2021-Q4\",\"base_kind\":\"commitment\",\"days\":92,\"days_in_quarter\":92,\"clauses\":[\"8.4\",\"8.16\"]}],\"fee\":\"41881.79\",\"booked\":\"38824.73\",\"ties\":false}],\"total\":{\"fee\":\"321256.79\",\"booked\":\"318199.73\",\"ledger_entry\":\"L00002\"},\"tie_count\":\"11 of 12 lines tie to the books\",\"change_sentence\":\"Norvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee back to the first close (8.16).\",\"total_change\":\"184606.01\",\"note\":{\"kind\":\"question_for_accountants\",\"path\":\"outbox/2021-Q4-question.md\"},\"files\":{\"html\":\"out/2021-Q4/signoff.html\",\"csv\":\"out/2021-Q4/signoff.csv\",\"terms\":\"out/2021-Q4/terms.json\"}}"
+    },
+    {
+     "t": 16.853,
+     "kind": "reply",
+     "text": "11 of 12 lines tie to the books.\nNorvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee back to the first close (8.16).\nFile: out/2021-Q4/signoff.html (also signoff.csv and terms.json in out/2021-Q4/).\nNote: outbox/2021-Q4-question.md (a question for the fund's accountants).\nNothing was sent."
+    }
+   ],
+   "seconds": 17.2,
+   "note": "Draft for review. Not sent.\nTo: The fund's accountants\nFrom: CFO\nBooks as of: Dec 31, 2021 · Refers to: out/2021-Q4/signoff.html\n\nSubject: Q4 2021 management fee: one question before the statements\n\nI checked the Q4 2021 management fee for each investor against the agreement and the books.\nThe total worked out is $321,256.79; 11 of 12 lines tie to the books.\nNorvellow Holdings, LLC joined at the second close on Nov 15, 2021 and is charged the fee back to the first close (8.16).\nFor Norvellow Holdings, LLC, the fee worked out is $41,881.79 and the books show $38,824.73 (entry F00021), a difference of $3,057.06.\nThe catch-up uses 2.25% a year on $5,000,000, back to the first close (8.16, 8.4):\nQ3 2021: $13,756.79, 45 of 92 days\nQ4 2021: $28,125.00\nHow was this quarter's entry worked out?\n\nCFO\n",
+   "note_name": "2021-Q4-question.md",
+   "file": "data/runs/second/signoff.html",
+   "rows": [
+    {
+     "n": 1,
+     "partner_id": "P01",
+     "name": "Orvoley GP, LLC",
+     "fee": "0.00",
+     "miss_line": "",
+     "booked": "0.00",
+     "booked_entry": null,
+     "ties": true,
+     "kind": "gp",
+     "line": "none",
+     "working": "The agreement charges the GP partner no fee.",
+     "clause": "8.15",
+     "clause_text": "8.15: General Partner. The general partner pays no fee, and its commitment remains part of total commitments.",
+     "quoted": [
+      "The general partner pays no fee, and its commitment remains part of total commitments."
+     ]
+    },
+    {
+     "n": 2,
+     "partner_id": "P02",
+     "name": "Yarvimont Fund of Funds II, L.P.",
+     "fee": "26250.00",
+     "miss_line": "",
+     "booked": "26250.00",
+     "booked_entry": "F00011",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.10% ÷ 4 = $26,250.00",
+     "clause": "8.4, SL 1",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.\nside letter 1, clause 1: Rate Adjustment. Yarvimont Fund of Funds II, L.P. is the sole beneficiary of this writing. The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period.",
+      "The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up."
+     ]
+    },
+    {
+     "n": 3,
+     "partner_id": "P03",
+     "name": "Kelvancroft Endowment Trust",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00012",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 4,
+     "partner_id": "P04",
+     "name": "Varnesby Holdings, LLC",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00013",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 5,
+     "partner_id": "P05",
+     "name": "Holvasgarth Charitable Trust",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00014",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 6,
+     "partner_id": "P06",
+     "name": "Fennavale Partners Fund of Funds, L.P.",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00015",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 7,
+     "partner_id": "P07",
+     "name": "Sorvasgarth Family Trust",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00016",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 8,
+     "partner_id": "P08",
+     "name": "Clovesby Family Office, LLC",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00017",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 9,
+     "partner_id": "P09",
+     "name": "Meridisthorn Foundation",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00018",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 10,
+     "partner_id": "P10",
+     "name": "Sorvowyn Fund of Funds II, L.P.",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00019",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 11,
+     "partner_id": "P11",
+     "name": "Raskewick Endowment Trust",
+     "fee": "28125.00",
+     "miss_line": "",
+     "booked": "28125.00",
+     "booked_entry": "F00020",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,000,000 × 2.25% ÷ 4 = $28,125.00",
+     "clause": "8.4",
+     "clause_text": "8.4: Period Rate. Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period. For a quarter that contains the end of the investment period, the period portion and the later portion are combined before the single rounding step. The period portion uses the commitment base and the period rate for its counted days. The later portion uses the allocation and the cost measured at the prescribed quarter end. No intermediate amount is rounded.",
+     "quoted": [
+      "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+     ]
+    },
+    {
+     "n": 12,
+     "partner_id": "P12",
+     "name": "Norvellow Holdings, LLC",
+     "fee": "41881.79",
+     "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
+     "booked": "38824.73",
+     "booked_entry": "F00021",
+     "ties": false,
+     "kind": "fee",
+     "line": "catch_up",
+     "working": "Q3 2021: $5,000,000 × 2.25% ÷ 4 × 45/92; Q4 2021: $5,000,000 × 2.25% ÷ 4; each quarter rounded, sum $41,881.79",
+     "clause": "8.16",
+     "clause_text": "8.16: Later Admissions. A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing. A later partner’s admission payment is one combined catch-up entry. The calculation first determines each quarterly amount separately under the same bases and applicable periods, including the side-letter adjustment when held by that partner, rounds each quarter to cents, and then adds those rounded amounts. The admission quarter is included in that sum. The partner has no separate regular charge for that admission quarter and begins regular quarterly billing in the next quarter. A partner admitted on a quarter’s first day follows this same process. A regular quarterly charge is a separate line for each fee partner eligible for that quarter. The line is assigned to the quarter it covers even though payment is due at its beginning. A catch-up line is assigned to its admission quarter. The fund level amount for a quarter is the sum of partner lines, including any catch-up due in that quarter. The general partner has no ordinary fee line. No amount is charged twice for one partner and quarter.",
+     "quoted": [
+      "A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing."
+     ]
+    }
+   ],
+   "total": {
+    "fee": "321256.79",
+    "booked": "318199.73",
+    "ledger_entry": "L00002"
+   },
+   "ledger_entry": "L00002",
+   "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+   "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
+   "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+  },
+  "practice": {
+   "key": "practice",
+   "label": "Practice fund (the skill was built on it)",
+   "fund": "practice-a",
+   "quarter": "2026-Q1",
+   "quarter_words": "Q1 2026",
+   "as_of": "2026-03-31",
+   "as_of_words": "Mar 31, 2026",
+   "question": "Can I sign off this quarter's management fee for the statements?",
+   "steps": [
+    {
+     "server": "Books",
+     "text": "read the agreement, side letter"
+    },
+    {
+     "server": "Books",
+     "text": "read the books: 12 partners"
+    },
+    {
+     "server": "Calculator",
+     "text": "worked out 11 fees"
+    },
+    {
+     "server": "Calculator",
+     "text": "saved the file and the note"
+    }
+   ],
+   "reply_short": "12 of 12 lines tie to the books. The investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at",
+   "reply_more": true,
+   "reply": "12 of 12 lines tie to the books.\nThe investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at 1.50% on held cost (8.2, 8.3, 8.5(b)).\nFile: out/2026-Q1/signoff.html (also signoff.csv and terms.json in out/2026-Q1/)\nNote: outbox/2026-Q1-signoff-note.md\nNothing was sent.",
+   "conversation": [
+    {
+     "t": 2.511,
+     "kind": "call",
+     "server": "Books",
+     "tool": "fund_overview",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.524,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_documents",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.527,
+     "kind": "call",
+     "server": "Books",
+     "tool": "list_investors",
+     "text": "{}",
+     "summary": "no input",
+     "full": "{}"
+    },
+    {
+     "t": 2.538,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_investors",
+     "error": false,
+     "text": "{\"as_of\":\"2026-03-31\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Tambicombe GP, LLC\",\"commitment\":\"1000000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"pa",
+     "summary": "12 partners, total commitments $50,000,000",
+     "full": "{\"as_of\":\"2026-03-31\",\"partners\":[{\"partner_id\":\"P01\",\"name\":\"Tambicombe GP, LLC\",\"commitment\":\"1000000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":true,\"side_letter_doc_id\":null},{\"partner_id\":\"P02\",\"name\":\"Ferristhorn Foundation\",\"commitment\":\"1750000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P03\",\"name\":\"Fennesby Family Office, LLC\",\"commitment\":\"6750000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P04\",\"name\":\"Brackesby Charitable Trust\",\"commitment\":\"4250000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P05\",\"name\":\"Norvisthorn Family Trust\",\"commitment\":\"2250000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P06\",\"name\":\"Merrastead Partners Fund of Funds, L.P.\",\"commitment\":\"2750000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P07\",\"name\":\"Calloveldry Fund of Funds II, L.P.\",\"commitment\":\"10000000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P08\",\"name\":\"Jorvastry Holdings, LLC\",\"commitment\":\"3250000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P09\",\"name\":\"Tarrasgarth Family Office, LLC\",\"commitment\":\"1000000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P10\",\"name\":\"Brevorly Fund of Funds II, L.P.\",\"commitment\":\"6500000.00\",\"close_number\":1,\"close_date\":\"2022-02-15\",\"gp_partner\":false,\"side_letter_doc_id\":null},{\"partner_id\":\"P11\",\"name\":\"Sorvewick Foundation\",\"commitment\":\"5250000.00\",\"close_number\":2,\"close_date\":\"2022-08-20\",\"gp_partner\":false,\"side_letter_doc_id\":\"side-letter-1\"},{\"partner_id\":\"P12\",\"name\":\"Neskanbeck Endowment Trust\",\"commitment\":\"5250000.00\",\"close_number\":3,\"close_date\":\"2023-01-10\",\"gp_partner\":false,\"side_letter_doc_id\":null}],\"total_commitments\":\"50000000.00\"}"
+    },
+    {
+     "t": 2.539,
+     "kind": "result",
+     "server": "Books",
+     "tool": "fund_overview",
+     "error": false,
+     "text": "{\"fund_id\":\"practice-a\",\"name\":\"Tambicombe Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2022-02-15\"},{\"number\":2,\"date\":\"2022-08-20\"},{\"number\":3,\"date\":\"2023-01-10\"}],\"first_",
+     "summary": "Tambicombe Ventures Fund I, L.P., books as of 2026-03-31, last closed quarter 2026-Q1",
+     "full": "{\"fund_id\":\"practice-a\",\"name\":\"Tambicombe Ventures Fund I, L.P.\",\"currency\":\"USD\",\"closes\":[{\"number\":1,\"date\":\"2022-02-15\"},{\"number\":2,\"date\":\"2022-08-20\"},{\"number\":3,\"date\":\"2023-01-10\"}],\"first_quarter_on_books\":\"2022-Q1\",\"as_of\":\"2026-03-31\",\"last_closed_quarter\":\"2026-Q1\",\"partner_count\":12}"
+    },
+    {
+     "t": 2.539,
+     "kind": "result",
+     "server": "Books",
+     "tool": "list_documents",
+     "error": false,
+     "text": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement\",\"kind\":\"agreement\",\"date\":\"2022-02-15\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter to ",
+     "summary": "agreement, side-letter-1",
+     "full": "{\"documents\":[{\"doc_id\":\"agreement\",\"title\":\"Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement\",\"kind\":\"agreement\",\"date\":\"2022-02-15\"},{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter to Sorvewick Foundation\",\"kind\":\"side_letter\",\"date\":\"2022-08-20\",\"partner_id\":\"P11\"}]}"
+    },
+    {
+     "t": 3.592,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"agreement\"\n}",
+     "summary": "agreement",
+     "full": "{\n \"doc_id\": \"agreement\"\n}"
+    },
+    {
+     "t": 3.606,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"agreement\",\"title\":\"Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement\",\"dated\":\"2022-02-15\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Defined terms.\",\"text\":\"In this Agreement, ea",
+     "summary": "Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement: 54 clauses",
+     "full": "{\"doc_id\":\"agreement\",\"title\":\"Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement\",\"dated\":\"2022-02-15\",\"clauses\":[{\"clause\":\"1.1\",\"heading\":\"Defined terms.\",\"text\":\"In this Agreement, each term below has the meaning given to it in this Section 1.\"},{\"clause\":\"1.1(a)\",\"heading\":\"\",\"text\":\"\\\"Agreement\\\" means this limited partnership agreement of the Fund, as amended in writing by the Partners.\"},{\"clause\":\"1.1(b)\",\"heading\":\"\",\"text\":\"\\\"Capital Call\\\" means a written notice from the General Partner asking every Partner to pay part of its unpaid Commitment to the Fund.\"},{\"clause\":\"1.1(c)\",\"heading\":\"\",\"text\":\"\\\"Capital Contribution\\\" means an amount a Partner pays to the Fund under a Capital Call or under Section 5.4.\"},{\"clause\":\"1.1(d)\",\"heading\":\"\",\"text\":\"\\\"Commitment\\\" means the total amount a Partner has agreed to pay to the Fund over the Fund's life, as entered in the register of Partners under Section 4.3.\"},{\"clause\":\"1.1(e)\",\"heading\":\"\",\"text\":\"\\\"Fund\\\" means Tambicombe Ventures Fund I, L.P., a limited partnership.\"},{\"clause\":\"1.1(f)\",\"heading\":\"\",\"text\":\"\\\"General Partner\\\" means Tambicombe GP, LLC, the general partner of the Fund.\"},{\"clause\":\"1.1(g)\",\"heading\":\"\",\"text\":\"\\\"Investment\\\" means shares or any other interest in a privately held company that the Fund buys and holds.\"},{\"clause\":\"1.1(h)\",\"heading\":\"\",\"text\":\"\\\"Limited Partner\\\" means each investor admitted to the Fund as a limited partner under Section 4.\"},{\"clause\":\"1.1(i)\",\"heading\":\"\",\"text\":\"\\\"Manager\\\" means Tambicombe Management, LLC, which the General Partner appoints under Section 3.2.\"},{\"clause\":\"1.1(j)\",\"heading\":\"\",\"text\":\"\\\"Partner\\\" means the General Partner or any Limited Partner, and \\\"Partners\\\" means all of them.\"},{\"clause\":\"1.1(k)\",\"heading\":\"\",\"text\":\"\\\"Side Letter\\\" means a written agreement between the Fund and one Partner that changes how this Agreement applies to that Partner alone.\"},{\"clause\":\"1.2\",\"heading\":\"Terms defined elsewhere.\",\"text\":\"Each term defined in Section 8.1 has the meaning given to it there and carries that meaning throughout this Agreement.\"},{\"clause\":\"2.1\",\"heading\":\"Name.\",\"text\":\"The Fund's name is Tambicombe Ventures Fund I, L.P., and its business is carried on in that name.\"},{\"clause\":\"2.2\",\"heading\":\"Purpose.\",\"text\":\"The Fund's purpose is to find, buy, hold and sell Investments in young privately held companies, and to do what is needed for that purpose.\"},{\"clause\":\"2.3\",\"heading\":\"Fiscal year.\",\"text\":\"The Fund's fiscal year is the calendar year.\"},{\"clause\":\"3.1\",\"heading\":\"The General Partner.\",\"text\":\"The General Partner manages the Fund's business and acts for the Fund in all its dealings.\"},{\"clause\":\"3.2\",\"heading\":\"The Manager.\",\"text\":\"The General Partner appoints the Manager to find and review possible Investments, to watch over the Investments the Fund holds and to propose when to sell them.\"},{\"clause\":\"3.3\",\"heading\":\"Limited Partners.\",\"text\":\"No Limited Partner takes part in managing the Fund, and no Limited Partner may act for it.\"},{\"clause\":\"4.1\",\"heading\":\"First closing.\",\"text\":\"The General Partner and the first Limited Partners are admitted to the Fund at its first closing, which is held on the First Closing Date.\"},{\"clause\":\"4.2\",\"heading\":\"Later closings.\",\"text\":\"The General Partner may admit further Limited Partners at one or more later closings, each held no more than twelve months after the First Closing Date.\"},{\"clause\":\"4.3\",\"heading\":\"Admission and register.\",\"text\":\"A Limited Partner is admitted on the day of the closing at which the General Partner accepts its signed subscription and enters its name, its Commitment and that day in the register of Partners.\"},{\"clause\":\"4.4\",\"heading\":\"Fixed Commitments.\",\"text\":\"No Partner may raise or lower its Commitment after its admission.\"},{\"clause\":\"5.1\",\"heading\":\"Calls.\",\"text\":\"Each Partner pays its Commitment to the Fund in parts, as the General Partner calls it by Capital Call.\"},{\"clause\":\"5.2\",\"heading\":\"Notice.\",\"text\":\"Each Capital Call states the amount due from each Partner and the day it is due, which is at least ten days after the notice is given.\"},{\"clause\":\"5.3\",\"heading\":\"Same share.\",\"text\":\"Each Capital Call asks every Partner for the same share of its Commitment.\"},{\"clause\":\"5.4\",\"heading\":\"Partners admitted later.\",\"text\":\"On its admission day, a Partner admitted at a later closing pays to the Fund the same share of its Commitment that the earlier Partners have already paid toward Investments, and the Fund returns that amount to the earlier Partners in proportion to their Commitments.\"},{\"clause\":\"5.5\",\"heading\":\"Limit.\",\"text\":\"No Partner must pay more in Capital Contributions than its Commitment.\"},{\"clause\":\"6.1\",\"heading\":\"Buying and selling.\",\"text\":\"The Fund may buy an Investment, buy more of an Investment it already holds, and sell all or part of an Investment.\"},{\"clause\":\"6.2\",\"heading\":\"Recording cost.\",\"text\":\"The General Partner records each Investment in the Fund's books at the price the Fund paid for it, on the day it is bought.\"},{\"clause\":\"6.3\",\"heading\":\"Values.\",\"text\":\"The General Partner also records a value for each Investment at the end of each calendar quarter.\"},{\"clause\":\"6.4\",\"heading\":\"Reports.\",\"text\":\"The General Partner sends each Partner a report on the Fund's Investments within sixty days after the end of each calendar quarter.\"},{\"clause\":\"7.1\",\"heading\":\"Fund expenses.\",\"text\":\"The Fund bears the costs of its formation, of buying, holding and selling Investments, of keeping its books and register, and of its reports to and meetings with Partners.\"},{\"clause\":\"7.2\",\"heading\":\"Manager's own costs.\",\"text\":\"The Manager bears its own office rent, staff pay and travel costs, and the Fund does not repay them.\"},{\"clause\":\"7.3\",\"heading\":\"How expenses are paid.\",\"text\":\"The Fund pays its expenses out of Capital Contributions and out of money it receives from Investments.\"},{\"clause\":\"8.1\",\"heading\":\"Terms.\",\"text\":\"\"},{\"clause\":\"8.1(a)\",\"heading\":\"\",\"text\":\"\\\"First Closing Date\\\" means February 15, 2022.\"},{\"clause\":\"8.1(b)\",\"heading\":\"\",\"text\":\"\\\"Investment Period\\\" means the First Closing Date through the day before its fourth anniversary.\"},{\"clause\":\"8.1(c)\",\"heading\":\"\",\"text\":\"\\\"Fee Quarter\\\" means a calendar quarter; the first runs from the First Closing Date to that quarter's end.\"},{\"clause\":\"8.1(d)\",\"heading\":\"\",\"text\":\"\\\"GP Partner\\\" means the General Partner and its affiliates, as to their Commitments. \\\"Fee Partner\\\" means every other Partner.\"},{\"clause\":\"8.1(e)\",\"heading\":\"\",\"text\":\"\\\"Held Cost\\\" means, at the end of a day, the cost recorded in the Fund's books for the investments the Fund then holds. Only a sale, a write-off or a purchase changes it: a sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost.\"},{\"clause\":\"8.1(f)\",\"heading\":\"\",\"text\":\"\\\"admission day\\\" means, for a Fee Partner, the day of the closing at which it is admitted under Section 4.3.\"},{\"clause\":\"8.2\",\"heading\":\"During the Investment Period.\",\"text\":\"Each Fee Partner's yearly fee is 2.00% of its Commitment.\"},{\"clause\":\"8.3\",\"heading\":\"After the Investment Period.\",\"text\":\"Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.\"},{\"clause\":\"8.4\",\"heading\":\"GP Partner.\",\"text\":\"The GP Partner pays no fee under this Section. Its Commitment still counts in the total in 8.3.\"},{\"clause\":\"8.5\",\"heading\":\"Quarters, days, payment, rounding.\",\"text\":\"\"},{\"clause\":\"8.5(a)\",\"heading\":\"\",\"text\":\"A full Fee Quarter's fee is one quarter of the yearly fee.\"},{\"clause\":\"8.5(b)\",\"heading\":\"\",\"text\":\"A part of a Fee Quarter pays the full-quarter fee times the days in that part, divided by the days in that calendar quarter, counting the first and last day. In the Fee Quarter in which the Investment Period ends, the fee is the part under 8.2 plus the part under 8.3.\"},{\"clause\":\"8.5(c)\",\"heading\":\"\",\"text\":\"Each Fee Quarter's fee is charged in advance on its first day (the first, on the First Closing Date) and drawn by capital call within each Fee Partner's Commitment.\"},{\"clause\":\"8.5(d)\",\"heading\":\"\",\"text\":\"Each Fee Partner's fee for a Fee Quarter is worked out exactly, then rounded once to the nearest cent, half a cent up.\"},{\"clause\":\"8.6\",\"heading\":\"Later closings.\",\"text\":\"A Fee Partner admitted after the First Closing Date pays, on its admission day and without interest, the fees it would have paid for every Fee Quarter from the First Closing Date through the Fee Quarter of its admission, as if admitted on the First Closing Date (the \\\"catch-up\\\"). The catch-up is paid to the Manager. From the next Fee Quarter it is charged under 8.5 like every other Fee Partner. Payments toward earlier investments are dealt with elsewhere in this Agreement.\"},{\"clause\":\"8.7\",\"heading\":\"Side letters.\",\"text\":\"A side letter may change one Fee Partner's yearly rate; the changed rate then applies in 8.2, 8.3 and 8.6. No Partner may claim another Partner's side letter terms.\"},{\"clause\":\"8.8\",\"heading\":\"Fee statements.\",\"text\":\"With each capital call that draws a fee, the General Partner gives each Fee Partner a statement of its fee for that Fee Quarter, showing the base, the rate, the days counted and the amount it owes.\"},{\"clause\":\"8.9\",\"heading\":\"Payment to the Manager.\",\"text\":\"Each Fee Quarter's fee is paid to the Manager for its work under Section 3.2.\"}]}"
+    },
+    {
+     "t": 3.665,
+     "kind": "call",
+     "server": "Books",
+     "tool": "get_document",
+     "text": "{\n \"doc_id\": \"side-letter-1\"\n}",
+     "summary": "side-letter-1",
+     "full": "{\n \"doc_id\": \"side-letter-1\"\n}"
+    },
+    {
+     "t": 3.675,
+     "kind": "result",
+     "server": "Books",
+     "tool": "get_document",
+     "error": false,
+     "text": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter to Sorvewick Foundation\",\"dated\":\"2022-08-20\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate.\",\"text\":\"For Sorvewick Foundation, each yearly rate in Sections 8",
+     "summary": "Side Letter to Sorvewick Foundation: 3 clauses",
+     "full": "{\"doc_id\":\"side-letter-1\",\"title\":\"Side Letter to Sorvewick Foundation\",\"dated\":\"2022-08-20\",\"clauses\":[{\"clause\":\"1\",\"heading\":\"Rate.\",\"text\":\"For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it.\"},{\"clause\":\"2\",\"heading\":\"Catch-up.\",\"text\":\"The reduced rates apply to its catch-up under Section 8.6.\"},{\"clause\":\"3\",\"heading\":\"Nothing else changes.\",\"text\":\"Every other term of the Agreement applies as written.\"}]}"
+    },
+    {
+     "t": 14.263,
+     "kind": "call",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "text": "{\n \"quarter\": \"2026-Q1\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2022-02-15\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1(a)\"\n   },\n  ",
+     "summary": "2026-Q1, 17 terms",
+     "full": "{\n \"quarter\": \"2026-Q1\",\n \"terms\": {\n  \"first_close_date\": {\n   \"value\": \"2022-02-15\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1(a)\"\n   },\n   \"quote\": \"\\\"First Closing Date\\\" means February 15, 2022.\"\n  },\n  \"fee_start\": {\n   \"value\": \"first_close\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1(c)\"\n   },\n   \"quote\": \"\\\"Fee Quarter\\\" means a calendar quarter; the first runs from the First Closing Date to that quarter's end.\"\n  },\n  \"investment_period\": {\n   \"value\": {\n    \"years_after_first_close\": 4\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1(b)\"\n   },\n   \"quote\": \"\\\"Investment Period\\\" means the First Closing Date through the day before its fourth anniversary.\"\n  },\n  \"rate_in_period\": {\n   \"value\": \"2.00\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.2\"\n   },\n   \"quote\": \"Each Fee Partner's yearly fee is 2.00% of its Commitment.\"\n  },\n  \"base_in_period\": {\n   \"value\": \"commitment\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.2\"\n   },\n   \"quote\": \"Each Fee Partner's yearly fee is 2.00% of its Commitment.\"\n  },\n  \"rate_after_period\": {\n   \"value\": \"1.50\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.\"\n  },\n  \"base_after_period\": {\n   \"value\": \"share_of_held_cost\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.\"\n  },\n  \"held_cost_share\": {\n   \"value\": \"commitment_over_all_commitments_gp_included\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included.\"\n  },\n  \"held_cost_measured\": {\n   \"value\": \"end_of_previous_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.3\"\n   },\n   \"quote\": \"Held Cost is measured at the end of the previous Fee Quarter.\"\n  },\n  \"held_cost_moves\": {\n   \"value\": \"sales_writeoffs_purchases_only\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.1(e)\"\n   },\n   \"quote\": \"Only a sale, a write-off or a purchase changes it: a sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost.\"\n  },\n  \"full_quarter\": {\n   \"value\": \"one_quarter_of_yearly\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5(a)\"\n   },\n   \"quote\": \"A full Fee Quarter's fee is one quarter of the yearly fee.\"\n  },\n  \"part_quarter\": {\n   \"value\": \"days_over_days_in_quarter_both_ends_counted\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5(b)\"\n   },\n   \"quote\": \"A part of a Fee Quarter pays the full-quarter fee times the days in that part, divided by the days in that calendar quarter, counting the first and last day.\"\n  },\n  \"billing\": {\n   \"value\": \"quarterly_in_advance_first_day\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5(c)\"\n   },\n   \"quote\": \"Each Fee Quarter's fee is charged in advance on its first day (the first, on the First Closing Date) and drawn by capital call within each Fee Partner's Commitment.\"\n  },\n  \"rounding\": {\n   \"value\": \"exact_then_half_up_to_cent_once_per_partner_quarter\",\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.5(d)\"\n   },\n   \"quote\": \"Each Fee Partner's fee for a Fee Quarter is worked out exactly, then rounded once to the nearest cent, half a cent up.\"\n  },\n  \"fee_free\": {\n   \"value\": [\n    \"P01\"\n   ],\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.4\"\n   },\n   \"quote\": \"The GP Partner pays no fee under this Section.\"\n  },\n  \"side_letters\": {\n   \"value\": [\n    {\n     \"partner_id\": \"P11\",\n     \"cut_points\": \"0.25\",\n     \"applies\": \"both_periods_and_catch_up\"\n    }\n   ],\n   \"source\": {\n    \"doc_id\": \"side-letter-1\",\n    \"clause\": \"1\"\n   },\n   \"quote\": \"For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it.\"\n  },\n  \"later_close\": {\n   \"value\": {\n    \"pays_back_to\": \"first_close\",\n    \"through\": \"admission_quarter\",\n    \"interest\": \"none\"\n   },\n   \"source\": {\n    \"doc_id\": \"agreement\",\n    \"clause\": \"8.6\"\n   },\n   \"quote\": \"A Fee Partner admitted after the First Closing Date pays, on its admission day and without interest, the fees it would have paid for every Fee Quarter from the First Closing Date through the Fee Quarter of its admission, as if admitted on the First Closing Date (the \\\"catch-up\\\").\"\n  }\n }\n}"
+    },
+    {
+     "t": 14.292,
+     "kind": "result",
+     "server": "Calculator",
+     "tool": "compute_fees",
+     "error": false,
+     "text": "{\"result_id\":\"5ef17cc7c937\",\"quarter\":\"2026-Q1\",\"as_of\":\"2026-03-31\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Tambicombe GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.",
+     "summary": "12 of 12 lines tie to the books; file and note saved",
+     "full": "{\"result_id\":\"5ef17cc7c937\",\"quarter\":\"2026-Q1\",\"as_of\":\"2026-03-31\",\"rows\":[{\"partner_id\":\"P01\",\"name\":\"Tambicombe GP, LLC\",\"line\":\"none\",\"base\":null,\"rate\":null,\"pieces\":[],\"fee\":\"0.00\",\"booked\":\"0.00\",\"ties\":true},{\"partner_id\":\"P02\",\"name\":\"Ferristhorn Foundation\",\"line\":\"regular\",\"base\":\"1750000.00 / 640500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"5575.94\",\"booked\":\"5575.94\",\"ties\":true},{\"partner_id\":\"P03\",\"name\":\"Fennesby Family Office, LLC\",\"line\":\"regular\",\"base\":\"6750000.00 / 2470500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"21507.19\",\"booked\":\"21507.19\",\"ties\":true},{\"partner_id\":\"P04\",\"name\":\"Brackesby Charitable Trust\",\"line\":\"regular\",\"base\":\"4250000.00 / 1555500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"13541.56\",\"booked\":\"13541.56\",\"ties\":true},{\"partner_id\":\"P05\",\"name\":\"Norvisthorn Family Trust\",\"line\":\"regular\",\"base\":\"2250000.00 / 823500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"7169.06\",\"booked\":\"7169.06\",\"ties\":true},{\"partner_id\":\"P06\",\"name\":\"Merrastead Partners Fund of Funds, L.P.\",\"line\":\"regular\",\"base\":\"2750000.00 / 1006500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"8762.19\",\"booked\":\"8762.19\",\"ties\":true},{\"partner_id\":\"P07\",\"name\":\"Calloveldry Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"10000000.00 / 3660000.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"31862.50\",\"booked\":\"31862.50\",\"ties\":true},{\"partner_id\":\"P08\",\"name\":\"Jorvastry Holdings, LLC\",\"line\":\"regular\",\"base\":\"3250000.00 / 1189500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"10355.31\",\"booked\":\"10355.31\",\"ties\":true},{\"partner_id\":\"P09\",\"name\":\"Tarrasgarth Family Office, LLC\",\"line\":\"regular\",\"base\":\"1000000.00 / 366000.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"3186.25\",\"booked\":\"3186.25\",\"ties\":true},{\"partner_id\":\"P10\",\"name\":\"Brevorly Fund of Funds II, L.P.\",\"line\":\"regular\",\"base\":\"6500000.00 / 2379000.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"20710.63\",\"booked\":\"20710.63\",\"ties\":true},{\"partner_id\":\"P11\",\"name\":\"Sorvewick Foundation\",\"line\":\"regular\",\"base\":\"5250000.00 / 1921500.00\",\"rate\":\"1.75 / 1.25\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\",\"side letter 1, clause 1\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\",\"side letter 1, clause 1\"]}],\"fee\":\"14486.72\",\"booked\":\"14486.72\",\"ties\":true},{\"partner_id\":\"P12\",\"name\":\"Neskanbeck Endowment Trust\",\"line\":\"regular\",\"base\":\"5250000.00 / 1921500.00\",\"rate\":\"2.00 / 1.50\",\"pieces\":[{\"quarter\":\"2026-Q1\",\"base_kind\":\"commitment\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.2\",\"8.5(b)\"]},{\"quarter\":\"2026-Q1\",\"base_kind\":\"share_of_held_cost\",\"days\":45,\"days_in_quarter\":90,\"clauses\":[\"8.3\",\"8.5(b)\",\"8.3\"]}],\"fee\":\"16727.81\",\"booked\":\"16727.81\",\"ties\":true}],\"total\":{\"fee\":\"153885.16\",\"booked\":\"153885.16\",\"ledger_entry\":\"L017\"},\"tie_count\":\"12 of 12 lines tie to the books\",\"change_sentence\":\"The investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at 1.50% on held cost (8.2, 8.3, 8.5(b)).\",\"total_change\":\"-87833.59\",\"note\":{\"kind\":\"signoff_note\",\"path\":\"outbox/2026-Q1-signoff-note.md\"},\"files\":{\"html\":\"out/2026-Q1/signoff.html\",\"csv\":\"out/2026-Q1/signoff.csv\",\"terms\":\"out/2026-Q1/terms.json\"}}"
+    },
+    {
+     "t": 15.88,
+     "kind": "reply",
+     "text": "12 of 12 lines tie to the books.\nThe investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at 1.50% on held cost (8.2, 8.3, 8.5(b)).\nFile: out/2026-Q1/signoff.html (also signoff.csv and terms.json in out/2026-Q1/)\nNote: outbox/2026-Q1-signoff-note.md\nNothing was sent."
+    }
+   ],
+   "seconds": 16.1,
+   "note": "Draft for review. Not sent.\nTo: The fund's accountants\nFrom: CFO\nBooks as of: Mar 31, 2026 · Refers to: out/2026-Q1/signoff.html\n\nSubject: Q1 2026 management fee: approved for the statements\n\nI checked the Q1 2026 management fee for each investor against the agreement and the books.\nThe total worked out is $153,885.16; 12 of 12 lines tie to the books.\nThe investment period ended on Feb 14, 2026: 45 days at 2.00% on commitments, 45 days at 1.50% on held cost (8.2, 8.3, 8.5(b)).\nEvery line ties to the books. Approved for the statements.\n\nCFO\n",
+   "note_name": "2026-Q1-signoff-note.md",
+   "file": "data/runs/practice/signoff.html",
+   "rows": [
+    {
+     "n": 1,
+     "partner_id": "P01",
+     "name": "Tambicombe GP, LLC",
+     "fee": "0.00",
+     "miss_line": "",
+     "booked": "0.00",
+     "booked_entry": null,
+     "ties": true,
+     "kind": "gp",
+     "line": "none",
+     "working": "The agreement charges the GP partner no fee.",
+     "clause": "8.4",
+     "clause_text": "8.4: GP Partner. The GP Partner pays no fee under this Section. Its Commitment still counts in the total in 8.3.",
+     "quoted": [
+      "The GP Partner pays no fee under this Section."
+     ]
+    },
+    {
+     "n": 2,
+     "partner_id": "P02",
+     "name": "Ferristhorn Foundation",
+     "fee": "5575.94",
+     "miss_line": "",
+     "booked": "5575.94",
+     "booked_entry": "F0171",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$1,750,000 × 2.00% ÷ 4 × 45/90 + $640,500 × 1.50% ÷ 4 × 45/90 = $5,575.94",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 3,
+     "partner_id": "P03",
+     "name": "Fennesby Family Office, LLC",
+     "fee": "21507.19",
+     "miss_line": "",
+     "booked": "21507.19",
+     "booked_entry": "F0172",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$6,750,000 × 2.00% ÷ 4 × 45/90 + $2,470,500 × 1.50% ÷ 4 × 45/90 = $21,507.19",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 4,
+     "partner_id": "P04",
+     "name": "Brackesby Charitable Trust",
+     "fee": "13541.56",
+     "miss_line": "",
+     "booked": "13541.56",
+     "booked_entry": "F0173",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$4,250,000 × 2.00% ÷ 4 × 45/90 + $1,555,500 × 1.50% ÷ 4 × 45/90 = $13,541.56",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 5,
+     "partner_id": "P05",
+     "name": "Norvisthorn Family Trust",
+     "fee": "7169.06",
+     "miss_line": "",
+     "booked": "7169.06",
+     "booked_entry": "F0174",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$2,250,000 × 2.00% ÷ 4 × 45/90 + $823,500 × 1.50% ÷ 4 × 45/90 = $7,169.06",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 6,
+     "partner_id": "P06",
+     "name": "Merrastead Partners Fund of Funds, L.P.",
+     "fee": "8762.19",
+     "miss_line": "",
+     "booked": "8762.19",
+     "booked_entry": "F0175",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$2,750,000 × 2.00% ÷ 4 × 45/90 + $1,006,500 × 1.50% ÷ 4 × 45/90 = $8,762.19",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 7,
+     "partner_id": "P07",
+     "name": "Calloveldry Fund of Funds II, L.P.",
+     "fee": "31862.50",
+     "miss_line": "",
+     "booked": "31862.50",
+     "booked_entry": "F0176",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$10,000,000 × 2.00% ÷ 4 × 45/90 + $3,660,000 × 1.50% ÷ 4 × 45/90 = $31,862.50",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 8,
+     "partner_id": "P08",
+     "name": "Jorvastry Holdings, LLC",
+     "fee": "10355.31",
+     "miss_line": "",
+     "booked": "10355.31",
+     "booked_entry": "F0177",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$3,250,000 × 2.00% ÷ 4 × 45/90 + $1,189,500 × 1.50% ÷ 4 × 45/90 = $10,355.31",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 9,
+     "partner_id": "P09",
+     "name": "Tarrasgarth Family Office, LLC",
+     "fee": "3186.25",
+     "miss_line": "",
+     "booked": "3186.25",
+     "booked_entry": "F0178",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$1,000,000 × 2.00% ÷ 4 × 45/90 + $366,000 × 1.50% ÷ 4 × 45/90 = $3,186.25",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 10,
+     "partner_id": "P10",
+     "name": "Brevorly Fund of Funds II, L.P.",
+     "fee": "20710.63",
+     "miss_line": "",
+     "booked": "20710.63",
+     "booked_entry": "F0179",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$6,500,000 × 2.00% ÷ 4 × 45/90 + $2,379,000 × 1.50% ÷ 4 × 45/90 = $20,710.63",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 11,
+     "partner_id": "P11",
+     "name": "Sorvewick Foundation",
+     "fee": "14486.72",
+     "miss_line": "",
+     "booked": "14486.72",
+     "booked_entry": "F0180",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,250,000 × 1.75% ÷ 4 × 45/90 + $1,921,500 × 1.25% ÷ 4 × 45/90 = $14,486.72",
+     "clause": "8.2, 8.3, SL 1",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.\nside letter 1, clause 1: Rate. For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    },
+    {
+     "n": 12,
+     "partner_id": "P12",
+     "name": "Neskanbeck Endowment Trust",
+     "fee": "16727.81",
+     "miss_line": "",
+     "booked": "16727.81",
+     "booked_entry": "F0181",
+     "ties": true,
+     "kind": "fee",
+     "line": "regular",
+     "working": "$5,250,000 × 2.00% ÷ 4 × 45/90 + $1,921,500 × 1.50% ÷ 4 × 45/90 = $16,727.81",
+     "clause": "8.2, 8.3",
+     "clause_text": "8.2: During the Investment Period. Each Fee Partner's yearly fee is 2.00% of its Commitment.\n8.3: After the Investment Period. Each Fee Partner's yearly fee is 1.50% of its share of Held Cost. Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included. Held Cost is measured at the end of the previous Fee Quarter.",
+     "quoted": [
+      "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost.",
+      "Each Fee Partner's yearly fee is 2.00% of its Commitment.",
+      "Held Cost is measured at the end of the previous Fee Quarter.",
+      "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+     ]
+    }
+   ],
+   "total": {
+    "fee": "153885.16",
+    "booked": "153885.16",
+    "ledger_entry": "L017"
+   },
+   "ledger_entry": "L017"
+  }
+ },
+ "procedure": "# Quarter-end management fee sign-off\n\nFor a fund's CFO and the fund's accountants.\n\n## When\n\nEach quarter, once the fund's accountants have booked the quarter's management fee, and before capital account statements go out.\n\n## Who does what\n\nThe fund's accountants: book the fee, answer questions, and rebook if needed.\n\nCFO: run the skill, read the file and the note, and send the note.\n\nThe skill reads the agreement and the books, and it cannot change them. Code works out each fee, compares it with the books, writes the file and drafts the note. The skill sends nothing.\n\n## Each quarter\n\n1. In Claude, ask: \"Can I sign off this quarter's management fee for the statements?\"\n2. Read the file in out/: each fee with its clause, the total against the books, and what changed from last quarter.\n3. The first time, and after any later close or side letter, check the terms in section 3 of the file against the agreement.\n4. Every line ties: read the note in outbox/, change it if you want, and send it yourself.\n5. A line does not tie: send the question in outbox/ to the fund's accountants. When they reply or rebook, ask again.\n6. The skill stopped to ask about the agreement: the question is in outbox/. Settle it with the fund's accountants before you ask again.\n7. Keep the file and the sent note with the quarter's records.\n\n## What it does not check\n\nWhether the documents are the signed versions, cash received, the capital part of a later investor's catch-up, and anything outside the books.\n\n## Never\n\nThe skill never books, changes or sends anything, and states each fee only from this fund's own agreement. It gives no accounting, tax or legal advice.\n"
+}

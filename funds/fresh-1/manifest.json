@@ -1,0 +1,13 @@
+{
+ "files": {
+  "agreement.md": "f33874834faec4eaabde8e4cdd0864fd865dcd47e62de015d28df11e8112b4a0",
+  "fees_booked.csv": "e513bfc462e8898883b648bc331d9a857aeaa5d9c301dcf2c26e6d18bbcb9476",
+  "fund.json": "f54c24ea63c27fa4bfe6db9f12cb51eb788d5c4fe78ac6a6d2516d3035621a01",
+  "investors.csv": "3425a8bfa3d7494624dc7656d487d9b96aede9719d61fdb9f8a5af3381131b58",
+  "ledger.csv": "eb360cddd1f7b4ffa0ae1e35f04a1586efdd145c35685b91a4f2e4a6decccf67",
+  "positions.csv": "f2b661430174427458ed10a799c0d784838dd7cf7778da40db7419ac1a6ae823",
+  "quarters.json": "b82960ead021bdfacccde8c8a8aa5022b08889686faad9ab3c97e4f8dc8d68b2",
+  "side-letter-1.md": "f1252bb80aaca30de8df911875dde48cfcc07fbaad41e4ebcdf2a7381d40d110",
+  "writing-log.json": "0c6ec184019431e12d3f6ac1183d23c876c45ff0705d600021c5685c0aaf5ec2"
+ }
+}

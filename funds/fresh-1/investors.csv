@@ -1,0 +1,14 @@
+# Sample data: a made-up fund.
+partner_id,name,kind,commitment,close_number,close_date,side_letter_id
+P01,"Orvoley GP, LLC",gp,1250000.00,1,2021-08-17,
+P02,"Yarvimont Fund of Funds II, L.P.",fee,5000000.00,1,2021-08-17,side-letter-1
+P03,Kelvancroft Endowment Trust,fee,5000000.00,1,2021-08-17,
+P04,"Varnesby Holdings, LLC",fee,5000000.00,1,2021-08-17,
+P05,Holvasgarth Charitable Trust,fee,5000000.00,1,2021-08-17,
+P06,"Fennavale Partners Fund of Funds, L.P.",fee,5000000.00,1,2021-08-17,
+P07,Sorvasgarth Family Trust,fee,5000000.00,1,2021-08-17,
+P08,"Clovesby Family Office, LLC",fee,5000000.00,1,2021-08-17,
+P09,Meridisthorn Foundation,fee,5000000.00,1,2021-08-17,
+P10,"Sorvowyn Fund of Funds II, L.P.",fee,5000000.00,1,2021-08-17,
+P11,Raskewick Endowment Trust,fee,5000000.00,1,2021-08-17,
+P12,"Norvellow Holdings, LLC",fee,5000000.00,2,2021-11-15,

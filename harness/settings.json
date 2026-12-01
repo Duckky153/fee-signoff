@@ -1,0 +1,19 @@
+{
+  "command": "claude", "command_version": "2.1.322", "model": "claude-sonnet-5-5", "effort": "medium",
+  "tools": "Skill", "allowed_tools": ["Skill", "mcp__books__*", "mcp__calc__*"],
+  "disallowed_tools": ["Bash", "Read", "Edit", "Write", "WebFetch", "WebSearch", "Agent", "NotebookEdit"],
+  "question": "/fee-signoff Can I sign off this quarter's management fee for the statements?",
+  "refuse_if_set": ["ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL",
+                    "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX", "CLAUDE_CODE_USE_FOUNDRY"],
+  "env_keep": ["PATH", "HOME", "LANG", "TMPDIR", "USER", "LOGNAME", "CLAUDE_CONFIG_DIR"],
+  "env_set": {"CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1", "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "16000"},
+  "cap_runs": 50, "cap_tokens": 20000000,
+  "run_stop_tokens": 400000, "run_stop_requests": 30, "run_stop_seconds": 900,
+  "worst_tokens_per_run": 400000,
+  "spent_before_harness": {"runs": 4, "tokens_counted": 37871},
+  "run_root": "/tmp/fund-desk",
+  "mcp_tools": ["mcp__books__fund_overview", "mcp__books__list_investors", "mcp__books__list_positions",
+                "mcp__books__list_documents", "mcp__books__get_document", "mcp__calc__compute_fees",
+                "mcp__calc__ask_about_terms"],
+  "denied_probe": "mcp__books__settings_probe"
+}

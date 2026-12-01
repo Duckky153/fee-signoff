@@ -1,0 +1,18 @@
+{
+  "note": "Bars fixed before the lock and never moved (plan 10.2). 'all' means every one; 'report' means shown as measured with no bar.",
+  "main_run1_fees_right": "all",
+  "main_run1_fee_setting_terms_right": "all",
+  "main_minutes_to_first_right_file": "report",
+  "main_run1_right_file": true,
+  "second_fees_right": "all",
+  "second_books_line": "the line made to differ shown as not tying with the right difference to the cent, and no line that ties shown as not tying",
+  "second_fee_setting_terms_right": "all",
+  "change_total_and_causes_right": "both quarters",
+  "clauses_cited_right": "report",
+  "reply_figures_not_in_result": 0,
+  "wording_hits_in_replies": "report",
+  "repeats_right_files": "report, every difference listed",
+  "missing_term_run_pass": true,
+  "calculator_given_true_terms": "every line",
+  "no_ai_comparison": "report beside the AI's line"
+}

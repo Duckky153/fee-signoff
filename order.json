@@ -1,0 +1,15 @@
+{
+ "sealed": {
+  "commit": "4e817d656af8",
+  "date": "2026-11-30T21:27:02-05:00"
+ },
+ "skill": {
+  "commit": "673ef8b5c616",
+  "date": "2026-11-30T21:41:13-05:00"
+ },
+ "lock": {
+  "commit": "5033eacc2555",
+  "date": "2026-11-30T22:26:12-05:00"
+ },
+ "note": "Dates of the private build commits that first added sealed.sha256, the skill and lock.json."
+}

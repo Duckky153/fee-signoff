@@ -1,0 +1,12 @@
+{
+ "fix_rounds": 1,
+ "document_rewrites_between_rounds": [
+  {
+   "round": 1,
+   "after_failed_checks": [
+    "words"
+   ]
+  }
+ ],
+ "note": "Counts and check names only; written by the sealing script."
+}

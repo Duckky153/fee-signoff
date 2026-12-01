@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": ["Bash", "Read", "Edit", "Write", "WebFetch", "WebSearch", "Agent", "NotebookEdit",
+             "mcp__books__settings_probe"]
+  },
+  "claudeMdExcludes": ["**/CLAUDE.md", "**/CLAUDE.local.md", "**/AGENTS.md", "**/.claude/rules/**"],
+  "autoMemoryEnabled": false
+}

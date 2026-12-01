@@ -1,0 +1,272 @@
+{
+  "note": "Which words prove each term. Every group must appear in the one sentence that states the term; any one phrase from a group is enough; case does not matter. Written before any fund exists. funds/WRITING-RULES.md section 1.3 holds the same table in words.",
+  "groups": {
+    "first_close_date": [
+      [
+        "<date>"
+      ],
+      [
+        "first closing",
+        "initial closing"
+      ]
+    ],
+    "fee_start": [
+      [
+        "first closing",
+        "initial closing"
+      ],
+      [
+        "fee"
+      ]
+    ],
+    "investment_period": [
+      [
+        "investment period"
+      ],
+      [
+        "<period>"
+      ],
+      [
+        "day before",
+        "day preceding"
+      ]
+    ],
+    "rate_in_period": [
+      [
+        "<rate>"
+      ],
+      [
+        "year",
+        "yearly",
+        "annual",
+        "annum"
+      ],
+      [
+        "commitment"
+      ]
+    ],
+    "base_in_period": [
+      [
+        "commitment"
+      ],
+      [
+        "fee"
+      ]
+    ],
+    "rate_after_period": [
+      [
+        "<rate>"
+      ],
+      [
+        "year",
+        "yearly",
+        "annual",
+        "annum"
+      ],
+      [
+        "held cost",
+        "cost of the investments"
+      ]
+    ],
+    "base_after_period": [
+      [
+        "share"
+      ],
+      [
+        "held cost",
+        "cost of the investments"
+      ]
+    ],
+    "held_cost_share": [
+      [
+        "commitment"
+      ],
+      [
+        "total",
+        "all"
+      ],
+      [
+        "general partner",
+        "gp partner"
+      ],
+      [
+        "included",
+        "including"
+      ]
+    ],
+    "held_cost_measured": [
+      [
+        "held cost",
+        "cost of the investments"
+      ],
+      [
+        "end of"
+      ],
+      [
+        "previous",
+        "preceding",
+        "prior"
+      ],
+      [
+        "quarter"
+      ]
+    ],
+    "held_cost_moves": [
+      [
+        "sale",
+        "sold"
+      ],
+      [
+        "write-off",
+        "written off"
+      ],
+      [
+        "purchase"
+      ],
+      [
+        "only",
+        "nothing else"
+      ]
+    ],
+    "full_quarter": [
+      [
+        "full"
+      ],
+      [
+        "quarter"
+      ],
+      [
+        "one quarter of",
+        "one-fourth of",
+        "a quarter of"
+      ],
+      [
+        "yearly",
+        "annual",
+        "year"
+      ]
+    ],
+    "part_quarter": [
+      [
+        "days"
+      ],
+      [
+        "first and last day",
+        "both days",
+        "inclusive"
+      ],
+      [
+        "calendar quarter",
+        "days in that quarter"
+      ]
+    ],
+    "billing": [
+      [
+        "advance"
+      ],
+      [
+        "first day"
+      ]
+    ],
+    "rounding": [
+      [
+        "exactly",
+        "exact"
+      ],
+      [
+        "once"
+      ],
+      [
+        "nearest cent"
+      ],
+      [
+        "half a cent up",
+        "half cent up",
+        "half up"
+      ]
+    ],
+    "fee_free": [
+      [
+        "general partner",
+        "gp partner"
+      ],
+      [
+        "no fee",
+        "no management fee",
+        "pays no"
+      ]
+    ],
+    "side_letters": [
+      [
+        "<cut>"
+      ],
+      [
+        "reduced",
+        "reduce",
+        "lowered",
+        "less"
+      ],
+      [
+        "each",
+        "every",
+        "both"
+      ]
+    ],
+    "later_close": [
+      [
+        "admitted after",
+        "later closing"
+      ],
+      [
+        "as if"
+      ],
+      [
+        "without interest",
+        "no interest",
+        "interest-free"
+      ],
+      [
+        "quarter"
+      ]
+    ]
+  },
+  "fee_setting": [
+    "investment_period",
+    "rate_in_period",
+    "rate_after_period",
+    "side_letters"
+  ],
+  "judgment_phrases": [
+    "as the general partner determines",
+    "in its discretion",
+    "in its sole discretion",
+    "as it deems",
+    "reasonable",
+    "reasonably",
+    "from time to time"
+  ],
+  "ordinals": {
+    "first": 1,
+    "second": 2,
+    "third": 3,
+    "fourth": 4,
+    "fifth": 5,
+    "sixth": 6,
+    "seventh": 7,
+    "eighth": 8,
+    "ninth": 9,
+    "tenth": 10
+  },
+  "numbers": {
+    "one": 1,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "seven": 7,
+    "eight": 8,
+    "nine": 9,
+    "ten": 10
+  }
+}

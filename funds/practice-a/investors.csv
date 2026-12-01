@@ -1,0 +1,14 @@
+# Sample data: a made-up fund.
+partner_id,name,kind,commitment,close_number,close_date,side_letter_id
+P01,"Tambicombe GP, LLC",gp,1000000.00,1,2022-02-15,
+P02,Ferristhorn Foundation,fee,1750000.00,1,2022-02-15,
+P03,"Fennesby Family Office, LLC",fee,6750000.00,1,2022-02-15,
+P04,Brackesby Charitable Trust,fee,4250000.00,1,2022-02-15,
+P05,Norvisthorn Family Trust,fee,2250000.00,1,2022-02-15,
+P06,"Merrastead Partners Fund of Funds, L.P.",fee,2750000.00,1,2022-02-15,
+P07,"Calloveldry Fund of Funds II, L.P.",fee,10000000.00,1,2022-02-15,
+P08,"Jorvastry Holdings, LLC",fee,3250000.00,1,2022-02-15,
+P09,"Tarrasgarth Family Office, LLC",fee,1000000.00,1,2022-02-15,
+P10,"Brevorly Fund of Funds II, L.P.",fee,6500000.00,1,2022-02-15,
+P11,Sorvewick Foundation,fee,5250000.00,2,2022-08-20,side-letter-1
+P12,Neskanbeck Endowment Trust,fee,5250000.00,3,2023-01-10,

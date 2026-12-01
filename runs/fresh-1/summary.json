@@ -1,0 +1,88 @@
+{
+ "outcome": "A",
+ "intro": "A Claude skill for a fund CFO to sign off the management fee at quarter end.",
+ "result_line": "Test fund, first run: all 11 fees right to the cent, 1 minute after its prepared books were loaded.",
+ "check_label": "THE SEPARATE CHECK",
+ "check_rows": [
+  {
+   "ok": true,
+   "text": "All 11 fees match, to the cent"
+  },
+  {
+   "ok": true,
+   "text": "Total ties to the books, entry L00021"
+  },
+  {
+   "ok": true,
+   "text": "Fee-setting terms read right: 4 of 4"
+  }
+ ],
+ "readme": {
+  "result": "The test fund was written from fixed rules and sealed before the skill was built. Its sha256 was recorded at sealing. The builder's rule was not to open it before its run. It was written by OpenAI's Codex from funds/WRITING-RULES.md. That order was a rule the builder kept. order.json gives each step's date from the private build history. The skill runs on Claude Sonnet 5.5. A right file means every investor's fee is right to the cent and every line's tie to the books matches the separate check. Its first run got all 11 investors' fees right to the cent, checked by a separate script. The terms that set a fee in this quarter: 4 of 4 read right. One unattended run took 1 minute, after its prepared books were loaded, to write the file and the draft note. Prepared means already in the data server's format; that step is outside the clock. The total ties to the books. The skill was run 3 more times on each quarter with nothing changed. 3 of 3 gave a right file on the main quarter, and 2 of 3 on the second.",
+  "conventions": "The writing rules fixed the conventions: day count, billing, rounding and how held cost is measured. The books name the GP partner and the side-letter holder. So four terms set the fees: the period's length, the two rates and the side-letter cut.",
+  "second": "In the quarter of the final close, 11 of 11 fees were right to the cent. The file showed Norvellow Holdings, LLC's booked fee, made to differ on purpose, as not tying to the books. The note is a question for the fund's accountants.",
+  "change": "What changed: the dollar change in the total was right to the cent. The causes named matched the separate check.",
+  "missing": "With one term's sentence taken out of the agreement, it stopped and asked, naming the yearly rate during the investment period.",
+  "true_terms": "With the true terms given in place of the model's reading, the calculator matched the separate check on 11 of 11 lines in the quarter the period ended. It matched 11 of 11 in the quarter of the final close.",
+  "no_ai": "On this agreement, plain pattern rules with no AI read the terms and got the fees as well as the AI did. The writing rules put each term's key words in one sentence, which makes them easy to find by pattern. So this test does not show the AI reads terms better than pattern rules."
+ },
+ "form": [
+  "I built a skill that helps a fund CFO sign off the quarter's management fee, each fee shown with its clause. It runs in Claude.",
+  "On a made-up fund it had never seen, its first run got all 11 fees right to the cent."
+ ],
+ "sheet": {
+  "rows": [
+   [
+    "Terms that set a fee, quarter the period ended",
+    "4 of 4",
+    "4 of 4"
+   ],
+   [
+    "Terms that set a fee, quarter of the final close",
+    "2 of 2",
+    "2 of 2"
+   ],
+   [
+    "Fees right to the cent, both quarters",
+    "22 of 22",
+    "22 of 22"
+   ]
+  ],
+  "line": "On this agreement, plain pattern rules with no AI read the terms and got the fees as well as the AI did.",
+  "quarters": [
+   [
+    "Investment period ended (Q3 2026)",
+    "right file",
+    "1 minute after its prepared books were loaded, run 1"
+   ],
+   [
+    "Final close (Q4 2021)",
+    "showed the line that does not tie",
+    ""
+   ]
+  ]
+ },
+ "second": {
+  "line": "Final close quarter: 11 of 11 fees right to the cent; one booked fee does not tie.",
+  "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
+  "caption": "This booked fee was made to differ on purpose when the sample fund was written."
+ },
+ "values": {
+  "B": 11,
+  "A1": 11,
+  "K": 1,
+  "N": 1,
+  "R": 1,
+  "k": 4,
+  "k1": 4,
+  "Xa": 3,
+  "Xb": 2,
+  "A2": 11,
+  "B2": 11,
+  "p1": 4,
+  "p2": 2,
+  "n1": 22,
+  "n2": 22,
+  "m": 22
+ }
+}

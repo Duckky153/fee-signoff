@@ -1,0 +1,611 @@
+{
+ "fund_id": "fresh-1",
+ "fund_name": "Orvoley Ventures Fund I, L.P.",
+ "quarter": "2026-Q3",
+ "as_of": "2026-09-30",
+ "rows": [
+  {
+   "partner_id": "P01",
+   "name": "Orvoley GP, LLC",
+   "kind": "gp",
+   "line": "none",
+   "pieces": [],
+   "fee": "0.00",
+   "booked": "0.00",
+   "booked_entry": null,
+   "ties": true,
+   "clause": "8.15",
+   "commitment": "1250000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P02",
+   "name": "Yarvimont Fund of Funds II, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.10",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "14353.80",
+     "clauses": [
+      "8.4",
+      "8.12",
+      "side letter 1, clause 1"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.60",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "14353.80",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8",
+      "side letter 1, clause 1"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "14353.80",
+   "booked": "14353.80",
+   "booked_entry": "F00220",
+   "ties": true,
+   "clause": "8.4, 8.6, SL 1",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": true
+  },
+  {
+   "partner_id": "P03",
+   "name": "Kelvancroft Endowment Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00221",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P04",
+   "name": "Varnesby Holdings, LLC",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00222",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P05",
+   "name": "Holvasgarth Charitable Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00223",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P06",
+   "name": "Fennavale Partners Fund of Funds, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00224",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P07",
+   "name": "Sorvasgarth Family Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00225",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P08",
+   "name": "Clovesby Family Office, LLC",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00226",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P09",
+   "name": "Meridisthorn Foundation",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00227",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P10",
+   "name": "Sorvowyn Fund of Funds II, L.P.",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00228",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P11",
+   "name": "Raskewick Endowment Trust",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00229",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 1,
+   "close_date": "2021-08-17",
+   "side_letter": false
+  },
+  {
+   "partner_id": "P12",
+   "name": "Norvellow Holdings, LLC",
+   "kind": "fee",
+   "line": "regular",
+   "pieces": [
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "commitment",
+     "base": "5000000.00",
+     "rate": "2.25",
+     "days": 47,
+     "days_in_quarter": 92,
+     "first_day": "2026-07-01",
+     "last_day": "2026-08-16",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.4",
+      "8.12"
+     ]
+    },
+    {
+     "quarter": "2026-Q3",
+     "base_kind": "share_of_held_cost",
+     "base": "482222.22",
+     "rate": "1.75",
+     "days": 45,
+     "days_in_quarter": 92,
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-30",
+     "quarter_fee": "15400.14",
+     "clauses": [
+      "8.6",
+      "8.12",
+      "8.8"
+     ],
+     "held_cost": "5425000.00"
+    }
+   ],
+   "fee": "15400.14",
+   "booked": "15400.14",
+   "booked_entry": "F00230",
+   "ties": true,
+   "clause": "8.4, 8.6",
+   "commitment": "5000000.00",
+   "close_number": 2,
+   "close_date": "2021-11-15",
+   "side_letter": false
+  }
+ ],
+ "total": {
+  "fee": "168355.20",
+  "booked": "168355.20",
+  "ledger_entry": "L00021"
+ },
+ "tie_count": {
+  "tie": 12,
+  "lines": 12
+ },
+ "last_quarter": {
+  "quarter": "2026-Q2",
+  "total": "307500.00"
+ },
+ "total_change": "-139144.80",
+ "causes": [
+  4
+ ],
+ "shown_cause": 4,
+ "unexplained_change": false,
+ "period_end": "2026-08-16",
+ "held_cost_measured": "2026-06-30",
+ "held_cost": "5425000.00",
+ "commitments_paying": "55000000.00",
+ "note_kind": "signoff_note",
+ "fee_setting_terms": [
+  "investment_period",
+  "rate_in_period",
+  "rate_after_period",
+  "side_letters"
+ ],
+ "change_held": {
+  "from": "6275000.00",
+  "to": "5425000.00",
+  "events": "sale of Daskavale Data, Inc. on Apr 20, 2026; write-off of Wendorly Payments, Inc. on May 11, 2026"
+ },
+ "change_sentence": "The investment period ended on Aug 16, 2026: 47 days at 2.25% on commitments, 45 days at 1.75% on held cost (8.4, 8.6, 8.12).",
+ "result_id": "6d83238cbbd4",
+ "files": {
+  "html": "out/2026-Q3/signoff.html",
+  "csv": "out/2026-Q3/signoff.csv",
+  "terms": "out/2026-Q3/terms.json"
+ },
+ "note": {
+  "kind": "signoff_note",
+  "path": "outbox/2026-Q3-signoff-note.md"
+ }
+}

@@ -1,0 +1,15 @@
+# Orvoley Ventures Fund I, L.P. management fee, 2021-Q4, books as of 2021-12-31
+partner_id,name,kind,commitment,close_number,close_date,side_letter,line,base_kind,base,rate,piece_start,piece_end,days,days_in_quarter,fee,booked,booked_entry,difference,ties,clauses,working
+P01,"Orvoley GP, LLC",gp,1250000.00,1,2021-08-17,no,none,,,,,,,,0.00,0.00,,0.00,yes,8.15,no fee
+P02,"Yarvimont Fund of Funds II, L.P.",fee,5000000.00,1,2021-08-17,yes,regular,commitment,5000000.00,2.10,2021-10-01,2021-12-31,92,92,26250.00,26250.00,F00011,0.00,yes,"8.4 | side letter 1, clause 1",2021-Q4 commitment 5000000.00 x 2.10% / 4 x 92/92
+P03,Kelvancroft Endowment Trust,fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00012,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P04,"Varnesby Holdings, LLC",fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00013,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P05,Holvasgarth Charitable Trust,fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00014,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P06,"Fennavale Partners Fund of Funds, L.P.",fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00015,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P07,Sorvasgarth Family Trust,fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00016,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P08,"Clovesby Family Office, LLC",fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00017,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P09,Meridisthorn Foundation,fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00018,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P10,"Sorvowyn Fund of Funds II, L.P.",fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00019,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P11,Raskewick Endowment Trust,fee,5000000.00,1,2021-08-17,no,regular,commitment,5000000.00,2.25,2021-10-01,2021-12-31,92,92,28125.00,28125.00,F00020,0.00,yes,8.4,2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+P12,"Norvellow Holdings, LLC",fee,5000000.00,2,2021-11-15,no,catch_up,commitment / commitment,5000000.00 / 5000000.00,2.25 / 2.25,2021-08-17 / 2021-10-01,2021-09-30 / 2021-12-31,45 / 92,92 / 92,41881.79,38824.73,F00021,-3057.06,no,8.12 | 8.16 | 8.4,2021-Q3 commitment 5000000.00 x 2.25% / 4 x 45/92 + 2021-Q4 commitment 5000000.00 x 2.25% / 4 x 92/92
+# last quarter 2021-Q3 total 136650.78; this quarter total 321256.79; total change 184606.01; causes: the first full quarter, a new investor's catch-up

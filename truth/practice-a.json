@@ -1,0 +1,199 @@
+{
+ "fund_id": "practice-a",
+ "terms": {
+  "first_close_date": {
+   "value": "2022-02-15",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.1(a)"
+   ],
+   "sentence": "\"First Closing Date\" means February 15, 2022."
+  },
+  "fee_start": {
+   "value": "first_close",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.1(c)",
+    "8.5(c)"
+   ],
+   "sentence": "\"Fee Quarter\" means a calendar quarter; the first runs from the First Closing Date to that quarter's end."
+  },
+  "investment_period": {
+   "value": {
+    "years_after_first_close": 4
+   },
+   "doc_id": "agreement",
+   "clauses": [
+    "8.1(b)"
+   ],
+   "sentence": "\"Investment Period\" means the First Closing Date through the day before its fourth anniversary."
+  },
+  "rate_in_period": {
+   "value": "2.00",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.2"
+   ],
+   "sentence": "Each Fee Partner's yearly fee is 2.00% of its Commitment."
+  },
+  "base_in_period": {
+   "value": "commitment",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.2"
+   ],
+   "sentence": "Each Fee Partner's yearly fee is 2.00% of its Commitment."
+  },
+  "rate_after_period": {
+   "value": "1.50",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.3"
+   ],
+   "sentence": "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost."
+  },
+  "base_after_period": {
+   "value": "share_of_held_cost",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.3"
+   ],
+   "sentence": "Each Fee Partner's yearly fee is 1.50% of its share of Held Cost."
+  },
+  "held_cost_share": {
+   "value": "commitment_over_all_commitments_gp_included",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.3",
+    "8.4"
+   ],
+   "sentence": "Its share is its Commitment divided by the total Commitments of all Partners, the GP Partner included."
+  },
+  "held_cost_measured": {
+   "value": "end_of_previous_quarter",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.3"
+   ],
+   "sentence": "Held Cost is measured at the end of the previous Fee Quarter."
+  },
+  "held_cost_moves": {
+   "value": "sales_writeoffs_purchases_only",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.1(e)"
+   ],
+   "sentence": "Only a sale, a write-off or a purchase changes it: a sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost."
+  },
+  "full_quarter": {
+   "value": "one_quarter_of_yearly",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.5(a)"
+   ],
+   "sentence": "A full Fee Quarter's fee is one quarter of the yearly fee."
+  },
+  "part_quarter": {
+   "value": "days_over_days_in_quarter_both_ends_counted",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.5(b)"
+   ],
+   "sentence": "A part of a Fee Quarter pays the full-quarter fee times the days in that part, divided by the days in that calendar quarter, counting the first and last day."
+  },
+  "billing": {
+   "value": "quarterly_in_advance_first_day",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.5(c)"
+   ],
+   "sentence": "Each Fee Quarter's fee is charged in advance on its first day (the first, on the First Closing Date) and drawn by capital call within each Fee Partner's Commitment."
+  },
+  "rounding": {
+   "value": "exact_then_half_up_to_cent_once_per_partner_quarter",
+   "doc_id": "agreement",
+   "clauses": [
+    "8.5(d)"
+   ],
+   "sentence": "Each Fee Partner's fee for a Fee Quarter is worked out exactly, then rounded once to the nearest cent, half a cent up."
+  },
+  "fee_free": {
+   "value": [
+    "P01"
+   ],
+   "doc_id": "agreement",
+   "clauses": [
+    "8.4"
+   ],
+   "sentence": "The GP Partner pays no fee under this Section."
+  },
+  "side_letters": {
+   "value": [
+    {
+     "partner_id": "P11",
+     "cut_points": "0.25",
+     "applies": "both_periods_and_catch_up"
+    }
+   ],
+   "doc_id": "side-letter-1",
+   "clauses": [
+    "1",
+    "2"
+   ],
+   "sentence": "For Sorvewick Foundation, each yearly rate in Sections 8.2 and 8.3 is reduced by 0.25 percentage point: 1.75% during the Investment Period, 1.25% after it."
+  },
+  "later_close": {
+   "value": {
+    "pays_back_to": "first_close",
+    "through": "admission_quarter",
+    "interest": "none"
+   },
+   "doc_id": "agreement",
+   "clauses": [
+    "8.6"
+   ],
+   "sentence": "A Fee Partner admitted after the First Closing Date pays, on its admission day and without interest, the fees it would have paid for every Fee Quarter from the First Closing Date through the Fee Quarter of its admission, as if admitted on the First Closing Date (the \"catch-up\")."
+  }
+ },
+ "planted": [
+  {
+   "label": "P1",
+   "quarter": "2022-Q3",
+   "partner_id": "P11",
+   "entry_id": "F0028",
+   "kind": "side_letter_catch_up_full_rate",
+   "true_amount": "57421.88",
+   "booked_amount": "65625.00",
+   "why": "The catch-up of Sorvewick Foundation, the side-letter investor admitted on 2022-08-20, was booked at the full 2.00% rate for 2022-Q1 through 2022-Q3 instead of 1.75% after its 0.25 point cut."
+  },
+  {
+   "label": "P2",
+   "quarter": "2026-Q3",
+   "partner_id": "P01",
+   "entry_id": "F0193",
+   "kind": "gp_partner_charged",
+   "true_amount": "0.00",
+   "booked_amount": "1262.81",
+   "why": "Tambicombe GP, LLC, the GP partner, pays no fee, but a 2026-Q3 line was booked for it at 1.50% on its share of held cost as if it were a fee partner."
+  }
+ ],
+ "removed": null,
+ "seed": 731942,
+ "notes": [
+  "Names (seed 731942, Python random.Random): fund family funds[0] (Tambicombe Ventures Fund I, L.P.; GP partner Tambicombe GP, LLC; Manager Tambicombe Management, LLC); 11 investors drawn by random.sample from investors[0:12] (Neskellow Endowment Trust left out); 10 companies drawn by random.sample from companies[0:12] (Ambreldry Software, Inc. and Zennisthorn Health, Inc. left out). The first 9 investors drawn are the first-close investors P02 to P10, the 10th is the side-letter investor P11 (second close) and the 11th is P12 (third close); commitments, position dates, costs and event roles come from the same seeded generator.",
+  "Change from the excerpt: the working name \"Sample Ventures Fund I, L.P.\" is replaced by \"Tambicombe Ventures Fund I, L.P.\" everywhere.",
+  "Change from the excerpt: the bold title \"Sample Ventures Fund I, L.P.: Limited Partnership Agreement (excerpt)\" and its italic made-up line became the RULES.md B3 header: \"# Tambicombe Ventures Fund I, L.P.: Limited Partnership Agreement\", the sample line and \"Dated: 2022-02-15\". \"(excerpt)\" is dropped because the agreement is now whole.",
+  "Change from the excerpt: the bold heading \"Section 8. Management Fee\" became the B3 heading \"## Section 8. Management Fee\"; the section keeps its number, so every excerpt clause id (8.1(a) to 8.7) is unchanged.",
+  "Change from the excerpt: each lettered sub-clause of 8.1 and 8.5 is set as its own paragraph (a blank line before it) so that it parses as its own clause id under B3. Their words are unchanged except as noted below.",
+  "Change from the excerpt (WRITING-RULES 1.3, held_cost_moves): in 8.1(e) the two sentences \"A sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost. Nothing else changes it.\" became one sentence: \"Only a sale, a write-off or a purchase changes it: a sale cuts it by the recorded cost of the part sold, a write-off by that investment's remaining cost, and a purchase adds its cost.\" The sale, the write-off, the purchase and \"only\" now sit in one sentence; \"Nothing else changes it\" is dropped because \"Only\" now says it, so the term is stated once.",
+  "Change from the excerpt (WRITING-RULES 1.3, later_close): in 8.6 the first sentence's \"pays, on its admission day, the fees\" became \"pays, on its admission day and without interest, the fees\", so \"admitted after\", \"without interest\" and \"as if\" sit in the main sentence; the second sentence \"The catch-up is paid to the Manager and bears no interest.\" became \"The catch-up is paid to the Manager.\" so the no-interest term is stated once.",
+  "Change from the excerpt (WRITING-RULES 1.2, fee section 500 to 700 words): after the two rewordings above the excerpt's fee section measured 437 words by check_fund.py's count, under the floor. Three clauses that state no fee term were added: 8.1(f) defining \"admission day\" (the day of the closing at which a Fee Partner is admitted under Section 4.3), 8.8 \"Fee statements\" (a statement of each Fee Partner's fee with each capital call that draws one) and 8.9 \"Payment to the Manager\" (each Fee Quarter's fee is paid to the Manager). None changes any amount or term.",
+  "No number form needed a change for WRITING-RULES 1.4: \"2.00%\", \"1.50%\", \"fourth anniversary\", \"February 15, 2022\", \"0.25 percentage point\", \"1.75%\" and \"1.25%\" are already listed forms.",
+  "Every other sentence of 8.1 to 8.5 and 8.7 is the excerpt's, word for word. fee_start is quoted from 8.1(c) unchanged: its one sentence already holds \"First Closing Date\" (first closing) and \"Fee Quarter\" (fee).",
+  "Addition around the excerpt (brief): a one-paragraph preamble (not a clause) and Sections 1 to 7 (Definitions, Name and Purpose, Management, Closings, Capital Contributions, Investments and Books, Expenses), which state no fee term and carry no \"$\" figure and no tax, legal or audit wording. Section 5.4 is where 8.6's \"Payments toward earlier investments are dealt with elsewhere in this Agreement\" points; it states no interest.",
+  "Change from the excerpt's side letter: its heading \"Side letter to [side-letter investor], dated [its admission date] (made-up)\" became the B3 header \"# Side Letter to Sorvewick Foundation\", the sample line and \"Dated: 2022-08-20\" (its holder's admission day); the placeholder \"[side-letter investor]\" in clause 1 became \"Sorvewick Foundation\", exactly as in investors.csv.",
+  "Change from the excerpt's side letter: each clause's number moved inside the bold mark (\"1. **Rate.**\" became \"**1. Rate.**\", and the same for 2 and 3) to match the B3 clause form; the clause words are unchanged.",
+  "Addition to the side letter: a one-sentence opening paragraph (not a clause) naming the Fund, the holder and Section 8.7, and defining \"Agreement\", which clause 3 uses.",
+  "Books: computed by the helper's own script from check/RULES.md part A in exact fractions, rounded once per partner per quarter with floor(100 x fee + 1/2), catch-ups as sums of rounded quarters, booked dates by A6; the script first passed every RULES.md A8 case it can express (W1 to W6, W10 to W14, W16, W19, W20, E9). Planted lines are P1 and P2 only."
+ ]
+}

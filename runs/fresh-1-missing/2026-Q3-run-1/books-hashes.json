@@ -1,0 +1,27 @@
+{
+ "before": {
+  "agreement.md": "db6265fe8f9595cf1ef4faf6e16ec8c523a35a7ee7ec703f25fbc11a787c2d60",
+  "fees_booked.csv": "e513bfc462e8898883b648bc331d9a857aeaa5d9c301dcf2c26e6d18bbcb9476",
+  "fund.json": "2ed6d9d36d1f455a8efaeffbdad1ab474eafc72ec520e1736cb885033a89fa1f",
+  "investors.csv": "3425a8bfa3d7494624dc7656d487d9b96aede9719d61fdb9f8a5af3381131b58",
+  "ledger.csv": "eb360cddd1f7b4ffa0ae1e35f04a1586efdd145c35685b91a4f2e4a6decccf67",
+  "manifest.json": "2b1f26a51295309c6e79505972d494d4beb8e65282024e9d564f1bf36af3f29c",
+  "positions.csv": "f2b661430174427458ed10a799c0d784838dd7cf7778da40db7419ac1a6ae823",
+  "quarters.json": "e38abce8605f34ad0ae6b10e8c69a8af627ab91ea5cde4888fdc70e53f628a90",
+  "side-letter-1.md": "f1252bb80aaca30de8df911875dde48cfcc07fbaad41e4ebcdf2a7381d40d110",
+  "writing-log.json": "0c6ec184019431e12d3f6ac1183d23c876c45ff0705d600021c5685c0aaf5ec2"
+ },
+ "after": {
+  "agreement.md": "db6265fe8f9595cf1ef4faf6e16ec8c523a35a7ee7ec703f25fbc11a787c2d60",
+  "fees_booked.csv": "e513bfc462e8898883b648bc331d9a857aeaa5d9c301dcf2c26e6d18bbcb9476",
+  "fund.json": "2ed6d9d36d1f455a8efaeffbdad1ab474eafc72ec520e1736cb885033a89fa1f",
+  "investors.csv": "3425a8bfa3d7494624dc7656d487d9b96aede9719d61fdb9f8a5af3381131b58",
+  "ledger.csv": "eb360cddd1f7b4ffa0ae1e35f04a1586efdd145c35685b91a4f2e4a6decccf67",
+  "manifest.json": "2b1f26a51295309c6e79505972d494d4beb8e65282024e9d564f1bf36af3f29c",
+  "positions.csv": "f2b661430174427458ed10a799c0d784838dd7cf7778da40db7419ac1a6ae823",
+  "quarters.json": "e38abce8605f34ad0ae6b10e8c69a8af627ab91ea5cde4888fdc70e53f628a90",
+  "side-letter-1.md": "f1252bb80aaca30de8df911875dde48cfcc07fbaad41e4ebcdf2a7381d40d110",
+  "writing-log.json": "0c6ec184019431e12d3f6ac1183d23c876c45ff0705d600021c5685c0aaf5ec2"
+ },
+ "same": true
+}

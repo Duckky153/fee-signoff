@@ -1,0 +1,84 @@
+{
+ "t0": "2026-11-30T22:26:47",
+ "t0_epoch": 1796095607.850247,
+ "lock_written": "2026-11-30T22:26:12",
+ "runs": [
+  {
+   "run_id": "run-0022",
+   "step": "scored",
+   "quarter": "2026-Q3",
+   "outcome": "ok",
+   "start": "2026-11-30T22:26:47",
+   "seconds": 15.4,
+   "machine_fault": false,
+   "score": {
+    "quarter": "2026-Q3",
+    "as_of": "2026-09-30",
+    "file_exists": true,
+    "consistent": true,
+    "fee_partners": 11,
+    "fees_right": 11,
+    "fee_misses": [],
+    "books_line_right": true,
+    "books_misses": [],
+    "right_file": true,
+    "terms_setting": {
+     "k": 4,
+     "right": 4,
+     "misses": []
+    },
+    "terms_all": {
+     "fields": 17,
+     "right": 17,
+     "misses": []
+    },
+    "clauses": {
+     "rows": 17,
+     "right": 17
+    },
+    "change": {
+     "total_change_right": true,
+     "causes_right": true,
+     "file": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false
+     },
+     "check": {
+      "total_change": "-139144.80",
+      "causes": [
+       4
+      ],
+      "unexplained_change": false,
+      "shown_cause": 4
+     }
+    },
+    "note": {
+     "kind_file": "signoff_note",
+     "kind_check": "signoff_note",
+     "right": true
+    },
+    "reply_figures_not_in_result": [],
+    "missing_term": null
+   },
+   "asked": false,
+   "asked_clauses": null,
+   "asked_field": null,
+   "not_tying": [],
+   "ledger_entry": "L00021",
+   "compute_fees_receipt": 1796095620.326,
+   "run_number": 1
+  }
+ ],
+ "first_right_file": {
+  "run_number": 1,
+  "run_id": "run-0022",
+  "receipt": 1796095620.326
+ },
+ "minutes": 1,
+ "restart": false,
+ "seconds": 12.5,
+ "finished": "2026-11-30T22:46:05"
+}

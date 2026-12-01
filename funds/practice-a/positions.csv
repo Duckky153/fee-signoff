@@ -1,0 +1,17 @@
+# Sample data: a made-up fund.
+event_id,position_id,company,date,kind,cost_change,value_change
+E01,POS01,"Callovastead Health, Inc.",2022-07-12,buy,3650000.00,
+E02,POS02,"Selvisthorn Logistics, Inc.",2023-02-19,buy,3700000.00,
+E03,POS03,"Meridellow Data, Inc.",2023-04-06,buy,800000.00,
+E04,POS04,"Lumboley Energy, Inc.",2023-07-11,buy,2650000.00,
+E05,POS05,"Wendastry Robotics, Inc.",2024-01-26,buy,1600000.00,
+E06,POS06,"Corvoley Bio, Inc.",2024-04-21,buy,2350000.00,
+E07,POS07,"Elvamere Robotics, Inc.",2024-06-10,buy,600000.00,
+E08,POS08,"Ulvamere Payments, Inc.",2025-04-09,buy,1650000.00,
+E09,POS09,"Cawdellow Labs, Inc.",2025-04-16,buy,2100000.00,
+E10,POS02,"Selvisthorn Logistics, Inc.",2025-10-07,sale,-3700000.00,
+E11,POS10,"Veskinford Materials, Inc.",2025-10-22,buy,2900000.00,
+E12,POS05,"Wendastry Robotics, Inc.",2026-03-06,buy,900000.00,
+E13,POS07,"Elvamere Robotics, Inc.",2026-06-03,write_off,-600000.00,
+E14,POS03,"Meridellow Data, Inc.",2026-06-13,write_down,0.00,-400000.00
+E15,POS06,"Corvoley Bio, Inc.",2026-06-22,partial_sale,-1762500.00,

@@ -1,0 +1,14 @@
+# Sample data: a made-up fund.
+partner_id,name,kind,commitment,close_number,close_date,side_letter_id
+P01,"Ambristhorn GP, LLC",gp,1250000.00,1,2022-07-26,
+P02,Jorvinford Foundation,fee,4000000.00,1,2022-07-26,
+P03,"Bernanbeck Holdings, LLC",fee,5750000.00,1,2022-07-26,
+P04,"Fennastry Partners Fund of Funds, L.P.",fee,8750000.00,1,2022-07-26,
+P05,Dunmenholt Endowment Trust,fee,5000000.00,1,2022-07-26,
+P06,"Merresby Family Office, LLC",fee,2250000.00,1,2022-07-26,
+P07,Halmellow Charitable Trust,fee,8000000.00,1,2022-07-26,
+P08,Veskisthorn Charitable Trust,fee,5250000.00,1,2022-07-26,
+P09,Paskaridge Family Trust,fee,14000000.00,1,2022-07-26,
+P10,"Jorvancroft Fund of Funds II, L.P.",fee,10250000.00,1,2022-07-26,
+P11,"Dunmasgarth Holdings, LLC",fee,7000000.00,1,2022-07-26,side-letter-1
+P12,"Norvanbeck Family Office, LLC",fee,9000000.00,2,2023-03-20,

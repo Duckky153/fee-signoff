@@ -1,0 +1,44 @@
+# Changes
+
+## After the test fund's run
+
+None of these moves a number, so none opened the second test fund. Each change to a locked file is logged in `lock.json` under `changed_after_run`, with its fingerprint before and after.
+
+1. `harness/export.py`: the quoted words highlighted in a row's clause are listed in sorted order. Two builds of the page data had listed them in a different order.
+2. `harness/export.py` and `harness/publish_record.py`: the folder paths in `runs/fresh-1/published.json` are written and read relative to the repo, so the page data rebuilds the same in any copy and holds no local path.
+3. `harness/export.py`: the page data keeps only the summary fields the page shows.
+4. `harness/export.py`: `export --check` builds in memory and compares without writing (a final AI review showed a check that rewrites before it compares can pass on a second try); each cited clause's words start on their own line.
+5. The private word list gained allowances by file: the posting's title in the README, machine fields in transcripts, and the model names in the summary file. Only its fingerprint is in `lock.json`.
+6. Tests (not locked): `tests/publish_scan.py` leaves published transcripts as recorded, checks the sample funds another way and honours the allow-list for prose words; `tests/test_names.py` skips the missing-term copy (the same fund with one sentence removed); `tests/test_order_words.py` and `tests/test_readme_numbers.py` were added.
+7. The page (not locked): Claude's reply keeps its line breaks; a long tool result wraps on a phone; each cited clause's words start on their own line in an open row; the practice view's headline names the practice fund; and the link-preview image `site/og.png` was added.
+8. `harness/lock.py` (not itself locked): `verify` accepts a logged change's new fingerprint, skips the private list in a public copy, and gained the `log` command used for the entries above.
+
+**Known limits, found after the run and not changed:**
+- `timeline.json` cut each run's start time to the whole second, so its seconds read about one second short (12.5 against about 13.3 for the first right file). The minute is unaffected.
+- The run time limits are checked whenever the command line prints, not on a timer, so a silent stall would run until its next output.
+
+## Before the lock
+
+1. **The rules, after a fresh AI read before sealing** (3 blockers, 10 majors). The fund check gained checks for:
+   - a term stated twice;
+   - values written outside the term's sentence;
+   - duplicate booked lines;
+   - the planted line's label and amounts;
+   - the agreement's date;
+   - stray files;
+   - addresses.
+
+   Key words now pin the catch-up's "without interest" and "quarter", and the side letter's "each". The missing-term copy carries its own fund id and lists every term its removed sentence stated. The sealing script reads names with commas correctly, never passes an error message or a path to the writer, and never passes the separate check's amounts in a fix round.
+2. **The separate check** was written once, from `check/RULES.md` alone, and was not changed afterwards. Four sentences of `check/RULES.md` were made clearer after it was written: a worked case's starting point, the scored quarters' kinds, an example's figures, and the first quarter never being checked. Two file-format fields were also documented: `total_commitments` in `fund.json` and `fields` in a missing-term copy's truth file; the separate check reads neither.
+3. **The skill, on practice funds only** (`.claude/skills/fee-signoff/CHANGELOG.md`):
+   - Version 2 quotes the whole sentence and allows one fix of a refused quote.
+   - Version 3 gives one reply at the end, the tie count first, and leaves the decision to the CFO.
+   - A wording-only change then removed a word the public list forbids.
+4. **The calculator:** a quote refusal now names every failing field at once, so one corrected call can fix them all. Found when practice fund B's side-letter quote was refused on the first call in three of three runs.
+5. **The file and the page**, after a fresh AI design review and a fresh AI wording read:
+   - Aspekta self-hosted, and darker green for small text;
+   - phone rows that open, and keyboard access to rows;
+   - a square sheet, and the mint input row inside the table;
+   - totals with the sign in front, and "charged" in place of "paid";
+   - the Notes and In short sections shortened (In short still runs to 67 words in the final close quarter's file, against 60);
+   - "Test fund" and "final close" in place of builder words.

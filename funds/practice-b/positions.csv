@@ -1,0 +1,20 @@
+# Sample data: a made-up fund.
+event_id,position_id,company,date,kind,cost_change,value_change
+E001,C01,"Holvinford Payments, Inc.",2023-01-11,buy,6950000.00,
+E002,C02,"Ravelancroft Software, Inc.",2023-05-02,buy,5250000.00,
+E003,C03,"Raskinford Bio, Inc.",2023-06-05,buy,6700000.00,
+E004,C04,"Garravale Data, Inc.",2023-08-30,buy,4550000.00,
+E005,C05,"Zennimont Labs, Inc.",2024-01-23,buy,3450000.00,
+E006,C06,"Meskanbeck Energy, Inc.",2024-03-02,buy,2700000.00,
+E007,C06,"Meskanbeck Energy, Inc.",2024-04-15,write_down,0.00,-500000.00
+E008,C07,"Tambasgarth Materials, Inc.",2024-05-20,buy,5950000.00,
+E009,C08,"Bernavale Bio, Inc.",2024-08-21,buy,3650000.00,
+E010,C09,"Kesticombe Logistics, Inc.",2024-10-12,buy,5550000.00,
+E011,C10,"Veskeldry Labs, Inc.",2024-10-18,buy,1700000.00,
+E012,C11,"Elvicombe Logistics, Inc.",2024-12-03,buy,4950000.00,
+E013,C12,"Queninford Software, Inc.",2025-01-15,buy,4300000.00,
+E014,C11,"Elvicombe Logistics, Inc.",2025-05-19,partial_sale,-1950000.00,
+E015,C01,"Holvinford Payments, Inc.",2025-05-26,buy,2250000.00,
+E016,C13,"Brackoley Health, Inc.",2025-06-16,buy,2550000.00,
+E017,C04,"Garravale Data, Inc.",2026-04-20,write_off,-4550000.00,
+E018,C12,"Queninford Software, Inc.",2026-04-26,sale,-4300000.00,

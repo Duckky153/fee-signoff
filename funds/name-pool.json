@@ -1,0 +1,669 @@
+{
+ "note": "Made-up names, each searched on the public web on 2026-11-30 and found clear (the search log is kept privately).",
+ "funds": [
+  {
+   "root": "Tambicombe",
+   "fund": "Tambicombe Ventures Fund I, L.P.",
+   "gp_partner": "Tambicombe GP, LLC",
+   "manager": "Tambicombe Management, LLC"
+  },
+  {
+   "root": "Ambristhorn",
+   "fund": "Ambristhorn Ventures Fund I, L.P.",
+   "gp_partner": "Ambristhorn GP, LLC",
+   "manager": "Ambristhorn Management, LLC"
+  },
+  {
+   "root": "Orvoley",
+   "fund": "Orvoley Ventures Fund I, L.P.",
+   "gp_partner": "Orvoley GP, LLC",
+   "manager": "Orvoley Management, LLC"
+  },
+  {
+   "root": "Halmenholt",
+   "fund": "Halmenholt Ventures Fund I, L.P.",
+   "gp_partner": "Halmenholt GP, LLC",
+   "manager": "Halmenholt Management, LLC"
+  },
+  {
+   "root": "Neskasgarth",
+   "fund": "Neskasgarth Ventures Fund I, L.P.",
+   "gp_partner": "Neskasgarth GP, LLC",
+   "manager": "Neskasgarth Management, LLC"
+  },
+  {
+   "root": "Yarvowyn",
+   "fund": "Yarvowyn Ventures Fund I, L.P.",
+   "gp_partner": "Yarvowyn GP, LLC",
+   "manager": "Yarvowyn Management, LLC"
+  },
+  {
+   "root": "Paskicombe",
+   "fund": "Paskicombe Ventures Fund I, L.P.",
+   "gp_partner": "Paskicombe GP, LLC",
+   "manager": "Paskicombe Management, LLC"
+  },
+  {
+   "root": "Neskastry",
+   "fund": "Neskastry Ventures Fund I, L.P.",
+   "gp_partner": "Neskastry GP, LLC",
+   "manager": "Neskastry Management, LLC"
+  },
+  {
+   "root": "Holvorly",
+   "fund": "Holvorly Ventures Fund I, L.P.",
+   "gp_partner": "Holvorly GP, LLC",
+   "manager": "Holvorly Management, LLC"
+  },
+  {
+   "root": "Ambrinford",
+   "fund": "Ambrinford Ventures Fund I, L.P.",
+   "gp_partner": "Ambrinford GP, LLC",
+   "manager": "Ambrinford Management, LLC"
+  }
+ ],
+ "investors": [
+  {
+   "root": "Fennesby",
+   "name": "Fennesby Family Office, LLC"
+  },
+  {
+   "root": "Sorvewick",
+   "name": "Sorvewick Foundation"
+  },
+  {
+   "root": "Calloveldry",
+   "name": "Calloveldry Fund of Funds II, L.P."
+  },
+  {
+   "root": "Neskellow",
+   "name": "Neskellow Endowment Trust"
+  },
+  {
+   "root": "Jorvastry",
+   "name": "Jorvastry Holdings, LLC"
+  },
+  {
+   "root": "Brackesby",
+   "name": "Brackesby Charitable Trust"
+  },
+  {
+   "root": "Merrastead",
+   "name": "Merrastead Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Norvisthorn",
+   "name": "Norvisthorn Family Trust"
+  },
+  {
+   "root": "Tarrasgarth",
+   "name": "Tarrasgarth Family Office, LLC"
+  },
+  {
+   "root": "Ferristhorn",
+   "name": "Ferristhorn Foundation"
+  },
+  {
+   "root": "Brevorly",
+   "name": "Brevorly Fund of Funds II, L.P."
+  },
+  {
+   "root": "Neskanbeck",
+   "name": "Neskanbeck Endowment Trust"
+  },
+  {
+   "root": "Bernanbeck",
+   "name": "Bernanbeck Holdings, LLC"
+  },
+  {
+   "root": "Veskisthorn",
+   "name": "Veskisthorn Charitable Trust"
+  },
+  {
+   "root": "Varnimont",
+   "name": "Varnimont Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Wendenholt",
+   "name": "Wendenholt Family Trust"
+  },
+  {
+   "root": "Norvanbeck",
+   "name": "Norvanbeck Family Office, LLC"
+  },
+  {
+   "root": "Jorvinford",
+   "name": "Jorvinford Foundation"
+  },
+  {
+   "root": "Jorvancroft",
+   "name": "Jorvancroft Fund of Funds II, L.P."
+  },
+  {
+   "root": "Dunmenholt",
+   "name": "Dunmenholt Endowment Trust"
+  },
+  {
+   "root": "Dunmasgarth",
+   "name": "Dunmasgarth Holdings, LLC"
+  },
+  {
+   "root": "Halmellow",
+   "name": "Halmellow Charitable Trust"
+  },
+  {
+   "root": "Fennastry",
+   "name": "Fennastry Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Paskaridge",
+   "name": "Paskaridge Family Trust"
+  },
+  {
+   "root": "Merresby",
+   "name": "Merresby Family Office, LLC"
+  },
+  {
+   "root": "Kestastead",
+   "name": "Kestastead Foundation"
+  },
+  {
+   "root": "Yarvimont",
+   "name": "Yarvimont Fund of Funds II, L.P."
+  },
+  {
+   "root": "Kelvancroft",
+   "name": "Kelvancroft Endowment Trust"
+  },
+  {
+   "root": "Varnesby",
+   "name": "Varnesby Holdings, LLC"
+  },
+  {
+   "root": "Holvasgarth",
+   "name": "Holvasgarth Charitable Trust"
+  },
+  {
+   "root": "Fennavale",
+   "name": "Fennavale Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Sorvasgarth",
+   "name": "Sorvasgarth Family Trust"
+  },
+  {
+   "root": "Clovesby",
+   "name": "Clovesby Family Office, LLC"
+  },
+  {
+   "root": "Meridisthorn",
+   "name": "Meridisthorn Foundation"
+  },
+  {
+   "root": "Sorvowyn",
+   "name": "Sorvowyn Fund of Funds II, L.P."
+  },
+  {
+   "root": "Raskewick",
+   "name": "Raskewick Endowment Trust"
+  },
+  {
+   "root": "Norvellow",
+   "name": "Norvellow Holdings, LLC"
+  },
+  {
+   "root": "Ivelasgarth",
+   "name": "Ivelasgarth Charitable Trust"
+  },
+  {
+   "root": "Kestastry",
+   "name": "Kestastry Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Pellesby",
+   "name": "Pellesby Family Trust"
+  },
+  {
+   "root": "Halmowyn",
+   "name": "Halmowyn Family Office, LLC"
+  },
+  {
+   "root": "Ivelamere",
+   "name": "Ivelamere Foundation"
+  },
+  {
+   "root": "Jorvellow",
+   "name": "Jorvellow Fund of Funds II, L.P."
+  },
+  {
+   "root": "Yarvinford",
+   "name": "Yarvinford Endowment Trust"
+  },
+  {
+   "root": "Tarrastead",
+   "name": "Tarrastead Holdings, LLC"
+  },
+  {
+   "root": "Raskorly",
+   "name": "Raskorly Charitable Trust"
+  },
+  {
+   "root": "Zennowyn",
+   "name": "Zennowyn Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Cawdeldry",
+   "name": "Cawdeldry Family Trust"
+  },
+  {
+   "root": "Marvancroft",
+   "name": "Marvancroft Family Office, LLC"
+  },
+  {
+   "root": "Selvimont",
+   "name": "Selvimont Foundation"
+  },
+  {
+   "root": "Orvanbeck",
+   "name": "Orvanbeck Fund of Funds II, L.P."
+  },
+  {
+   "root": "Tambastead",
+   "name": "Tambastead Endowment Trust"
+  },
+  {
+   "root": "Norvastead",
+   "name": "Norvastead Holdings, LLC"
+  },
+  {
+   "root": "Meridesby",
+   "name": "Meridesby Charitable Trust"
+  },
+  {
+   "root": "Tambowyn",
+   "name": "Tambowyn Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Callovoley",
+   "name": "Callovoley Family Trust"
+  },
+  {
+   "root": "Corvisthorn",
+   "name": "Corvisthorn Family Office, LLC"
+  },
+  {
+   "root": "Ambranbeck",
+   "name": "Ambranbeck Foundation"
+  },
+  {
+   "root": "Zennesby",
+   "name": "Zennesby Fund of Funds II, L.P."
+  },
+  {
+   "root": "Meridimont",
+   "name": "Meridimont Endowment Trust"
+  },
+  {
+   "root": "Tarristhorn",
+   "name": "Tarristhorn Holdings, LLC"
+  },
+  {
+   "root": "Halmimont",
+   "name": "Halmimont Charitable Trust"
+  },
+  {
+   "root": "Lorroley",
+   "name": "Lorroley Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Selvowyn",
+   "name": "Selvowyn Family Trust"
+  },
+  {
+   "root": "Ravelastead",
+   "name": "Ravelastead Family Office, LLC"
+  },
+  {
+   "root": "Elvewick",
+   "name": "Elvewick Foundation"
+  },
+  {
+   "root": "Orvorly",
+   "name": "Orvorly Fund of Funds II, L.P."
+  },
+  {
+   "root": "Yarvavale",
+   "name": "Yarvavale Endowment Trust"
+  },
+  {
+   "root": "Varnewick",
+   "name": "Varnewick Holdings, LLC"
+  },
+  {
+   "root": "Caskavale",
+   "name": "Caskavale Charitable Trust"
+  },
+  {
+   "root": "Callovaridge",
+   "name": "Callovaridge Partners Fund of Funds, L.P."
+  },
+  {
+   "root": "Fennancroft",
+   "name": "Fennancroft Family Trust"
+  },
+  {
+   "root": "Garrancroft",
+   "name": "Garrancroft Family Office, LLC"
+  },
+  {
+   "root": "Varnastry",
+   "name": "Varnastry Foundation"
+  },
+  {
+   "root": "Ferrellow",
+   "name": "Ferrellow Fund of Funds II, L.P."
+  }
+ ],
+ "companies": [
+  {
+   "root": "Elvamere",
+   "name": "Elvamere Robotics, Inc."
+  },
+  {
+   "root": "Callovastead",
+   "name": "Callovastead Health, Inc."
+  },
+  {
+   "root": "Cawdellow",
+   "name": "Cawdellow Labs, Inc."
+  },
+  {
+   "root": "Ambreldry",
+   "name": "Ambreldry Software, Inc."
+  },
+  {
+   "root": "Corvoley",
+   "name": "Corvoley Bio, Inc."
+  },
+  {
+   "root": "Selvisthorn",
+   "name": "Selvisthorn Logistics, Inc."
+  },
+  {
+   "root": "Lumboley",
+   "name": "Lumboley Energy, Inc."
+  },
+  {
+   "root": "Meridellow",
+   "name": "Meridellow Data, Inc."
+  },
+  {
+   "root": "Ulvamere",
+   "name": "Ulvamere Payments, Inc."
+  },
+  {
+   "root": "Veskinford",
+   "name": "Veskinford Materials, Inc."
+  },
+  {
+   "root": "Wendastry",
+   "name": "Wendastry Robotics, Inc."
+  },
+  {
+   "root": "Zennisthorn",
+   "name": "Zennisthorn Health, Inc."
+  },
+  {
+   "root": "Veskeldry",
+   "name": "Veskeldry Labs, Inc."
+  },
+  {
+   "root": "Queninford",
+   "name": "Queninford Software, Inc."
+  },
+  {
+   "root": "Raskinford",
+   "name": "Raskinford Bio, Inc."
+  },
+  {
+   "root": "Kesticombe",
+   "name": "Kesticombe Logistics, Inc."
+  },
+  {
+   "root": "Meskanbeck",
+   "name": "Meskanbeck Energy, Inc."
+  },
+  {
+   "root": "Garravale",
+   "name": "Garravale Data, Inc."
+  },
+  {
+   "root": "Holvinford",
+   "name": "Holvinford Payments, Inc."
+  },
+  {
+   "root": "Tambasgarth",
+   "name": "Tambasgarth Materials, Inc."
+  },
+  {
+   "root": "Lumbasgarth",
+   "name": "Lumbasgarth Robotics, Inc."
+  },
+  {
+   "root": "Brackoley",
+   "name": "Brackoley Health, Inc."
+  },
+  {
+   "root": "Zennimont",
+   "name": "Zennimont Labs, Inc."
+  },
+  {
+   "root": "Ravelancroft",
+   "name": "Ravelancroft Software, Inc."
+  },
+  {
+   "root": "Bernavale",
+   "name": "Bernavale Bio, Inc."
+  },
+  {
+   "root": "Elvicombe",
+   "name": "Elvicombe Logistics, Inc."
+  },
+  {
+   "root": "Lorranbeck",
+   "name": "Lorranbeck Energy, Inc."
+  },
+  {
+   "root": "Daskavale",
+   "name": "Daskavale Data, Inc."
+  },
+  {
+   "root": "Wendorly",
+   "name": "Wendorly Payments, Inc."
+  },
+  {
+   "root": "Veskellow",
+   "name": "Veskellow Materials, Inc."
+  },
+  {
+   "root": "Kelvewick",
+   "name": "Kelvewick Robotics, Inc."
+  },
+  {
+   "root": "Brevastead",
+   "name": "Brevastead Health, Inc."
+  },
+  {
+   "root": "Quenanbeck",
+   "name": "Quenanbeck Labs, Inc."
+  },
+  {
+   "root": "Ravelinford",
+   "name": "Ravelinford Software, Inc."
+  },
+  {
+   "root": "Selvanbeck",
+   "name": "Selvanbeck Bio, Inc."
+  },
+  {
+   "root": "Caskancroft",
+   "name": "Caskancroft Logistics, Inc."
+  },
+  {
+   "root": "Ravelamere",
+   "name": "Ravelamere Energy, Inc."
+  },
+  {
+   "root": "Ferrancroft",
+   "name": "Ferrancroft Data, Inc."
+  },
+  {
+   "root": "Meskesby",
+   "name": "Meskesby Payments, Inc."
+  },
+  {
+   "root": "Weskewick",
+   "name": "Weskewick Materials, Inc."
+  },
+  {
+   "root": "Haskenholt",
+   "name": "Haskenholt Robotics, Inc."
+  },
+  {
+   "root": "Weskasgarth",
+   "name": "Weskasgarth Health, Inc."
+  },
+  {
+   "root": "Marvastry",
+   "name": "Marvastry Labs, Inc."
+  },
+  {
+   "root": "Daskamere",
+   "name": "Daskamere Software, Inc."
+  },
+  {
+   "root": "Garraridge",
+   "name": "Garraridge Bio, Inc."
+  },
+  {
+   "root": "Ulveldry",
+   "name": "Ulveldry Logistics, Inc."
+  },
+  {
+   "root": "Paskastead",
+   "name": "Paskastead Energy, Inc."
+  },
+  {
+   "root": "Ferravale",
+   "name": "Ferravale Data, Inc."
+  },
+  {
+   "root": "Brevancroft",
+   "name": "Brevancroft Payments, Inc."
+  },
+  {
+   "root": "Bernowyn",
+   "name": "Bernowyn Materials, Inc."
+  },
+  {
+   "root": "Teskowyn",
+   "name": "Teskowyn Robotics, Inc."
+  },
+  {
+   "root": "Tarrewick",
+   "name": "Tarrewick Health, Inc."
+  },
+  {
+   "root": "Ivelellow",
+   "name": "Ivelellow Labs, Inc."
+  },
+  {
+   "root": "Meskastry",
+   "name": "Meskastry Software, Inc."
+  },
+  {
+   "root": "Merrinford",
+   "name": "Merrinford Bio, Inc."
+  },
+  {
+   "root": "Brackorly",
+   "name": "Brackorly Logistics, Inc."
+  },
+  {
+   "root": "Lumbowyn",
+   "name": "Lumbowyn Energy, Inc."
+  },
+  {
+   "root": "Marvavale",
+   "name": "Marvavale Data, Inc."
+  },
+  {
+   "root": "Holvaridge",
+   "name": "Holvaridge Payments, Inc."
+  },
+  {
+   "root": "Frelewick",
+   "name": "Frelewick Materials, Inc."
+  },
+  {
+   "root": "Teskamere",
+   "name": "Teskamere Robotics, Inc."
+  },
+  {
+   "root": "Lorrenholt",
+   "name": "Lorrenholt Health, Inc."
+  },
+  {
+   "root": "Ulvewick",
+   "name": "Ulvewick Labs, Inc."
+  },
+  {
+   "root": "Kestorly",
+   "name": "Kestorly Software, Inc."
+  },
+  {
+   "root": "Wendeldry",
+   "name": "Wendeldry Bio, Inc."
+  },
+  {
+   "root": "Quenenholt",
+   "name": "Quenenholt Logistics, Inc."
+  },
+  {
+   "root": "Brevaridge",
+   "name": "Brevaridge Energy, Inc."
+  },
+  {
+   "root": "Kelvorly",
+   "name": "Kelvorly Data, Inc."
+  },
+  {
+   "root": "Daskimont",
+   "name": "Daskimont Payments, Inc."
+  },
+  {
+   "root": "Bernimont",
+   "name": "Bernimont Materials, Inc."
+  },
+  {
+   "root": "Orvavale",
+   "name": "Orvavale Robotics, Inc."
+  },
+  {
+   "root": "Kelvicombe",
+   "name": "Kelvicombe Health, Inc."
+  },
+  {
+   "root": "Dunmamere",
+   "name": "Dunmamere Labs, Inc."
+  },
+  {
+   "root": "Quenaridge",
+   "name": "Quenaridge Software, Inc."
+  },
+  {
+   "root": "Ulvicombe",
+   "name": "Ulvicombe Bio, Inc."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "fund_id": "practice-b",
+ "terms": {
+  "first_close_date": {
+   "value": "2022-07-26",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.1"
+   ],
+   "sentence": "The Initial Closing of the Partnership took place on 26 July 2022."
+  },
+  "fee_start": {
+   "value": "first_close",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.2"
+   ],
+   "sentence": "The Management Fee begins at the Initial Closing, and the first Fee Quarter runs from the Initial Closing Date through the last day of the Calendar Quarter in which that date falls."
+  },
+  "investment_period": {
+   "value": {
+    "years_after_first_close": 4
+   },
+   "doc_id": "agreement",
+   "clauses": [
+    "6.3"
+   ],
+   "sentence": "The Investment Period is the period from the Initial Closing Date through the day preceding the 4th anniversary of the Initial Closing Date, counting both of those days."
+  },
+  "rate_in_period": {
+   "value": "2.50",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.4(a)"
+   ],
+   "sentence": "During the Investment Period, each Fee Partner pays a yearly Management Fee of two and one-half percent (2.50%) of its Commitment."
+  },
+  "base_in_period": {
+   "value": "commitment",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.4(a)"
+   ],
+   "sentence": "During the Investment Period, each Fee Partner pays a yearly Management Fee of two and one-half percent (2.50%) of its Commitment."
+  },
+  "rate_after_period": {
+   "value": "1.00",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.4(b)"
+   ],
+   "sentence": "After the Investment Period, each Fee Partner pays a yearly Management Fee of 1.00 percent of its share of Held Cost."
+  },
+  "base_after_period": {
+   "value": "share_of_held_cost",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.4(b)"
+   ],
+   "sentence": "After the Investment Period, each Fee Partner pays a yearly Management Fee of 1.00 percent of its share of Held Cost."
+  },
+  "held_cost_share": {
+   "value": "commitment_over_all_commitments_gp_included",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.5"
+   ],
+   "sentence": "A Fee Partner's share of Held Cost is its Commitment divided by the total Commitments of all Partners, including the General Partner."
+  },
+  "held_cost_measured": {
+   "value": "end_of_previous_quarter",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.6(a)"
+   ],
+   "sentence": "The Held Cost used for any Fee Quarter is the Held Cost at the end of the Calendar Quarter preceding that Fee Quarter."
+  },
+  "held_cost_moves": {
+   "value": "sales_writeoffs_purchases_only",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.6(b)"
+   ],
+   "sentence": "Held Cost changes only through a sale, which lowers it by the recorded cost of the part sold, a write-off, which lowers it by the remaining cost of that investment, and a purchase, which raises it by its cost."
+  },
+  "full_quarter": {
+   "value": "one_quarter_of_yearly",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.7(a)"
+   ],
+   "sentence": "For each full Fee Quarter, a Fee Partner owes one-fourth of its yearly fee."
+  },
+  "part_quarter": {
+   "value": "days_over_days_in_quarter_both_ends_counted",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.7(b)"
+   ],
+   "sentence": "For a part of a Calendar Quarter, the fee is the full-quarter amount multiplied by the number of days in that part and divided by the number of days in that Calendar Quarter, counting the first and last day of the part."
+  },
+  "billing": {
+   "value": "quarterly_in_advance_first_day",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.8"
+   ],
+   "sentence": "Each Fee Partner pays the Management Fee for each Fee Quarter to the Manager in advance on the first day of that Fee Quarter."
+  },
+  "rounding": {
+   "value": "exact_then_half_up_to_cent_once_per_partner_quarter",
+   "doc_id": "agreement",
+   "clauses": [
+    "6.7(d)"
+   ],
+   "sentence": "Each Fee Partner's fee for a Fee Quarter is worked out exactly and then rounded once to the nearest cent, half a cent up."
+  },
+  "fee_free": {
+   "value": [
+    "P01"
+   ],
+   "doc_id": "agreement",
+   "clauses": [
+    "6.4(c)"
+   ],
+   "sentence": "The General Partner pays no Management Fee."
+  },
+  "side_letters": {
+   "value": [
+    {
+     "partner_id": "P11",
+     "cut_points": "0.35",
+     "applies": "both_periods_and_catch_up"
+    }
+   ],
+   "doc_id": "side-letter-1",
+   "clauses": [
+    "1"
+   ],
+   "sentence": "Each yearly rate of Management Fee payable by Dunmasgarth Holdings, LLC under Clause 6.4 of the Agreement is reduced by thirty-five basis points (0.35 percentage point)."
+  },
+  "later_close": {
+   "value": {
+    "pays_back_to": "first_close",
+    "through": "admission_quarter",
+    "interest": "none"
+   },
+   "doc_id": "agreement",
+   "clauses": [
+    "6.9"
+   ],
+   "sentence": "A Fee Partner admitted after the Initial Closing pays, on the day it is admitted and without interest, every Management Fee it would have paid from the Initial Closing Date through the end of the Calendar Quarter in which it is admitted, as if it had been admitted at the Initial Closing."
+  }
+ },
+ "planted": [
+  {
+   "quarter": "2023-Q1",
+   "partner_id": "P11",
+   "entry_id": "F0030",
+   "kind": "side_letter_cut_not_applied",
+   "true_amount": "37625.00",
+   "booked_amount": "43750.00",
+   "why": "The side-letter investor's 2023-Q1 line was charged at the rate without its cut."
+  }
+ ],
+ "removed": null,
+ "seed": 709182
+}

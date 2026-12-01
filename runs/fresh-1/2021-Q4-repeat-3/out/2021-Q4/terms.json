@@ -1,0 +1,152 @@
+{
+ "first_close_date": {
+  "value": "2021-08-17",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.1"
+  },
+  "quote": "The first closing of the Fund occurred on August 17, 2021."
+ },
+ "fee_start": {
+  "value": "first_close",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.3"
+  },
+  "quote": "The fee begins at the first closing."
+ },
+ "investment_period": {
+  "value": {
+   "years_after_first_close": 5
+  },
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.2"
+  },
+  "quote": "The investment period runs from the first closing through the day before its fifth anniversary."
+ },
+ "rate_in_period": {
+  "value": "2.25",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.4"
+  },
+  "quote": "Each fee partner owes a yearly rate of 2.25% on its commitment during the investment period."
+ },
+ "base_in_period": {
+  "value": "commitment",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.5"
+  },
+  "quote": "The fee base during the investment period is each fee partner’s commitment."
+ },
+ "rate_after_period": {
+  "value": "1.75",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.6"
+  },
+  "quote": "After the investment period, each fee partner owes a yearly rate of 1.75% on its share of held cost."
+ },
+ "base_after_period": {
+  "value": "share_of_held_cost",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.7"
+  },
+  "quote": "After the investment period, the fee base is each fee partner’s share of held cost."
+ },
+ "held_cost_share": {
+  "value": "commitment_over_all_commitments_gp_included",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.8"
+  },
+  "quote": "Each partner’s share is its commitment divided by total commitments of all partners, with the GP partner included."
+ },
+ "held_cost_measured": {
+  "value": "end_of_previous_quarter",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.9"
+  },
+  "quote": "Held cost is measured at the end of the previous quarter."
+ },
+ "held_cost_moves": {
+  "value": "sales_writeoffs_purchases_only",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.10"
+  },
+  "quote": "Only a sale at recorded cost, a write-off of remaining cost, or a purchase at its cost changes held cost."
+ },
+ "full_quarter": {
+  "value": "one_quarter_of_yearly",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.11"
+  },
+  "quote": "A full quarter’s fee is one quarter of the yearly amount."
+ },
+ "part_quarter": {
+  "value": "days_over_days_in_quarter_both_ends_counted",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.12"
+  },
+  "quote": "For a part quarter, multiply the full-quarter fee by the days in the part, counting the first and last day, over the days in that calendar quarter."
+ },
+ "billing": {
+  "value": "quarterly_in_advance_first_day",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.13"
+  },
+  "quote": "Fees are charged in advance on the first day of each fee quarter."
+ },
+ "rounding": {
+  "value": "exact_then_half_up_to_cent_once_per_partner_quarter",
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.14"
+  },
+  "quote": "Amounts are worked out exactly, added by partner for the quarter, and rounded once to the nearest cent, with half a cent up."
+ },
+ "fee_free": {
+  "value": [
+   "P01"
+  ],
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.15"
+  },
+  "quote": "The general partner pays no fee, and its commitment remains part of total commitments."
+ },
+ "side_letters": {
+  "value": [
+   {
+    "partner_id": "P02",
+    "cut_points": "0.15",
+    "applies": "both_periods_and_catch_up"
+   }
+  ],
+  "source": {
+   "doc_id": "side-letter-1",
+   "clause": "1"
+  },
+  "quote": "The yearly rates for Yarvimont Fund of Funds II, L.P. are each reduced by 0.15 percentage point, during and after the investment period and in its catch-up."
+ },
+ "later_close": {
+  "value": {
+   "pays_back_to": "first_close",
+   "through": "admission_quarter",
+   "interest": "none"
+  },
+  "source": {
+   "doc_id": "agreement",
+   "clause": "8.16"
+  },
+  "quote": "A fee partner admitted after the first closing pays on admission, without interest, the fees for every quarter through its admission quarter as if admitted at the first closing."
+ }
+}
