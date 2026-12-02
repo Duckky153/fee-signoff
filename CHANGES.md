@@ -29,6 +29,15 @@ None of these moves a number, so none opened the second test fund. Each change t
       - in the file, at display only: 14px text, a quiet commitments row, a strong tint on the line that does not tie, and a narrow clause column.
 
     No number changed.
+11. Less crowded, after a fresh AI reader's density review (2026-12-02):
+    - The page (not locked) now shows one headline, one sentence and one main view: the file's fee table.
+    - On the page the file shows three columns (Investor, Fee, Booked) and six investors at a time, with the rest one click away. Rows are 40 px or taller and the table text is 16 px.
+    - The rest of the file (terms, notes) opens as written from "Open the whole sign-off file".
+    - The separate check, the draft note and the links sit below the first screen, with 64 px above the file and 112 px between sections.
+    - The final close quarter leads with the line the skill flagged.
+    - `harness/summary_sentences.json` has a shorter intro, and `runs/fresh-1/summary.json` was rebuilt from it.
+    - The practice view no longer shows its note.
+    - No number changed.
 
 **Known limits, found after the run and not changed:**
 - `timeline.json` cut each run's start time to the whole second, so its seconds read about one second short (12.5 against about 13.3 for the first right file). The minute is unaffected.

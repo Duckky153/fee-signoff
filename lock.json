@@ -168,6 +168,15 @@
    "what": "the run steps in plain words: Read the agreement and the side letter; Read the books; Code, not the AI, worked out the fees; Saved the file and the note",
    "why": "readability review 2026-12-01 by a fresh reader; no number moves",
    "moves_a_number": false
+  },
+  {
+   "file": "harness/summary_sentences.json",
+   "before": "2ff061b16589e0a71cd6908fd6063da609b15cb6e0c0f6eae6971395cd4cc4b3",
+   "after": "1baa7689fa34816a64543b6d9a7c6dd33d1ef05a79a4d1e2430bb931a54052da",
+   "when": "2026-12-02T09:15:20",
+   "what": "the page's one sentence under the headline: a shorter intro",
+   "why": "less-crowded pass 2026-12-02: at most one plain sentence under the headline; no number moves",
+   "moves_a_number": false
   }
  ]
 }

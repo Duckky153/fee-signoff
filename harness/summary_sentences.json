@@ -1,6 +1,6 @@
 {
   "note": "Every sentence the page, the README and the form say about a result (plan section 11). Blanks are filled only from check.json and timeline.json by harness/summaries.py.",
-  "intro": "A Claude skill that works out each investor's management fee from the fund's agreement and books, checks it against the fee booked, and drafts the CFO's note to the fund's accountants.",
+  "intro": "A Claude skill that checks every investor's management fee against the fund's agreement and books.",
   "result": {
     "A": "On a test fund it had never seen, all [B] fees were right to the cent on the first run[restart]. The right file came [N] minutes after its prepared books were loaded.",
     "B": "Test fund[restart]: run 1 got all [B] fees right to the cent but not which lines tie to the books; run [K], unchanged, got both.",

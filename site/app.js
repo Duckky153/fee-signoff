@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var page = null;
-  var state = { view: 'run', run: 'main', row: null, replyOpen: false };
+  var state = { view: 'run', run: 'main', row: null, replyOpen: false, allRows: false };
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var usd = function (s) { var neg = String(s).charAt(0) === '-'; var p = String(s).replace('-', '').split('.'); return (neg ? '-$' : '$') + Number(p[0]).toLocaleString('en-US') + '.' + p[1]; };
@@ -11,24 +11,35 @@
   function view() { return page.views[state.run] || page.views.main; }
 
   function drawRun() {
-    var v = view();
-    $('qsmall').textContent = 'The CFO asks Claude (books as of ' + String(v.as_of_words).replace(/ /g, '\u00a0') + '):';
-    $('question').textContent = v.question;
-    $('steps').innerHTML = v.steps.map(function (s) { return '<li><span class="srv">' + esc(s.server) + '</span>' + esc(s.text) + '</li>'; }).join('');
-    // only the reply's first line here; the whole reply is in Whole conversation
-    $('reply').innerHTML = '<span class="rk">Claude’s answer:</span> “' + esc(String(v.reply || '').split('\n')[0]) + '”';
-    var sum = page.summary;
-    var rows = state.run === 'main' ? sum.check_rows : null;
-    $('checks').hidden = !rows;
+    var v = view(), sum = page.summary, main = state.run === 'main';
+    // one headline (the result's first sentence) and one plain sentence under it; the rest is in How it was tested
+    var full = state.run === 'second' && v.line ? v.line : state.run === 'practice' ? v.label : sum.result_line;
+    var cut = full.indexOf('. ');
+    $('result').textContent = cut > 0 ? full.slice(0, cut + 1) : full;
+    var line = main ? sum.intro : '';
+    if (state.run === 'second') {
+      // when the skill's file marks the planted line as not tying, the headline leads with that catch
+      var flagged = v.miss_line && v.rows.some(function (x) { return !x.ties && v.miss_line.indexOf(x.name) >= 0; });
+      if (flagged && cut > 0) {
+        $('result').textContent = 'In the final close quarter, the skill flagged the one booked fee set wrong on purpose.';
+        line = full.slice(0, cut + 1).replace(/^In the final close quarter, /, '');
+        line = line.charAt(0).toUpperCase() + line.slice(1);
+      } else { line = cut > 0 ? full.slice(cut + 2) : ''; }
+    }
+    $('resultsub').textContent = line;
+    $('resultsub').hidden = !line;
+    $('crumb').hidden = main;
+    $('crumb').innerHTML = main ? '' : '<a href="#run">Back to ' + esc(page.views.main.quarter_words) + '</a>';
+    // the side card: the separate check, five short lines, as on the company's own check cards
+    var rows = main ? sum.check_rows : null;
+    $('side').hidden = !rows;
     $('checks').innerHTML = rows ? '<div class="lab">' + esc(sum.check_label) + '</div>' + rows.map(function (c) {
       return '<div class="crow' + (c.ok ? '' : ' no') + '"><span class="box" aria-hidden="true"></span>' + esc(c.text) + '</div>';
     }).join('') : '';
-    $('seeq').hidden = !(state.run === 'main' && page.views.second);
-    var links = ['<a href="#conversation">Whole conversation</a>'];
-
-    $('links').innerHTML = links.join('');
+    $('seeq').hidden = !(main && page.views.second);
+    $('links').innerHTML = (v.file ? '<a href="' + esc(v.file) + '" target="_blank" rel="noopener">Open the whole sign-off file</a>' : '') +
+      '<a href="#conversation">Whole conversation</a>';
     var f = $('file');
-    $('openfile').setAttribute('href', v.file || '#');
     if (v.file) {
       $('nofile').hidden = true; f.hidden = false;
       if (f.getAttribute('src') !== v.file) { f.setAttribute('src', v.file); } else { wireFile(); }
@@ -36,29 +47,10 @@
       f.hidden = true; $('nofile').hidden = false;
       $('nofile').textContent = 'No file was written in this run.';
     }
-    // the file comes first in every view; the drafted note or question follows it
-    $('notefirst').hidden = true;
     var question = /question/.test(v.note_name || '');
-    $('notelabel').textContent = 'The CFO’s draft ' + (question ? 'question' : 'note') + ' to the fund’s accountants (saved in outbox/, not sent)';
-    if (v.note) { $('note').hidden = false; $('notetext').textContent = v.note; } else { $('note').hidden = true; }
-    $('filecap').innerHTML = v.file ? '<b>The sign-off file the skill wrote.</b> Open any investor’s row to see the working.<br><span class="key">Fee: what the agreement’s terms give. Booked: what the books show.' +
-      (state.run === 'second' ? '' : '<span class="rd"> Rate and Days: during / after the investment period.</span>') +
-      (v.rows.some(function (x) { return /SL/.test(x.clause); }) ? ' SL\u00a01:\u00a0side\u00a0letter\u00a01.' : '') + '</span>' : '';
-    // the headline is the result's first sentence; the rest, and why there is one fee fewer than partners, sit under it
-    var full = state.run === 'second' && v.line ? v.line : state.run === 'practice' ? v.label : page.summary.result_line;
-    var cut = full.indexOf('. ');
-    $('result').textContent = cut > 0 ? full.slice(0, cut + 1) : full;
-    var fees = v.rows.filter(function (x) { return x.kind === 'fee'; }).length;
-    var gp = v.rows.filter(function (x) { return x.kind === 'gp' && Number(x.fee) === 0; }).length;
-    var why = gp === 1 && fees === v.rows.length - 1 ? 'The fund has ' + v.rows.length + ' partners; the GP pays no fee, so ' + fees + ' fees.' : '';
-    var flagged = state.run === 'second' && v.miss_line && v.rows.some(function (x) { return !x.ties && v.miss_line.indexOf(x.name) >= 0; });
-    var back = state.run === 'main' ? '' : ' <a class="back" href="#run">Back to ' + esc(page.views.main.quarter_words) + '</a>';
-    $('resultsub').innerHTML = esc([cut > 0 ? full.slice(cut + 2) : '', flagged ? 'The skill’s file flags it.' : '', why].filter(Boolean).join(' ')) + back;
-    var head = $('viewhead');
-    if (state.run === 'second' && v.miss_line) {
-      head.hidden = false;
-      head.innerHTML = '<span class="amber">' + esc(v.miss_line) + '</span>';
-    } else { head.hidden = true; }
+    $('notelabel').textContent = 'The CFO\u2019s draft ' + (question ? 'question' : 'note') + ' to the fund\u2019s accountants (saved in outbox/, not sent)';
+    // the practice fund's note is cut: the practice fund is not the test
+    if (v.note && state.run !== 'practice') { $('note').hidden = false; $('notetext').textContent = v.note; } else { $('note').hidden = true; }
   }
 
   function wireFile() {
@@ -80,13 +72,28 @@
         ' tr.miss .tick.no{background:#FFFFFF;box-shadow:0 0 0 1.5px #D97706}' +
         ' table.terms td.clause{width:1%;min-width:4.5em;white-space:normal} table.terms td.quote{font-style:italic;border-left:2px solid #82FA9A;padding-left:8px}' +
         ' table.terms .mark{display:block;width:max-content;margin:2px 0;font-weight:550;color:#386C5C;background:#EDF0F0;padding:1px 6px;font-size:13px}' +
-        ' .pg-clause{display:block;max-width:640px} @media (max-width:560px){table.terms tr{padding:6px 0 10px}}';
+        ' .pg-clause{display:block;max-width:640px} @media (max-width:560px){table.terms tr{padding:6px 0 10px}}' +
+        // less crowded (2026-12-02): on the page the file shows its fee table only, three columns and six investors at a time,
+        // rows at least 40 px tall and table text at 16 px; "Open the whole sign-off file" shows it as written
+        ' body.pg-compact .italic, body.pg-compact tr.mintrow, body.pg-compact .c-base, body.pg-compact .c-rate, body.pg-compact .c-days,' +
+        ' body.pg-compact .c-clause, body.pg-compact .sheet > .wrap ~ * {display:none}' +
+        ' body.pg-compact:not(.pg-all) tr.pg-more{display:none}' +
+        ' body.pg-compact .sheet{padding:32px 32px 28px} body.pg-compact h1{font-size:20px;margin:4px 0 16px}' +
+        ' body.pg-compact table.fees th, body.pg-compact table.fees td{font-size:16px;line-height:1.4;padding:9px 14px}' +
+        ' body.pg-compact tr.pg-detail td{font-size:15px;line-height:1.5}' +
+        ' tr.pg-showall td{padding:4px 14px !important;border-bottom:1px solid #C6CECB}' +
+        ' tr.pg-showall button{font:inherit;font-size:16px;color:#386C5C;background:none;border:0;padding:6px 0;cursor:pointer;min-height:30px}' +
+        ' tr.pg-showall button:focus-visible{outline:2px solid #386C5C;outline-offset:2px}' +
+        ' @media (max-width:560px){body.pg-compact .sheet{padding:16px 10px 14px} body.pg-compact table.fees th, body.pg-compact table.fees td{padding:9px 6px;font-size:15px}' +
+        ' body.pg-compact td.name{min-width:0} body.pg-compact h1{font-size:18px}}';
       doc.head.appendChild(st);
       var toggle = function (tr) {
         var n = Number(tr.getAttribute('data-row'));
         location.hash = state.row === n ? viewHash() : '#row-' + n;
       };
       doc.addEventListener('click', function (e) {
+        var more = e.target.closest && e.target.closest('tr.pg-showall button');
+        if (more) { state.allRows = !state.allRows; wireFile(); return; }
         var tr = e.target.closest && e.target.closest('tr[data-row]');
         if (tr) toggle(tr);
       });
@@ -96,7 +103,26 @@
       });
       var trs = doc.querySelectorAll('tr[data-row]');
       for (var k = 0; k < trs.length; k++) { trs[k].setAttribute('tabindex', '0'); trs[k].setAttribute('role', 'button'); }
+      doc.body.classList.add('pg-compact');
+      var all = Array.prototype.slice.call(trs), misses = all.filter(function (t) { return t.classList.contains('miss'); });
+      var room = Math.max(0, 6 - misses.length), shown = 0;
+      all.forEach(function (t) {
+        var keep = t.classList.contains('miss') || (shown < room && ++shown);
+        if (!keep) t.classList.add('pg-more');
+      });
+      if (doc.querySelector('tr.pg-more')) {
+        var sr = doc.createElement('tr');
+        sr.className = 'pg-showall';
+        sr.innerHTML = '<td colspan="' + all[0].children.length + '"><button type="button"></button></td>';
+        var total = doc.querySelector('tr.total');
+        total.parentNode.insertBefore(sr, total);
+      }
     }
+    var hiddenOpen = state.row && doc.querySelector('tr.pg-more[data-row="' + state.row + '"]');
+    if (hiddenOpen) state.allRows = true;
+    doc.body.classList.toggle('pg-all', !!state.allRows);
+    var btn = doc.querySelector('tr.pg-showall button');
+    if (btn) btn.textContent = state.allRows ? 'Show fewer investors' : 'Show all ' + doc.querySelectorAll('tr[data-row]').length + ' investors';
     var old = doc.querySelectorAll('.pg-detail, .pg-open');
     for (var i = 0; i < old.length; i++) { if (old[i].classList.contains('pg-detail')) old[i].remove(); else old[i].classList.remove('pg-open'); }
     if (state.row) {
@@ -181,10 +207,12 @@
     var h = location.hash.replace('#', '') || 'run';
     $('overlay').hidden = true;
     state.row = null;
+    var was = state.run;
     if (h === 'second-quarter' && page.views.second) { state.run = 'second'; }
     else if (h === 'practice' && page.views.practice) { state.run = 'practice'; }
     else if (/^row-\d+$/.test(h)) { state.row = Number(h.slice(4)); }
     else if (h === 'run') { state.run = 'main'; }
+    if (state.run !== was) state.allRows = false;
     drawRun();
     if (h === 'conversation') drawConversation();
     if (h === 'tested') drawTested();
@@ -209,8 +237,6 @@
   window.addEventListener('resize', wireFile);
   fetch('data/page.json').then(function (r) { return r.json(); }).then(function (p) {
     page = p;
-    $('intro').textContent = p.summary.intro;
-    $('result').textContent = p.summary.result_line;
     if (p.standin) { $('standin').hidden = false; $('standin').textContent = 'Stand-in: practice runs, shown until the test fund’s run is recorded. Not a result.'; }
     window.addEventListener('hashchange', route);
     route();

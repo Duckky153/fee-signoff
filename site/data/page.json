@@ -2,7 +2,7 @@
  "standin": false,
  "summary": {
   "outcome": "A",
-  "intro": "A Claude skill that works out each investor's management fee from the fund's agreement and books, checks it against the fee booked, and drafts the CFO's note to the fund's accountants.",
+  "intro": "A Claude skill that checks every investor's management fee against the fund's agreement and books.",
   "result_line": "On a test fund it had never seen, all 11 fees were right to the cent on the first run. The right file came 1 minute after its prepared books were loaded.",
   "check_label": "CHECKED SEPARATELY FROM THE SKILL",
   "check_rows": [
