@@ -44,6 +44,7 @@ None of these moves a number, so none opened the second test fund. Each change t
     - The README screenshots show the current page.
     - Shaded rows (the flagged line, an open row) no longer show light seams between cells at fractional zoom.
     - The film hook can show all twelve investors.
+    - The mark beside a line that does not tie reads as "!" (a bar with a dot under it), where a bare stroke could read as "i".
     - No number changed.
 
 **Known limits, found after the run and not changed:**

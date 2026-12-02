@@ -67,7 +67,10 @@
         // a narrow clause column and quoted words set as quotes in the terms table; the file's words are unchanged
         ' table,th{font-size:14px} td{line-height:1.5} .label,.italic,.srow,.mark,.notes p,.sub{font-size:14px} .band{font-size:16px}' +
         ' tr.mintrow td{background:#EDF0F0;color:#08120C} tr.miss td{background:#FDE68A} tr.miss td.c-bk{font-weight:600}' +
-        ' tr.miss .tick.no{background:#FFFFFF;box-shadow:0 0 0 1.5px #D97706}' +
+        ' tr.miss .tick.no{background:#FFFFFF;box-shadow:0 0 0 1.5px #D97706;width:15px;height:15px;vertical-align:-3px}' +
+        // the mark beside a line that does not tie reads as "!": a bar with a dot under it, not a bare stroke that can read as "i"
+        ' tr.miss .tick.no::after{left:6.5px;top:3px;width:2px;height:5.5px;border-radius:1px}' +
+        ' tr.miss .tick.no::before{content:"";position:absolute;left:6.5px;top:10px;width:2px;height:2px;border-radius:1px;background:#D97706}' +
         ' tr.miss{background:#FDE68A} tr.miss td+td{box-shadow:-1px 0 0 0 #FDE68A} tr.pg-open{background:#F4F4F5} tr.pg-open td+td{box-shadow:-1px 0 0 0 #F4F4F5}' +
         ' tr.pg-detail{background:#FDFDFC} tr[data-row]:hover{background:#F8FCFC} tr[data-row]:hover td+td{box-shadow:-1px 0 0 0 #F8FCFC}' +
         ' table.terms td.clause{width:1%;min-width:4.5em;white-space:normal} table.terms td.quote{font-style:italic;border-left:2px solid #82FA9A;padding-left:8px}' +
