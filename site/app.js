@@ -18,13 +18,11 @@
     $('result').textContent = cut > 0 ? full.slice(0, cut + 1) : full;
     var line = main ? sum.intro : '';
     if (state.run === 'second') {
-      // when the skill's file marks the planted line as not tying, the headline leads with that catch
+      // the fee result is the headline; the planted line is never the headline and is never called an error (plan 46, 47).
+      // When the skill's file marks that line as not tying, the sentence under the headline says so.
+      line = cut > 0 ? full.slice(cut + 2) : '';
       var flagged = v.miss_line && v.rows.some(function (x) { return !x.ties && v.miss_line.indexOf(x.name) >= 0; });
-      if (flagged && cut > 0) {
-        $('result').textContent = 'In the final close quarter, the skill flagged the one booked fee set wrong on purpose.';
-        line = full.slice(0, cut + 1).replace(/^In the final close quarter, /, '');
-        line = line.charAt(0).toUpperCase() + line.slice(1);
-      } else { line = cut > 0 ? full.slice(cut + 2) : ''; }
+      if (flagged && /\.$/.test(line)) line = line.slice(0, -1) + ', and the skill\u2019s file shows it does not tie.';
     }
     $('resultsub').textContent = line;
     $('resultsub').hidden = !line;
@@ -70,6 +68,8 @@
         ' table,th{font-size:14px} td{line-height:1.5} .label,.italic,.srow,.mark,.notes p,.sub{font-size:14px} .band{font-size:16px}' +
         ' tr.mintrow td{background:#EDF0F0;color:#08120C} tr.miss td{background:#FDE68A} tr.miss td.c-bk{font-weight:600}' +
         ' tr.miss .tick.no{background:#FFFFFF;box-shadow:0 0 0 1.5px #D97706}' +
+        ' tr.miss{background:#FDE68A} tr.miss td+td{box-shadow:-1px 0 0 0 #FDE68A} tr.pg-open{background:#F4F4F5} tr.pg-open td+td{box-shadow:-1px 0 0 0 #F4F4F5}' +
+        ' tr.pg-detail{background:#FDFDFC} tr[data-row]:hover{background:#F8FCFC} tr[data-row]:hover td+td{box-shadow:-1px 0 0 0 #F8FCFC}' +
         ' table.terms td.clause{width:1%;min-width:4.5em;white-space:normal} table.terms td.quote{font-style:italic;border-left:2px solid #82FA9A;padding-left:8px}' +
         ' table.terms .mark{display:block;width:max-content;margin:2px 0;font-weight:550;color:#386C5C;background:#EDF0F0;padding:1px 6px;font-size:13px}' +
         ' .pg-clause{display:block;max-width:640px} @media (max-width:560px){table.terms tr{padding:6px 0 10px}}' +
@@ -221,7 +221,7 @@
 
   function apply(s) {
     // The film hook: the same state always draws the same page.
-    state.run = s.run || 'main'; state.row = s.row || null; state.replyOpen = !!s.replyOpen;
+    state.run = s.run || 'main'; state.row = s.row || null; state.replyOpen = !!s.replyOpen; state.allRows = !!s.allRows;
     drawRun();
     var steps = $('steps').children;
     if (typeof s.stepsShown === 'number') for (var i = 0; i < steps.length; i++) steps[i].style.visibility = i < s.stepsShown ? 'visible' : 'hidden';

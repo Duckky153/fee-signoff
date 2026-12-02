@@ -52,7 +52,7 @@
    ]
   },
   "second": {
-   "line": "In the final close quarter, 11 of 11 fees were right to the cent. The books carry one fee set wrong on purpose.",
+   "line": "In the final close quarter, 11 of 11 fees were right to the cent. One booked fee was made to differ on purpose.",
    "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
    "caption": "The test fund was written with this difference on purpose."
   }
@@ -830,7 +830,7 @@
     "ledger_entry": "L00002"
    },
    "ledger_entry": "L00002",
-   "line": "In the final close quarter, 11 of 11 fees were right to the cent. The books carry one fee set wrong on purpose.",
+   "line": "In the final close quarter, 11 of 11 fees were right to the cent. One booked fee was made to differ on purpose.",
    "miss_line": "Does not tie to the books: Norvellow Holdings, LLC. Booked $38,824.73, the agreement's terms give $41,881.79, difference $3,057.06.",
    "caption": "The test fund was written with this difference on purpose."
   },

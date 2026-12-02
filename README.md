@@ -6,7 +6,7 @@ Hanover Park's Forward Deployed Engineer posting asks for "building skills, prom
 
 **The page:** https://duckky153.github.io/fee-signoff/
 
-![The page: the run on the left, the sign-off file on the right](screenshots/page-run-1360.png)
+![The page: the result, then the sign-off file's fee table](screenshots/page-run-1360.png)
 
 ## On a fund it had never seen
 

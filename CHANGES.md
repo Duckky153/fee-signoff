@@ -38,6 +38,13 @@ None of these moves a number, so none opened the second test fund. Each change t
     - `harness/summary_sentences.json` has a shorter intro, and `runs/fresh-1/summary.json` was rebuilt from it.
     - The practice view no longer shows its note.
     - No number changed.
+12. After the film remake's page review (2026-12-02):
+    - The final close quarter leads with the fee result again. The planted line is never the headline and is never called an error (plan rules 46 and 47), and the earlier headline had used a word from the build's own word list. The sentence under the headline now reads "One booked fee was made to differ on purpose, and the skill's file shows it does not tie." That changes `harness/summary_sentences.json` (logged in `lock.json`), and `runs/fresh-1/summary.json` was rebuilt from it.
+    - The link preview `site/og.png` is now a plain card with the page's headline.
+    - The README screenshots show the current page.
+    - Shaded rows (the flagged line, an open row) no longer show light seams between cells at fractional zoom.
+    - The film hook can show all twelve investors.
+    - No number changed.
 
 **Known limits, found after the run and not changed:**
 - `timeline.json` cut each run's start time to the whole second, so its seconds read about one second short (12.5 against about 13.3 for the first right file). The minute is unaffected.

@@ -177,6 +177,15 @@
    "what": "the page's one sentence under the headline: a shorter intro",
    "why": "less-crowded pass 2026-12-02: at most one plain sentence under the headline; no number moves",
    "moves_a_number": false
+  },
+  {
+   "file": "harness/summary_sentences.json",
+   "before": "1baa7689fa34816a64543b6d9a7c6dd33d1ef05a79a4d1e2430bb931a54052da",
+   "after": "31ef5f777926109d2ef54376da422dcbd05a8e1b11b57157b423cf76f164b4fc",
+   "when": "2026-12-02T18:25:04",
+   "what": "the final close quarter's second sentence describes the planted line as made to differ on purpose",
+   "why": "the film remake found a blame word on the page (plan rules 46 and 47; checks.json field group); no number moves",
+   "moves_a_number": false
   }
  ]
 }

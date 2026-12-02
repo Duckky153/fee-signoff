@@ -22,7 +22,7 @@
     "terms": "[k] of [k] fee-setting terms read correctly",
     "terms_some": "[k1] of [k] fee-setting terms read correctly"
   },
-  "second_page_line": "In the final close quarter, [A] of [B] fees were right to the cent. The books carry one fee set wrong on purpose.",
+  "second_page_line": "In the final close quarter, [A] of [B] fees were right to the cent. One booked fee was made to differ on purpose.",
   "second_caption": "The test fund was written with this difference on purpose.",
   "second_line": "Does not tie to the books: [investor]. Booked $[b], the agreement's terms give $[a], difference $[d].",
   "readme": {
