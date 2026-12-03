@@ -2,7 +2,7 @@
 
 A Claude skill for a fund CFO to sign off the management fee at quarter end. It reads a made-up venture fund's agreement and books through a small read-only data server, and code works out each investor's fee. Each fee shows the clause behind it. Each line and the total are compared with the fee on the books. One line says what changed from last quarter. Code drafts a sign-off note into `outbox/` for a person to send, or a question for the fund's accountants where a line does not tie.
 
-Hanover Park's Forward Deployed Engineer posting asks for "building skills, prompts, and agents alongside" fund CFOs. This is one such skill, on a made-up fund. Every fund, investor, agreement and figure here is made up.
+Every fund, investor, agreement and figure here is made up.
 
 **The page:** https://duckky153.github.io/fee-signoff/
 
